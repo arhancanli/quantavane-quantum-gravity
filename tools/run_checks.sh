@@ -15,6 +15,8 @@ paper-examples|paper/anc|$PY check_examples.py
 paper-JC|paper/anc|$PY check_JC.py
 paper-facets5|paper/anc|$PY check_facets5.py
 paper-tamper|paper/anc|$PY test_tamper.py
+emptied-42|paper/anc/emptied|$PY verify.py@@42 of 42$
+emptied-42-second|paper/anc/emptied|$PY verify2.py@@42 of 42
 certificate-second|hec6|$PY referee_method/verify_hard.py method/cert_row1_minus_bell.json@@^VALID N=7 labels 140 
 graphs-39|hec6|$PY exact39.py@@exact integer graphs 39 of 39 
 theorem-C-random|hec6|$PY coord_thmC.py@@^data sets 1500 .* construction ok 1500 . final count ok .corrected. 1500 

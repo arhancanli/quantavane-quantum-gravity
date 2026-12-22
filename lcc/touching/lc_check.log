@@ -1,0 +1,32 @@
+(1) d=2 literal (44): E_uu/(-h_uu) = 1.0, E_uth/(h_u tan th) = 1.0
+(2) d=3 gauge fixed on v=0, kappa != 0: E_uu/(-h'_uu) = 1.0
+(3) d=3: xi_th/c^(d-3) over -(d/2)I, and h'/c^(d-1), at c=1e-3 and 1e-5: ['0.99962596', '-0.434634', '0.99999627', '-0.432026']
+(3) d=4: xi_th/c^(d-3) over -(d/2)I, and h'/c^(d-1), at c=1e-3 and 1e-5: ['0.99964931', '-0.545011', '0.9999965', '-0.54005']
+(3) d=5: xi_th/c^(d-3) over -(d/2)I, and h'/c^(d-1), at c=1e-3 and 1e-5: ['0.99966332', '-0.65616', '0.99999664', '-0.648082']
+identities 3s
+d=3 edge: tau, first variation (nonlinear), linear limit, ratio diff/tau, excess/(tau^2/delta^2), sup|f/tau-u| for z>1
+0.800 0.251155 0.337444 -0.1079 0.0243 1.9e-02
+0.400 0.293376 0.337444 -0.1102 0.0422 5.8e-03
+0.200 0.316441 0.337444 -0.1050 0.0662 1.6e-03
+0.100 0.328242 0.337444 -0.0920 0.0908 3.5e-04
+0.050 0.334048 0.337444 -0.0679 0.1077 2.5e-05
+0.025 0.336428 0.337444 -0.0406 0.1150 9.3e-05
+total 68s
+       69.37 real        26.82 user         2.14 sys
+           151093248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               82516  page reclaims
+                 426  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 645  voluntary context switches
+              193572  involuntary context switches
+        225550636584  instructions retired
+         97445402879  cycles elapsed
+           175784584  peak memory footprint

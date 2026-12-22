@@ -78,8 +78,8 @@ A star (no inner vertex) is not always enough: see the failing merges below. So 
   23 files, hashes identical to lean/, fresh build, leanchecker exit 0; Theorem E came later, see its entry). Lane 3 (HAND): five must
   enter through vertices outside K that are not terminals; open special case Q5 (QG1_LANE3.md section 5). Trade-off seen so far: fewer
   incomparable negatives need more terminals (3 at t = 10, 4 at t = 8, 7 or 8 at t = 6).
-- NUMERICAL (with working controls, 22 Dec 17:04): the seven published seven-party facets with one other party emptied, 42 five-terminal
-  inequalities, all stay valid after removing the Bell part.
+- EXACT (22 Dec, evening): the seven published seven-party facets with one other party emptied, 42 five-terminal inequalities, all stay valid after
+  removing the Bell part: integer contraction maps, two checkers (paper/anc/emptied, EXACT42.md). Known to Ju and Czech without published data.
 - NUMERICAL guide: every failure found so far lives where NO negative region is non-separating; the smallest ones found use 7 or 8
   separating negatives. Lane 2's validated search (hit rate 12 of 29 and 5 of 15 at six terminals): 208 starts on the 21 antichain
   classes of five terminals with exactly four positive regions, 0 failures. Nested classes have no control: not evidence.

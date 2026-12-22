@@ -32,4 +32,6 @@ example_four.json           The inequality with nine parties and four negative r
 example_three.json          The same for eleven parties and three negative regions.
 facets_five_parties.json    One facet from each of the eight classes for five parties A, ..., E and the purifier, from the public catalogue of
                             S. Hernandez-Cuenca. The checker does not prove that the list is complete.
+emptied/                    Integer contraction maps for the 42 inequalities made from the seven published facets of arXiv:2611.21726 by emptying one party and removing
+                            the Bell part. facets7.json has the facets as printed there. python3 verify.py --full and python3 verify2.py accept all 42; tamper.py alters copies.
 mincut.py                   Minimum cuts. Every value is proved by a flow of the same value.

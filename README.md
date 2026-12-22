@@ -28,12 +28,13 @@ Also here:
 - **Theorem K (not in Lean).** If no three negative regions cross pairwise, an inequality is valid exactly when it is nonnegative on all Bell pairs. A corollary of locking.
 - **An exact certificate** that one seven-party vector of Ju and Czech stops being realisable once its Bell pair is removed (77811488 > 77719766,
   140 labels, three programs). That such vectors exist is their result.
-- **Light cones.** The light-cone (majorization) test is the inequality evaluated on star graphs. The step from there to physics is conditional; the assumptions are in
-  `notes/QG3_LANE1.md`.
+- **The seven published exceptions with one party emptied, exact.** All 42 inequalities stay valid after the Bell part is removed: integer contraction maps, two
+  checkers (`paper/anc/emptied`). Ju and Czech knew this; the explicit certificates are the addition. It says nothing about other inequalities.
+- **Light cones.** The light-cone (majorization) test is the inequality evaluated on star graphs. Assuming Einstein gravity, the null energy condition and the
+  first-order area rule at each fixed regulator, no violation of a valid inequality appears at first order around the vacuum, also if regions touch. The conclusion was
+  stated before by Grimaldi and Headrick (arXiv 2610.33905); the proof with explicit regulators is the addition.
 
 ## What is only numerical
-- Each of the seven published seven-party exceptions, with one other party emptied, stays valid after its Bell part is removed: 42 of 42, minimum 0 to
-  within 4e-9, controls 14 of 14. This covers those seven inequalities only and is no evidence about others.
 - 3,807,774 catalogued six-party rays: only the Bell pair has pairwise mutual information. Weak evidence; `notes/LOG.md` says why.
 - The searches in `hec6/lane5` never found a known failure, so their zeros mean nothing.
 
@@ -57,7 +58,7 @@ An exception at six parties needs at least four separating positive regions and 
 ## Check it
 ```sh
 pip install -r requirements.txt
-tools/run_checks.sh                 # 13 exact checks, about a minute
+tools/run_checks.sh                 # 15 exact checks, about a minute
 cd lean && lake exe cache get && lake build     # needs elan; downloads Mathlib
 ```
 Other programs need `export QG_ROOT=$PWD` from the top folder, and some need the files listed in `external/README.md`. The rebuild on a second machine used the same
