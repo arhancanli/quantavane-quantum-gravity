@@ -9,4 +9,4 @@ rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 
 [[lean_lib]]
 name = "QG"
-roots = ["QGDefs", "QGFarkas", "QGCube", "QGLocal", "QGGraph", "QGThmA", "QGCFun", "QGCGraph", "QGCLocal", "QGCThm", "QGCCheck", "QGDChain", "QGDGraph", "QGDThm", "QGDil", "QGLFun", "QGLGraph", "QGLThm", "QGWGraph", "QGWStar", "QGWStep", "QGWImprove", "QGWThm", "QGEStep", "QGEMax", "QGEThm"]
+roots = ["QGDefs", "QGFarkas", "QGCube", "QGLocal", "QGGraph", "QGThmA", "QGCFun", "QGCGraph", "QGCLocal", "QGCThm", "QGCCheck", "QGDChain", "QGDGraph", "QGDThm", "QGDil", "QGLFun", "QGLGraph", "QGLThm", "QGWGraph", "QGWStar", "QGWStep", "QGWImprove", "QGWThm", "QGEStep", "QGEMax", "QGEThm", "QGSharp", "QGSharpNet", "QGSharpData", "QGSharpFin", "QGSharpFour", "QGSharpFourPrinted", "QGSharpThree", "QGSharpThreePrinted", "QGStar", "QGStarTest", "QGStarRelease", "QGDual", "QGDualFacet"]

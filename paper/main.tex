@@ -24,7 +24,7 @@
 \emergencystretch=2em
 \title{When can a Bell pair be removed?\\ Constraints on non-superbalanced holographic entropy inequalities}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, 22 December 2026}
+\date{Preprint, version 1.1, 22 December 2026}
 \begin{document}
 \maketitle
 
@@ -791,7 +791,14 @@ Theorem~\ref{thm:cycle}&\path{QGW.theoremW}, \path{QGW.theoremW_bell}\\
 Corollary~\ref{cor:cycles}&\path{QGW.corollaryW}\\\addlinespace
 Theorem~\ref{thm:two}, with ``there is a graph $G'$'' in place of ``equal to $G$ with some weights inside $K$ lowered''&\path{QGE.theoremE_graph}\\\addlinespace
 Corollary~\ref{cor:two}&\path{QGE.theoremE}, \path{QGE.three_incomparable_separating}\\\addlinespace
-Dilworth's theorem for two chains&\path{QGD.width_two}\\
+Dilworth's theorem for two chains&\path{QGD.width_two}\\\addlinespace
+Proposition~\ref{prop:dual}&\path{QGDual.dual}\\\addlinespace
+Proposition~\ref{prop:data}&\path{QGS.prop_data}\\
+The two examples of Section~\ref{sec:sharp}&\path{QGS.Four.four_incomparable}, \path{QGS.Three.three_incomparable}\\\addlinespace
+Lemma~\ref{lem:star}&\path{QGStar.lemma_star}\\
+Theorem~\ref{thm:startest}(i), (ii)&\path{QGStar.startest_nonincreasing}, \path{QGStar.startest_i}, \path{QGStar.startest_ii}\\
+Lemma~\ref{lem:release}&\path{QGStar.release}\\
+Theorem~\ref{thm:nonsb}&\path{QGStar.nonsb}\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -800,9 +807,9 @@ Dilworth's theorem for two chains&\path{QGD.width_two}\\
 The definitions of graph, cut, entropy, Bell pair and valid inequality are the ones used here, with real weights. A facet appears as an extreme valid inequality, as in Section~\ref{sec:prelim}. The proofs use only the three standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and neither \texttt{sorry} nor \texttt{native\_decide}.
 The proofs of Theorems~\ref{thm:three} and~\ref{thm:cycle} follow the arguments above with small changes; for instance, the interval $\Omega$ in the proof of Theorem~\ref{thm:three} is replaced by finitely many weighted points.
 
-\emph{Not formalised} are: the proof of Theorem~\ref{thm:two} that is printed here, and with it the clause that only weights inside $K$ are lowered; the locking theorem and Corollary~\ref{cor:lock}; the examples of Section~\ref{sec:sharp} and Remark~\ref{rem:sharp}; Proposition~\ref{prop:dual} and Corollary~\ref{cor:quant}; the certificate and the computations of Section~\ref{sec:cert}; and all of Section~\ref{sec:lc}.
+\emph{Not formalised} are: the proof of Theorem~\ref{thm:two} that is printed here, and with it the clause that only weights inside $K$ are lowered; the locking theorem and Corollary~\ref{cor:lock}; Remark~\ref{rem:sharp}; Corollary~\ref{cor:quant}; the certificate and the computations of Section~\ref{sec:cert}; and Section~\ref{sec:spacetimes}, with Theorem~\ref{thm:touch}. The proof of Proposition~\ref{prop:dual} in Lean differs from the one above: it shows directly that $\HN$ is a closed convex cone and does not use that it is polyhedral. In the two examples the minimum cuts are proved by cuts and flows of equal value, which the kernel evaluates.
 
-All $26$ files (\texttt{QG}, \texttt{QGC}, \texttt{QGD}, \texttt{QGDil}, \texttt{QGE}, \texttt{QGL} and \texttt{QGW}) were built again from the sources on a second machine, and the compiled files were replayed through Lean's kernel with \texttt{leanchecker}, without error. This is not an independent implementation of the kernel. They are in the folder \path{lean} of the repository named in Section~\ref{sec:cert}, with the log of this run.
+All $39$ files (\texttt{QG}, \texttt{QGC}, \texttt{QGD}, \texttt{QGDil}, \texttt{QGDual}, \texttt{QGE}, \texttt{QGL}, \texttt{QGS}, \texttt{QGStar} and \texttt{QGW}) were built again from the sources on a second machine, and the compiled files were replayed through Lean's kernel with \texttt{leanchecker}, without error. This is not an independent implementation of the kernel. They are in the folder \path{lean} of the repository named in Section~\ref{sec:cert}, with the logs of these runs.
 
 \section{Relation to earlier work}\label{sec:credit}
 This section says, item by item, what was known. It rests on searches made on 22 December 2026 in arXiv, in the catalogue \cite{DB} with its public code, on the site Physics Commons and in the literature on multiflows. They were repeated in the evening of the same day, before this version was released.

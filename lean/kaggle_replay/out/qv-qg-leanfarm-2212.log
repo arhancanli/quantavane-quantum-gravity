@@ -1,0 +1,30 @@
+[{"stream_name":"stdout","time":166.759812612,"data":"[166s] update 0 cache 0\n"}
+,{"stream_name":"stdout","time":243.711176763,"data":"[243s] base build 0\n"}
+,{"stream_name":"stdout","time":280.187078254,"data":"[279s] new build 1\n"}
+,{"stream_name":"stdout","time":283.689872797,"data":"[283s] QGCausAvg 9aed3349ae08b307 PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":284.888493074,"data":"[284s] QGCausDual 98d2e81c95213472 FAIL errors 1 | non-standard axioms: -\n"}
+,{"stream_name":"stdout","time":286.084497428,"data":"[285s] QGCausMain 8931286472023f47 FAIL errors 1 | non-standard axioms: -\n"}
+,{"stream_name":"stdout","time":289.778477824,"data":"[289s] QGCausSwitch be8f11e2833e033e FAIL errors 1 | non-standard axioms: [\"'QGCaus.switch' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"]\n"}
+,{"stream_name":"stdout","time":294.059619982,"data":"[293s] QGSharp 42b15eb11799b96f PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":298.225788919,"data":"[297s] QGSharpData 8fd45a72e1691800 PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":302.111748134,"data":"[301s] QGSharpFin 73e746d3666568f9 PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":308.102612361,"data":"[307s] QGSharpFour e1d0f605e70b793b PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":312.129289052,"data":"[311s] QGSharpFourPrinted 50d6c063d7989b3c PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":316.36355717,"data":"[316s] QGSharpNet bc913749c2dd5a6b PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":329.239334796,"data":"[328s] QGSharpThree 79d6b0097068082b PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":333.531663145,"data":"[333s] QGSharpThreePrinted 275bde303cad7b7e PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":337.645647872,"data":"[337s] QGDual d0d9eed4c49851d9 PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":342.112343765,"data":"[341s] QGDualFacet be6065e0d6bd7eb4 PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":347.11063677,"data":"[346s] QGStar b4dc6f3d07d3221e PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":355.36400243,"data":"[355s] QGStarRelease ee50e93909097252 PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":360.045339816,"data":"[359s] QGStarTest 069ecbd15f1d2333 PASS errors 0 | non-standard axioms: []\n"}
+,{"stream_name":"stdout","time":360.051526207,"data":"forbidden words: none\n"}
+,{"stream_name":"stdout","time":479.762619803,"data":"[479s] leanchecker on 14 files exit 0 \n"}
+,{"stream_name":"stdout","time":479.762664091,"data":"[479s] DONE pass 14 of 17\n"}
+,{"stream_name":"stderr","time":482.057281146,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":482.057312251,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":482.349987262,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":482.350016123,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":483.812946351,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":484.862519774,"data":"[NbConvertApp] Writing 812227 bytes to __results__.html\n"}
+]

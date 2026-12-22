@@ -24,13 +24,13 @@ Every theorem in this table holds for any number of parties and is proved in Lea
 
 Also here:
 - **Sharpness, exact integers.** Four pairwise incomparable negative regions fail with nine parties, and three fail with eleven. So E cannot be improved for
-  every number of parties at once. Not found in print.
+  every number of parties at once. Both examples are proved in Lean 4. Not found in print.
 - **Theorem K (not in Lean).** If no three negative regions cross pairwise, an inequality is valid exactly when it is nonnegative on all Bell pairs. A corollary of locking.
 - **An exact certificate** that one seven-party vector of Ju and Czech stops being realisable once its Bell pair is removed (77811488 > 77719766,
   140 labels, three programs). That such vectors exist is their result.
 - **The seven published exceptions with one party emptied, exact.** All 42 inequalities stay valid after the Bell part is removed: integer contraction maps, two
   checkers (`paper/anc/emptied`). Ju and Czech knew this; the explicit certificates are the addition. It says nothing about other inequalities.
-- **Light cones.** The light-cone (majorization) test is the inequality evaluated on star graphs. Assuming Einstein gravity, the null energy condition and the
+- **Light cones.** The light-cone (majorization) test is the inequality evaluated on star graphs (Lean 4). Assuming Einstein gravity, the null energy condition and the
   first-order area rule at each fixed regulator, no violation of a valid inequality appears at first order around the vacuum, also if regions touch. The conclusion was
   stated before by Grimaldi and Headrick (arXiv 2610.33905); the proof with explicit regulators is the addition.
 
@@ -46,7 +46,7 @@ An exception at six parties needs at least four separating positive regions and 
 | Folder | Contents |
 |---|---|
 | `paper/` | The paper (`main.pdf`), two internal check reports with the reply, and `anc/`: data with checkers that use only the Python standard library |
-| `lean/` | 26 Lean files, `lakefile.toml`, and the log of a rebuild on a second machine with a replay through Lean's kernel (`lean/kaggle_replay/out`) |
+| `lean/` | 39 Lean files, `lakefile.toml`, and the logs of rebuilds on a second machine with a replay through Lean's kernel (`lean/kaggle_replay/out`) |
 | `hec6/` | Programs that decide realisability, exact graphs, certificates, searches and review programs |
 | `lcc/` | Light-cone test and its 21,420 certificates |
 | `prior_art/` | Checks of the results that follow from the locking theorem |
