@@ -1,0 +1,4 @@
+labels true on the pair 5, false 11, pool 65440
+labellings 774400, one graph suffices 774372, classes left 6, 0s
+RESULT classes 6 done 6: combination inside K 0, with merged stars 0, left 6, not rationalised 0, largest denominator 0, 20s
+exit 0

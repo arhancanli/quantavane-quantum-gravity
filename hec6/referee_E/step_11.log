@@ -1,0 +1,2 @@
+RESULT {'cases': 300, 'lp_ok': 300, 'lp_ok_newlabels': 0, 'lp_infeasible': 0, 'round_fail': 0, 'step_ok': 300, 'step_bad': 0, 'd1_breaks_Y': 905, 'lemS_d_ok': 1044, 'reached_g': 130, 'iter_stop': 170, 'maxsteps': 8, 'naive': 0}
+nice -n 10 $PY step.py 300 11  2.40s user 0.11s system 58% cpu 4.293 total

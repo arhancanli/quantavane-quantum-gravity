@@ -1,0 +1,28 @@
+START Tue Dec 22 13:52:29 2026
+CONTROL (78) of 2601.09987: not an HEI but passes all 21 {'pass': 21} subsets 450 first witness [] 0.8 s
+CONTROL (53): not an HEI; pairs with purifier 6 pass, some other pair fails {'FAIL': '12 13 15 23 25 35', 'pass': 9} subsets 212 first witness [('12', ('-1', {'3': '1/2', '4': '0', '5': '1/2', '6': '0', '1': '1/2', '2': '1/2'}))] 0.3 s
+CONTROL MMI {'pass': 6} subsets 24 first witness [] 0.0 s
+CONTROL minus MMI {'FAIL': '12 13 14 23 24 34'} subsets 18 first witness [('12', ('-1', {'3': '1/2', '4': '1/2', '1': '1/2', '2': '1/2'}))] 0.0 s
+CONTROL SSA (not saturating on 1-3) {'pass': 6} subsets 16 first witness [] 0.0 s
+CONTROL I(B:c)+I(B:o): valid, balanced reduction on (c,o), must pass {'pass': 6} subsets 15 first witness [] 0.0 s
+CONTROL six-party facet 70969 {'pass': 21} subsets 2472 first witness [] 5.0 s
+CONTROL its negative {'FAIL': 'AB AC AD AE AF AO BC BD BE BF BO CD CE CF CO DE DF DO EF EO FO'} subsets 1020 first witness [('AB', ('-2', {'C': '0', 'D': '1/2', 'E': '1/2', 'F': '0', 'O': '0', 'A': '1/2', 'B': '1/2'}))] 0.1 s
+CONTROL six-party facet 59136 {'pass': 21} subsets 3822 first witness [] 6.0 s
+CONTROL its negative {'FAIL': 'AB AC AD AE AF AO BC BD BE BF BO CD CE CF CO DE DF DO EF EO FO'} subsets 1392 first witness [('AB', ('-2/3', {'C': '0', 'D': '0', 'E': '1/3', 'F': '1/3', 'O': '1/3', 'A': '1/3', 'B': '2/3'}))] 0.0 s
+CONTROL six-party facet 1997 {'pass': 21} subsets 2300 first witness [] 4.6 s
+CONTROL its negative {'FAIL': 'AB AC AD AE AF AO BC BD BE BF BO CD CE CF CO DE DF DO EF EO FO'} subsets 625 first witness [('AB', ('-2', {'C': '1/4', 'D': '1/4', 'E': '1/4', 'F': '0', 'O': '1/4', 'A': '1/2', 'B': '1/2'}))] 0.1 s
+FACET 0 {'pass': 28} subsets 2786 first witness [] 5.3 s
+FACET 1 {'pass': 28} subsets 3030 first witness [] 6.1 s
+FACET 2 {'pass': 28} subsets 3030 first witness [] 5.4 s
+FACET 3 {'pass': 28} subsets 2834 first witness [] 4.1 s
+FACET 4 {'pass': 28} subsets 2834 first witness [] 4.6 s
+FACET 5 {'pass': 28} subsets 4072 first witness [] 9.1 s
+FACET 6 {'pass': 28} subsets 2834 first witness [] 3.6 s
+REMAINDER 0 = facet - I(A:B) (superbalanced, not valid) {'pass': 28} subsets 2968 first witness [] 4.6 s
+REMAINDER 1 = facet - I(A:B) (superbalanced, not valid) {'pass': 28} subsets 3240 first witness [] 5.4 s
+REMAINDER 2 = facet - I(A:B) (superbalanced, not valid) {'pass': 28} subsets 3240 first witness [] 5.5 s
+REMAINDER 3 = facet - I(A:B) (superbalanced, not valid) {'pass': 28} subsets 3012 first witness [] 6.0 s
+REMAINDER 4 = facet - I(A:B) (superbalanced, not valid) {'pass': 28} subsets 3012 first witness [] 5.0 s
+REMAINDER 5 = facet - I(A:B) (superbalanced, not valid) {'pass': 28} subsets 4240 first witness [] 5.5 s
+REMAINDER 6 = facet - I(A:B) (superbalanced, not valid) {'pass': 28} subsets 3012 first witness [] 4.5 s
+RESULT done 196 pairs certified Tue Dec 22 13:54:03 2026

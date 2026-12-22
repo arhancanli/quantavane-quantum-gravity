@@ -1,0 +1,3 @@
+#!/bin/zsh
+# run one small job only while the 1-minute load is under 46 (the governor pauses above 48); waits at most $W checks of 10 s. Usage: gate.sh script args...
+for i in {1..${W:-9}}; do l=$(sysctl -n vm.loadavg | awk '{printf "%d",$2}'); [ $l -lt 46 ] && { python3 "$@" 2>&1 | sed 's/np.int64//g' | cut -c1-${CUT:-420}; exit; }; sleep 10; done; echo "NOT RUN load $l: $*"

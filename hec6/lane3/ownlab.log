@@ -1,0 +1,7 @@
+RESULT own-vertex t=4 theta333 hits 6 distinct graphs tested 3 extracted 3 failed 0 extra 0 sec 0
+RESULT own-vertex t=5 theta333 hits 56 distinct graphs tested 38 extracted 38 failed 0 extra 0 sec 1
+RESULT own-vertex t=5 theta244 hits 219 distinct graphs tested 172 extracted 172 failed 0 extra 0 sec 5
+RESULT own-vertex t=6 theta333 hits 130 distinct graphs tested 38 extracted 38 failed 0 extra 0 sec 2
+own-vertex FAIL 6 theta244 (1, 2, 4, 2, 8, 16, 8, 16, 1) g 1.0
+own-vertex FAIL 6 theta244 (1, 2, 4, 8, 16, 32, 2, 8, 1) g 1.0
+RESULT own-vertex t=6 theta244 hits 738 distinct graphs tested 40 extracted 38 failed 2 extra 0 sec 2

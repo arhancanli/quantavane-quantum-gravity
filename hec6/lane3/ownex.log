@@ -1,0 +1,3 @@
+sh: line 1: 36235 Killed: 9               $P lane3/ownex.py 5 theta244 400
+RESULT exact-check t=5 theta333 list 56 distinct 38 {'yes': 38} sec 10
+sh: line 1: 37601 Killed: 9               $P lane3/ownex.py 6 theta244 800

@@ -1,0 +1,17 @@
+{"k": [7, "valid"], "status": "kOptimal", "lp": 0.0, "val": 4e-06, "labels": 16, "edges": 32, "neg": 7, "pos": 4, "seppos": 4, "sepneg": 7, "bell": null, "sec": 0.0}
+{"k": [8, "valid"], "status": "kOptimal", "lp": 0.0, "val": 3e-05, "labels": 32, "edges": 80, "neg": 14, "pos": 5, "seppos": 4, "sepneg": 12, "bell": null, "sec": 0.1}
+{"k": [9, "valid"], "status": "kOptimal", "lp": -0.0, "val": 8.9e-05, "labels": 32, "edges": 80, "neg": 12, "pos": 5, "seppos": 4, "sepneg": 11, "bell": null, "sec": 0.0}
+{"k": [10, "valid"], "status": "kOptimal", "lp": 0.0, "val": 6e-06, "labels": 32, "edges": 80, "neg": 11, "pos": 5, "seppos": 4, "sepneg": 10, "bell": null, "sec": 0.0}
+{"k": [11, "valid"], "status": "kOptimal", "lp": 0.0, "val": 4e-06, "labels": 16, "edges": 32, "neg": 9, "pos": 4, "seppos": 4, "sepneg": 9, "bell": null, "sec": 0.0}
+{"k": [12, "valid"], "status": "kOptimal", "lp": -0.0, "val": 4.5e-05, "labels": 32, "edges": 80, "neg": 13, "pos": 5, "seppos": 4, "sepneg": 11, "bell": null, "sec": 0.1}
+{"k": [13, "valid"], "status": "kOptimal", "lp": -0.0, "val": 1e-06, "labels": 32, "edges": 80, "neg": 13, "pos": 5, "seppos": 4, "sepneg": 11, "bell": null, "sec": 0.1}
+{"k": [7, "minusbell"], "status": "kOptimal", "lp": -0.4651163, "val": -0.465099, "labels": 32, "edges": 80, "neg": 8, "pos": 5, "seppos": 4, "sepneg": 8, "bell": null, "sec": 0.0}
+{"k": [8, "minusbell"], "status": "kOptimal", "lp": -0.4651163, "val": -0.465087, "labels": 48, "edges": 128, "neg": 14, "pos": 6, "seppos": 4, "sepneg": 12, "bell": null, "sec": 0.1}
+{"k": [9, "minusbell"], "status": "kOptimal", "lp": -0.4347826, "val": -0.434669, "labels": 48, "edges": 128, "neg": 13, "pos": 6, "seppos": 4, "sepneg": 12, "bell": null, "sec": 0.1}
+{"k": [10, "minusbell"], "status": "kOptimal", "lp": -0.4347826, "val": -0.434731, "labels": 48, "edges": 128, "neg": 12, "pos": 6, "seppos": 4, "sepneg": 11, "bell": null, "sec": 0.1}
+{"k": [11, "minusbell"], "status": "kOptimal", "lp": -0.4651163, "val": -0.465094, "labels": 32, "edges": 80, "neg": 10, "pos": 5, "seppos": 4, "sepneg": 10, "bell": null, "sec": 0.0}
+{"k": [12, "minusbell"], "status": "kOptimal", "lp": -0.8, "val": -0.799975, "labels": 48, "edges": 128, "neg": 14, "pos": 6, "seppos": 4, "sepneg": 12, "bell": null, "sec": 0.1}
+{"k": [13, "minusbell"], "status": "kOptimal", "lp": -0.8, "val": -0.799978, "labels": 48, "edges": 128, "neg": 14, "pos": 6, "seppos": 4, "sepneg": 12, "bell": null, "sec": 0.1}
+{"k": [0, 0], "status": "kOptimal", "lp": 0.0, "val": 0.000158, "labels": 216, "edges": 684, "neg": 18, "pos": 12, "seppos": 7, "sepneg": 11, "bell": 2, "sec": 2.2}
+{"k": [0, 1], "status": "kOptimal", "lp": -0.0, "val": 0.000606, "labels": 674, "edges": 2795, "neg": 22, "pos": 13, "seppos": 8, "sepneg": 12, "bell": 2, "sec": 115.2}
+{"k": [0, 2], "status": "kOptimal", "lp": -0.0, "val": 0.000452, "labels": 639, "edges": 2552, "neg": 17, "pos": 14, "seppos": 8, "sepneg": 9, "bell": 2, "sec": 45.3}

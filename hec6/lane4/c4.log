@@ -1,0 +1,34 @@
+RESULT cg3 N 4 3,3,3 colourings 277 done 50 {'ZERO': 30, 'FAIL': 19, 'TIME': 1} [((0, 1, 2, 1, 2, 3, 3, 2, 0), 7, 0.0909, 0.0769), ((0, 1, 2, 2, 1, 3, 3, 2, 0), 4, 0.0714, 0.0714), ((0, 1, 2, 3, 2, 1, 1, 2, 3), 6, 0.0833, 0.0714), ((0, 1, 2, 2, 1, 3, 3, 2, 1), 4, 0.0714, 0.0714), ((0, 1, 2, 3, 1, 0, 1, 2, 3), 4, 0.0714, 0.0714)] 1.5
+RESULT cg3 N 3 3,5,5 colourings 232 done 45 {'ZERO': 28, 'FAIL': 17} [((0, 1, 0, 1, 0, 2, 1, 2, 2, 1, 0, 2, 1), 7, 0.0556, 0.0556), ((0, 1, 2, 1, 2, 0, 1, 0, 2, 1, 2, 0, 1), 7, 0.0526, 0.0526), ((0, 1, 0, 2, 1, 2, 0, 1, 1, 2, 0, 1, 2), 7, 0.05, 0.05), ((0, 1, 2, 1, 2, 0, 2, 0, 2, 1, 0, 2, 1), 6, 0.05, 0.05), ((0, 1, 2, 1, 0, 1, 2, 0, 2, 1, 0, 2, 1), 7, 0.0476, 0.0476)] 4.1
+RESULT cert cert_4_333.json 0 3,3,3 (4, 4, 't', 8, 'z', [4, 3, 3, 4], 'b', [2, 5, 3, 2], 'edges', 22, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_4_333.json 1 3,3,3 (4, 4, 't', 8, 'z', [4, 4, 3, 3], 'b', [2, 6, 2, 2], 'edges', 22, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_4_333.json 2 3,3,3 (4, 4, 't', 8, 'z', [4, 3, 3, 4], 'b', [5, 2, 3, 2], 'edges', 22, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_4_333.json 3 3,3,3 (4, 4, 't', 8, 'z', [4, 3, 5, 3], 'b', [2, 5, 2, 4], 'edges', 22, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_4_333.json 4 3,3,3 (4, 4, 't', 8, 'z', [5, 3, 3, 4], 'b', [2, 6, 3, 2], 'edges', 22, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_4_333.json 5 3,3,3 (4, 4, 't', 8, 'z', [4, 3, 5, 3], 'b', [2, 5, 2, 4], 'edges', 22, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_4_333.json 6 3,3,3 (4, 4, 't', 8, 'z', [4, 4, 3, 4], 'b', [2, 3, 2, 6], 'edges', 22, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_4_333.json 7 3,3,3 (4, 4, 't', 8, 'z', [4, 5, 3, 4], 'b', [3, 7, 2, 2], 'edges', 22, 'maxw', 2, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 0 3,5,5 (6, 3, 't', 10, 'z', [3, 5, 3, 2, 3, 4], 'b', [4, 9, 5], 'edges', 41, 'maxw', 2, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 1 3,5,5 (6, 3, 't', 10, 'z', [4, 5, 1, 5, 2, 7], 'b', [7, 10, 5], 'edges', 41, 'maxw', 2, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 2 3,5,5 (6, 3, 't', 10, 'z', [3, 3, 4, 7, 3, 5], 'b', [7, 10, 6], 'edges', 37, 'maxw', 4, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 3 3,5,5 (6, 3, 't', 10, 'z', [3, 5, 2, 5, 3, 8], 'b', [7, 7, 10], 'edges', 39, 'maxw', 2, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 4 3,5,5 (6, 3, 't', 10, 'z', [6, 3, 6, 6, 4, 5], 'b', [11, 8, 9], 'edges', 39, 'maxw', 4, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 5 3,5,5 (6, 3, 't', 10, 'z', [5, 5, 5, 6, 7, 7], 'b', [14, 12, 7], 'edges', 39, 'maxw', 3, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 6 3,5,5 (7, 3, 't', 10, 'z', [5, 2, 2, 3, 1, 4, 1], 'b', [4, 5, 7], 'edges', 48, 'maxw', 2, 'viol', np.float64(2.0))
+RESULT cert cert_3_355.json 7 3,5,5 (7, 3, 't', 10, 'z', [6, 7, 5, 4, 6, 8, 2], 'b', [12, 10, 12], 'edges', 49, 'maxw', 2, 'viol', np.float64(4.0))
+RESULT verify cert_3_355_0.json m 6 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_3_355_1.json m 6 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_3_355_2.json m 6 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_3_355_3.json m 6 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_3_355_4.json m 6 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_3_355_5.json m 6 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_3_355_6.json m 7 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_3_355_7.json m 7 N 3 t 10 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 4 2g= 2 e(S)= 0 e - g e(b_AB) = -4.0 VIOLATION
+RESULT verify cert_4_333_0.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_4_333_1.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_4_333_2.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_4_333_3.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_4_333_4.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_4_333_5.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_4_333_6.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION
+RESULT verify cert_4_333_7.json m 4 N 4 t 8 data ok True Lipschitz True negatives antichain True X distinct True X meets Z 0 | e(b_AB)= 2 2g= 2 e(S)= 0 e - g e(b_AB) = -2.0 VIOLATION

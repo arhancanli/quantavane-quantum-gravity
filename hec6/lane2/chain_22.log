@@ -1,0 +1,14 @@
+$QG_ROOT/hec6/lane2/homo.py:90: RuntimeWarning: divide by zero encountered in scalar divide
+  h0,h1=s.h01(c,z,b); th=1.0 if h1<-TOL else h0/(h0-h1) if h0<0 else 0
+state 130s chains 3 removal success/attempts by size before removal {7: '4/28', 8: '4/20', 9: '4/5', 10: '2/2'} classes reached {6: 1, 7: 2, 8: 3, 9: 2}
+state 250s chains 8 removal success/attempts by size before removal {7: '10/56', 8: '6/37', 9: '8/13', 10: '7/7'} classes reached {6: 1, 7: 2, 8: 3, 9: 2}
+state 373s chains 15 removal success/attempts by size before removal {7: '10/66', 8: '8/60', 9: '12/35', 10: '13/13'} classes reached {6: 1, 7: 2, 8: 3, 9: 2}
+state 505s chains 22 removal success/attempts by size before removal {7: '10/86', 8: '12/88', 9: '15/45', 10: '16/16'} classes reached {6: 1, 7: 3, 8: 3, 9: 2}
+state 629s chains 27 removal success/attempts by size before removal {7: '10/101', 8: '16/111', 9: '20/53', 10: '20/20'} classes reached {6: 1, 7: 3, 8: 3, 9: 2}
+state 759s chains 34 removal success/attempts by size before removal {7: '10/121', 8: '19/134', 9: '26/67', 10: '27/27'} classes reached {6: 1, 7: 4, 8: 3, 9: 2}
+state 905s chains 38 removal success/attempts by size before removal {7: '10/131', 8: '21/147', 9: '29/81', 10: '31/31'} classes reached {6: 1, 7: 4, 8: 3, 9: 2}
+state 1034s chains 43 removal success/attempts by size before removal {7: '10/141', 8: '23/165', 9: '32/93', 10: '34/34'} classes reached {6: 1, 7: 4, 8: 3, 9: 2}
+state 1176s chains 48 removal success/attempts by size before removal {7: '10/151', 8: '25/185', 9: '37/105', 10: '39/39'} classes reached {6: 1, 7: 4, 8: 3, 9: 2}
+state 1297s chains 54 removal success/attempts by size before removal {7: '10/161', 8: '27/197', 9: '41/122', 10: '45/45'} classes reached {6: 1, 7: 4, 8: 3, 9: 2}
+state 1418s chains 58 removal success/attempts by size before removal {7: '10/171', 8: '29/213', 9: '46/131', 10: '49/49'} classes reached {6: 1, 7: 4, 8: 3, 9: 2}
+state 1539s chains 62 removal success/attempts by size before removal {7: '10/181', 8: '32/232', 9: '50/143', 10: '53/53'} classes reached {6: 1, 7: 4, 8: 3, 9: 2}

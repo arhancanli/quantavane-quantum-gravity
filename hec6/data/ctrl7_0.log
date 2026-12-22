@@ -1,0 +1,6 @@
+0 S minus Bell (expect not) ok 276
+   it 1 lo 0.00000 up 7100.68800 cuts 420 viol 127 ratio 0.1121 t 0.5
+   it 11 lo 0.00000 up 1572.52763 cuts 1884 viol 102 ratio 0.6226 t 2.8
+   it 21 lo 0.00000 up 986.26060 cuts 3130 viol 63 ratio 0.7954 t 12.7
+   it 31 lo 0.00000 up 442.24347 cuts 4088 viol 81 ratio 0.8852 t 41.1
+   it 41 lo 0.00000 up 379.77873 cuts 5048 viol 81 ratio 0.8497 t 80.6

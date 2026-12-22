@@ -1,0 +1,10 @@
+two t=4: feasible 400, infeasible 0, f_AB<g 0
+gen t=4: feasible 400, infeasible 0, f_AB<g 0
+ctl t=4: feasible 62, infeasible 338, f_AB<g 0
+two t=5: feasible 150, infeasible 0, f_AB<g 0
+gen t=5: feasible 150, infeasible 0, f_AB<g 0
+ctl t=5: feasible 11, infeasible 139, f_AB<g 0
+example: 2g = 2.0
+2 of the four sets locked, feasible: [True, True, True, True, True, True]
+3 of the four sets locked, feasible: [False, False, True, False]
+4 of the four sets locked, feasible: [False]

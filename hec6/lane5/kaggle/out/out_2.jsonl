@@ -1,0 +1,11 @@
+{"ev": "start", "w": 2, "t": 0}
+{"ev": "timeout", "w": 2, "t": 51}
+{"ev": "six", "kind": "A", "m0": 4, "n0": 10, "hit": 0, "at": 9, "th": [1.0, 0.5], "w": 2, "t": 58}
+{"ev": "timeout", "w": 2, "t": 108}
+{"ev": "timeout", "w": 2, "t": 157}
+{"ev": "draw", "kind": "B", "m": 4, "fail": 0, "w": 2, "t": 158}
+{"ev": "five", "src": "published", "mode": "grow", "hit": 0, "to": 1, "th": -1, "m": 0, "w": 2, "t": 248}
+{"ev": "draw", "kind": "B", "m": 4, "fail": 0, "w": 2, "t": 248}
+{"ev": "error", "msg": "139, in ok\n    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: LP HighsModelStatus.kTimeLimit\n", "w": 2, "t": 376}
+{"ev": "error", "msg": "139, in ok\n    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: LP HighsModelStatus.kTimeLimit\n", "w": 2, "t": 500}
+{"ev": "end", "w": 2, "t": 500}

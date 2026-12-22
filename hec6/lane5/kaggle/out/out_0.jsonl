@@ -1,0 +1,15 @@
+{"ev": "start", "w": 0, "t": 0}
+{"ev": "draw", "kind": "B", "m": 4, "fail": 0, "w": 0, "t": 0}
+{"ev": "error", "msg": "e 139, in ok\n    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: LP HighsModelStatus.kUnknown\n", "w": 0, "t": 13}
+{"ev": "timeout", "w": 0, "t": 62}
+{"ev": "timeout", "w": 0, "t": 109}
+{"ev": "draw", "kind": "B", "m": 4, "fail": 0, "w": 0, "t": 109}
+{"ev": "draw", "kind": "B", "m": 6, "fail": 0, "w": 0, "t": 119}
+{"ev": "timeout", "w": 0, "t": 171}
+{"ev": "timeout", "w": 0, "t": 224}
+{"ev": "draw", "kind": "B", "m": 4, "fail": 0, "w": 0, "t": 224}
+{"ev": "error", "msg": "139, in ok\n    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: LP HighsModelStatus.kTimeLimit\n", "w": 0, "t": 348}
+{"ev": "six", "kind": "A", "m0": 4, "n0": 10, "hit": 0, "at": 9, "th": [1.0, 0.5], "w": 0, "t": 355}
+{"ev": "draw", "kind": "B", "m": 4, "fail": 0, "w": 0, "t": 355}
+{"ev": "timeout", "w": 0, "t": 401}
+{"ev": "end", "w": 0, "t": 401}

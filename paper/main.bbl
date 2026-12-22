@@ -1,0 +1,184 @@
+\begin{thebibliography}{10}
+
+\bibitem{RT1}
+Shinsei Ryu and Tadashi Takayanagi.
+\newblock Holographic derivation of entanglement entropy from {AdS/CFT}.
+\newblock {\em Phys. Rev. Lett.}, 96:181602, 2006.
+\newblock arXiv:hep-th/0603001.
+
+\bibitem{RT2}
+Shinsei Ryu and Tadashi Takayanagi.
+\newblock Aspects of holographic entanglement entropy.
+\newblock {\em JHEP}, 08:045, 2006.
+\newblock arXiv:hep-th/0605073.
+
+\bibitem{HHM}
+Patrick Hayden, Matthew Headrick, and Alexander Maloney.
+\newblock Holographic mutual information is monogamous.
+\newblock {\em Phys. Rev. D}, 87:046003, 2013.
+\newblock arXiv:1107.2940.
+
+\bibitem{Bao}
+Ning Bao, Sepehr Nezami, Hirosi Ooguri, Bogdan Stoica, James Sully, and Michael
+  Walter.
+\newblock The holographic entropy cone.
+\newblock {\em JHEP}, 09:130, 2015.
+\newblock arXiv:1505.07839.
+
+\bibitem{HHR}
+Temple He, Veronika~E. Hubeny, and Mukund Rangamani.
+\newblock Superbalance of holographic entropy inequalities.
+\newblock {\em JHEP}, 07:245, 2020.
+\newblock arXiv:2002.04558.
+
+\bibitem{JC}
+Xin-Xiang Ju and Bart{\l}omiej Czech.
+\newblock Not all holographic entropy inequalities are free of area law
+  ultraviolet divergences.
+\newblock {\em arXiv:2611.21726v1 [hep-th]}, 2026.
+\newblock 16 November 2026, with supplemental material and ancillary file.
+
+\bibitem{HC5}
+Sergio~Hern{\'a}ndez Cuenca.
+\newblock The holographic entropy cone for five regions.
+\newblock {\em Phys. Rev. D}, 100:026004, 2019.
+\newblock arXiv:1903.09148.
+
+\bibitem{KL}
+A.~V. Karzanov and M.~V. Lomonosov.
+\newblock Flow systems in undirected networks.
+\newblock In O.~I. Larichev, editor, {\em Mathematical Programming}, pages
+  59--66. Institute for System Studies, Moscow, 1978.
+\newblock In Russian.
+
+\bibitem{CHHHSW}
+Shawn~X. Cui, Patrick Hayden, Temple He, Matthew Headrick, Bogdan Stoica, and
+  Michael Walter.
+\newblock Bit threads and holographic monogamy.
+\newblock {\em Commun. Math. Phys.}, 2019.
+\newblock doi:10.1007/s00220-019-03510-8, arXiv:1808.05234, whose numbering is
+  used here.
+
+\bibitem{HHH}
+Matthew Headrick, Jesse Held, and Joel Herman.
+\newblock Crossing versus locking: Bit threads and continuum multiflows.
+\newblock {\em Commun. Math. Phys.}, 396:265--313, 2022.
+\newblock arXiv:2008.03197, whose numbering is used here.
+
+\bibitem{Hirai}
+Hiroshi Hirai.
+\newblock A note on multiflow locking theorem.
+\newblock {\em J. Oper. Res. Soc. Japan}, 53:149--156, 2010.
+\newblock doi:10.15807/jorsj.53.149.
+
+\bibitem{FKS}
+Andr{\'a}s Frank, Alexander~V. Karzanov, and Andr{\'a}s Seb{\H o}.
+\newblock On integer multiflow maximization.
+\newblock {\em SIAM J. Discrete Math.}, 10:158--170, 1997.
+
+\bibitem{Dil}
+R.~P. Dilworth.
+\newblock A decomposition theorem for partially ordered sets.
+\newblock {\em Ann. of Math.}, 51:161--166, 1950.
+
+\bibitem{GHHS2}
+Guglielmo Grimaldi, Matthew Headrick, Veronika~E. Hubeny, and Pavel Shteyner.
+\newblock Real contraction maps and holographic entropy inequalities.
+\newblock {\em arXiv:2612.19239v1}, 2026.
+
+\bibitem{DB}
+Sergio Hern{\'a}ndez-Cuenca.
+\newblock Holographic entropy cone database.
+\newblock \url{https://github.com/SergioHC95/Holographic-Entropy-Cone}, 2026.
+\newblock Commit 695490ac, 15 December 2026.
+
+\bibitem{HRT}
+Veronika~E. Hubeny, Mukund Rangamani, and Tadashi Takayanagi.
+\newblock A covariant holographic entanglement entropy proposal.
+\newblock {\em JHEP}, 07:062, 2007.
+\newblock arXiv:0705.0016.
+
+\bibitem{GHH}
+Guglielmo Grimaldi, Matthew Headrick, and Veronika~E. Hubeny.
+\newblock A new characterization of the holographic entropy cone.
+\newblock {\em SciPost Phys.}, 20:122, 2026.
+\newblock arXiv:2508.21823v4, whose equation numbers are used here.
+
+\bibitem{CFWX}
+Bart{\l}omiej Czech, Yichen Feng, Xianlai Wu, and Minjun Xie.
+\newblock Holographic entropy inequalities pass the majorization test.
+\newblock {\em SciPost Phys.}, 21:048, 2026.
+\newblock arXiv:2601.09989.
+
+\bibitem{GHHS1}
+Guglielmo Grimaldi, Matthew Headrick, Veronika~E. Hubeny, and Pavel Shteyner.
+\newblock Combinatorial properties of holographic entropy inequalities.
+\newblock {\em arXiv:2601.09987v2}, 2026.
+
+\bibitem{Lean}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {Lean} 4 theorem prover and programming language.
+\newblock In {\em Automated Deduction, CADE 28}, volume 12699 of {\em LNCS},
+  pages 625--635. Springer, 2021.
+
+\bibitem{Mathlib}
+{The mathlib Community}.
+\newblock The {Lean} mathematical library.
+\newblock In {\em Proc. 9th ACM SIGPLAN Int. Conf. Certified Programs and
+  Proofs (CPP 2020)}, pages 367--381, 2020.
+
+\bibitem{ZC}
+Xinglang Zhang and Zhiqing Cui.
+\newblock Tripartite form with two marked regions.
+\newblock Research note,
+  \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/3073},
+  2026.
+\newblock 18 December 2026.
+
+\bibitem{HR1}
+Veronika~E. Hubeny and Massimiliano Rota.
+\newblock On the construction of graph models realizing given entropy vectors.
+\newblock {\em arXiv:2512.18702v2}, 2025.
+
+\bibitem{HR2}
+Veronika~E. Hubeny and Massimiliano Rota.
+\newblock Necessary and sufficient conditions for entropy vector realizability
+  by holographic simple tree graph models.
+\newblock {\em arXiv:2512.24490v1}, 2025.
+
+\bibitem{Lom}
+M.~V. Lomonosov.
+\newblock Combinatorial approaches to multiflow problems.
+\newblock {\em Discrete Appl. Math.}, 11(1):1--93, 1985.
+
+\bibitem{CT}
+Yu~Chen and Zihan Tan.
+\newblock Towards the characterization of terminal cut functions: a condition
+  for laminar families.
+\newblock {\em arXiv:2310.11367v2}, 2023.
+
+\bibitem{KRTV}
+Arindam Khan, Prasad Raghavendra, Prasad Tetali, and L{\'a}szl{\'o}~A.
+  V{\'e}gh.
+\newblock On mimicking networks representing minimum terminal cuts.
+\newblock {\em arXiv:1207.6371}, 2012.
+
+\bibitem{AHC}
+David Avis and Sergio Hern{\'a}ndez-Cuenca.
+\newblock On the foundations and extremal structure of the holographic entropy
+  cone.
+\newblock {\em Discrete Appl. Math.}, 328:16, 2023.
+\newblock arXiv:2102.07535v4, whose numbering is used here.
+
+\bibitem{HCHJ}
+Sergio Hern{\'a}ndez-Cuenca, Veronika~E. Hubeny, and Frederic Jia.
+\newblock Holographic entropy inequalities and multipartite entanglement.
+\newblock {\em JHEP}, 08:238, 2024.
+\newblock arXiv:2309.06296.
+
+\bibitem{Zhao}
+Bowen Zhao.
+\newblock Graph models for covariant holographic entropy {I}.
+\newblock {\em arXiv:2602.04888v2}, 2026.
+
+\end{thebibliography}

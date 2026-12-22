@@ -1,0 +1,14 @@
+{"k": [7, "valid"], "val": 0.0, "extra": [16, 32], "sec": 0.0}
+{"k": [8, "valid"], "val": 0.0, "extra": [32, 80], "sec": 0.1}
+{"k": [9, "valid"], "val": 0.0, "extra": [32, 80], "sec": 0.1}
+{"k": [10, "valid"], "val": 0.0, "extra": [32, 80], "sec": 0.0}
+{"k": [11, "valid"], "val": 0.0, "extra": [16, 32], "sec": 0.0}
+{"k": [12, "valid"], "val": 0.0, "extra": [32, 80], "sec": 0.0}
+{"k": [13, "valid"], "val": 0.0, "extra": [32, 80], "sec": 0.1}
+{"k": [7, "minusbell"], "val": -0.465094, "extra": [32, 80], "sec": 0.0}
+{"k": [8, "minusbell"], "val": -0.465087, "extra": [48, 128], "sec": 0.2}
+{"k": [9, "minusbell"], "val": -0.434669, "extra": [48, 128], "sec": 0.1}
+{"k": [10, "minusbell"], "val": -0.434725, "extra": [48, 128], "sec": 0.2}
+{"k": [11, "minusbell"], "val": -0.465094, "extra": [32, 80], "sec": 0.0}
+{"k": [12, "minusbell"], "val": -0.8, "extra": [48, 128], "sec": 0.1}
+{"k": [13, "minusbell"], "val": -0.8, "extra": [48, 128], "sec": 0.2}

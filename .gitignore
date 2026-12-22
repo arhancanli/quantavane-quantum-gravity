@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.olean
+.lake/
+lake-manifest.json
+lean/build*/
+*.so
+*.dylib
+hec6/ntypes
+hec6/ntypes_partial
+hec6/types
+external/*
+!external/README.md
+.DS_Store

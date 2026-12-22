@@ -1,0 +1,15 @@
+float input, rt.types refused: entropies must be integers
+float input, some_types refused: entropies must be integers
+SSA broken: SSA
+DF realisable (1, 33)
+EF realisable (1, 36)
+wrong target refused: graph belongs to another target
+outside, 4 parties not types 81 1.3
+outside, 4 parties not types 11 0.1
+outside, 4 parties not types 9 0.1
+outside, 4 parties not types 81 0.9
+outside, 4 parties not types 9 0.0
+outside, 4 parties not types 9 0.0
+outside, 4 parties not types 81 3.0
+outside, 4 parties not types 9 0.1
+outside, 4 parties not types 81 1.6

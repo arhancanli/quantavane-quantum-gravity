@@ -1,0 +1,11 @@
+START Tue Dec 22 13:49:06 2026
+CONTROL (78) of 2601.09987: not an HEI but passes all 21 {'pass': 21} subsets 450 first witness [] 0.9 s
+CONTROL (53): not an HEI; pairs with purifier 6 pass, some other pair fails {'FAIL': '12 13 15 23 25 35', 'pass': 9} subsets 212 first witness [('12', ('-1', {'3': '1/2', '4': '0', '5': '1/2', '6': '0', '1': '1/2', '2': '1/2'}))] 0.3 s
+CONTROL MMI {'pass': 6} subsets 24 first witness [] 0.0 s
+CONTROL minus MMI {'FAIL': '12 13 14 23 24 34'} subsets 18 first witness [('12', ('-1', {'3': '1/2', '4': '1/2', '1': '1/2', '2': '1/2'}))] 0.0 s
+CONTROL SSA (not saturating on 1-3) {'pass': 6} subsets 16 first witness [] 0.0 s
+CONTROL I(B:c)+I(B:o): valid, balanced reduction on (c,o), must pass {'pass': 6} subsets 15 first witness [] 0.0 s
+CONTROL six-party facet 41333 {'pass': 21} subsets 3384 first witness [] 7.0 s
+CONTROL its negative {'FAIL': 'AB AC AD AE AF AO BC BD BE BF BO CD CE CF CO DE DF DO EF EO FO'} subsets 665 first witness [('AB', ('-2', {'C': '1/4', 'D': '1/4', 'E': '1/4', 'F': '1/4', 'O': '0', 'A': '1/2', 'B': '1/2'}))] 0.1 s
+CONTROL six-party facet 1997 {'pass': 21} subsets 2300 first witness [] 3.8 s
+CONTROL its negative {'FAIL': 'AB AC AD AE AF AO BC BD BE BF BO CD CE CF CO DE DF DO EF EO FO'} subsets 625 first witness [('AB', ('-2', {'C': '1/4', 'D': '1/4', 'E': '1/4', 'F': '0', 'O': '1/4', 'A': '1/2', 'B': '1/2'}))] 0.1 s

@@ -1,0 +1,16 @@
+// theta(2,4,4), odd unit stars on 5 terminals. G1 = a cheap graph with the fewest bad patterns; every labelling not settled by G1 has a region X, up to renaming {0} or {0,1}, whose side pattern is bad for G1:
+// all of these are listed, tested against single cheap graphs, and the rest written up to symmetry. usage: enum244 out
+#include "lpsrv_core.h"
+#include <set>
+#include <ctime>
+#include <cstring>
+typedef array<int,9> Lab; static int mj[32][32]; static uint16_t col[9][32][32]; static vector<uint8_t> good; static vector<int> mtf; static int M; static long raw,ok1; static set<Lab> cls; static vector<vector<int>> im;
+static const int ord[9]={0,4,1,5,2,6,7,3,8}; static vector<int> nb[9]; static Lab L;
+static Lab canon(const Lab&a){ static const int au[4][9]={{0,1,2,3,4,5,6,7,8},{0,1,3,2,4,7,8,5,6},{1,0,2,3,4,6,5,8,7},{1,0,3,2,4,8,7,6,5}}; Lab b;b.fill(99); for(auto&f:im)for(auto&p:au){Lab c;for(int i=0;i<9;i++)c[i]=f[a[p[i]]]; if(c<b)b=c;} return b; }
+static void rec(int d,const uint16_t*pt,int o,const vector<int>*S){ if(d==9){ raw++; for(size_t i=0;i<mtf.size();i++){const uint8_t*g=&good[(size_t)mtf[i]*Q]; bool k=1; for(int X=1;X<31&&k;X++)k=g[pt[X]]; if(k){ if(i){int z=mtf[i];memmove(&mtf[1],&mtf[0],i*sizeof(int));mtf[0]=z;} ok1++; return;}} cls.insert(canon(L)); return; }
+ int x=ord[d]; for(int J:S[o>>x&1]){ bool eq=0; for(int y:nb[x])if(L[y]==J)eq=1; if(eq)continue; L[x]=J; uint16_t q[32]; const uint16_t*cc=col[x][J]; for(int X=0;X<32;X++)q[X]=pt[X]|cc[X]; rec(d+1,q,o,S); L[x]=-1; } }
+int main(int c,char**v){ setbuf(stdout,0); char*a[]={v[0],(char*)"4",(char*)"5",(char*)"0 0 1 0 0 1 2 1 2 2 1 2 0 3 3 3 3 4 1 4",(char*)"2"}; setup(5,a); for(int e=0;e<20;e++)if(I0>>e&1){nb[e/5].push_back(4+e%5);nb[4+e%5].push_back(e/5);} for(int J=0;J<32;J++)for(int X=0;X<32;X++){mj[J][X]=2*__builtin_popcount(J&X)>__builtin_popcount(J);for(int x=0;x<9;x++)col[x][J][X]=mj[J][X]<<x;}
+ int p[5]={0,1,2,3,4}; do{vector<int> f(32);for(int J=0;J<32;J++){int r=0;for(int j=0;j<5;j++)if(J>>j&1)r|=1<<p[j];f[J]=r;}im.push_back(f);}while(next_permutation(p,p+5));
+ vector<uint8_t> tI(512),r(512); nutab(I0,tI.data()); vector<pair<int,uint32_t>> B; for(uint32_t G=0;G<(1u<<20);G++)if(mark[G>>3]>>(G&7)&1){nutab(G,r.data());int k=0;for(int i=0;i<512;i++)k+=r[i]!=tI[i];if(k<=110)B.push_back({k,G});} sort(B.begin(),B.end()); if(B.size()>60000)B.resize(60000); M=B.size(); good.resize((size_t)M*Q); for(int j=0;j<M;j++){nutab(B[j].second,r.data());for(int o=0;o<Q;o++){int i=((~o)&15)*32+(o>>4);good[(size_t)j*Q+o]=r[i]==tI[i];}mtf.push_back(j);}
+ printf("pool %d, G1 = %x, bad patterns %d:",M,B[0].second,B[0].first); set<int> bad; for(int o=0;o<Q;o++)if(!good[o]){printf(" %x",o);bad.insert(o);bad.insert(511^o);} puts(""); L.fill(-1); vector<int> S1[2],S2[2]; for(int J=1;J<32;J++)if(__builtin_popcount(J)&1){S1[mj[J][1]].push_back(J);S2[mj[J][3]].push_back(J);} uint16_t z[32]={0};
+ for(int o:bad){ long r0=raw; rec(0,z,o,S1); rec(0,z,o,S2); printf("pattern %x: labellings %ld, settled so far %ld of %ld, classes left %zu, %.0fs\n",o,raw-r0,ok1,raw,cls.size(),clock()/1e6);} FILE*f=fopen(v[1],"w"); for(auto&l:cls){for(int x:l)fprintf(f,"%d ",x);fprintf(f,"\n");} fclose(f); printf("RESULT theta244 t=5 odd stars: labellings %ld, one graph suffices %ld, classes left %zu, %.0fs\n",raw,ok1,cls.size(),clock()/1e6); }

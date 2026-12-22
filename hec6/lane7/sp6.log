@@ -1,0 +1,7 @@
+    raise ValueError(
+ValueError: Invalid input for linprog: b_eq must not contain values inf, nan, or None
+DONE oneside n 4 starts 1886 violations 0 best 0 secs 30.0 quantiles [ 0. -0.  0.  0.]
+DONE Ronly n 2 starts 3776 violations 0 best 0 secs 30.0 quantiles [0. 0. 0. 0.]
+DONE Ronly n 4 starts 4893 violations 0 best 0 secs 30.0 quantiles [ 0.  0. -0. -0.]
+DONE hec5 n 2 starts 674 violations 0 best 0 secs 30.0 quantiles [0. 0. 0. 0.]
+DONE hec5 n 4 starts 640 violations 0 best 0 secs 30.2 quantiles [ 0.  0.  0. -0.]

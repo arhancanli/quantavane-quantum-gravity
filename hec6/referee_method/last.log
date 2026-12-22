@@ -1,0 +1,11 @@
+hard verifier accepts 37 of 37 good certificates
+C1 empty region entropy -1, alpha on region 0, no cuts: (False, 'target must be 2^N non-negative integers with entry 0 equal to 0')
+C2 empty region entropy +1, one cut for region 0: (False, 'target must be 2^N non-negative integers with entry 0 equal to 0')
+C3 one extra entry -5, alpha on region 8: (False, 'target must be 2^N non-negative integers with entry 0 equal to 0')
+C4 target equal to a realisable integer vector, one entry written as a float: [0, 9007199254740992, 1, 9007199254740993, 1, 9007199254740993, 2, 9007199254740994] (False, 'target must be 2^N non-negative integers with entry 0 equal to 0')
+   same with integers only: (False, 'no violation: 9007199254740994 <= 9007199254740994')
+C5 SSA-violating target: (False, 'SSA violated: not realisable without any certificate')
+C6 wrong length (short): (False, 'target must be 2^N non-negative integers with entry 0 equal to 0')
+hard verifier accepts 0 of 7 malformed or false ones
+control: one-label LP on GHZ4 (outside the cone) (4, 0.3333333333333332) GHZ5 (4, 0.5)
+RESULT N=5 realisable vectors 25 with a certificate that survives every single label 0

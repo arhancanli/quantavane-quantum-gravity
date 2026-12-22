@@ -1,0 +1,8 @@
+K4 L2+L3        |W|=10 edges=12 tested 117 best 0.2000 (2, 0, 1, 1, 1, 1, 'g', np.float64(2.0))
+K4-mid          |W|=9 edges=10 tested 93 best 0.2500 (2, 1, 1, 1, 1, 1, 'g', np.float64(1.0))
+K4-triple       |W|=9 edges=9 tested 99 best 0.0000 None
+K4-2mids(opp)   |W|=8 edges=8 tested 45 best 0.0000 None
+K4-2mids(adj)   |W|=8 edges=8 tested 72 best 0.0000 None
+theta333        |W|=8 edges=9 tested 84 best 0.2857 (2, 1, 2, 1, 1, 1, 'g', np.float64(1.0))
+L1+L3           |W|=8 edges=12 tested 153 best 0.0000 None
+L1+L2           |W|=10 edges=12 tested 117 best 0.2000 (1, 1, 2, 0, 1, 1, 'g', np.float64(2.0))

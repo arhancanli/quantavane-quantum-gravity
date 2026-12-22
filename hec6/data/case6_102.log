@@ -1,0 +1,9 @@
+   round 1 V 7 edges 21 lo 120.0000 up 120.000 cuts kept 7 t 0.1 infeasible
+   round 2 V 21 edges 131 lo 54.5000 up 54.500 cuts kept 53 t 0.6 infeasible
+   round 3 V 35 edges 279 lo 30.7448 up 54.500 cuts kept 86 t 1.8 infeasible
+   round 4 V 49 edges 554 lo 9.1989 up 50.828 cuts kept 111 t 5.8 infeasible
+   round 5 V 63 edges 849 lo 3.6887 up 45.814 cuts kept 131 t 12.1 infeasible
+   round 6 V 77 edges 1135 lo 1.7051 up 40.869 cuts kept 156 t 22.7 infeasible
+   round 7 V 91 edges 1393 lo 1.0327 up 29.867 cuts kept 174 t 41.8 infeasible
+   round 8 V 105 edges 1606 lo 0.0000 up 0.003 cuts kept 0 t 48.1 realisable
+SEED 102 {'status': 'realisable', 'used': 105, 'types': 1093, 'rounds': 8, 'sec': 48.074116945266724} exact (1, 75)

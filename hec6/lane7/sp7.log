@@ -1,0 +1,12 @@
+      ^^^^^^^^^
+ValueError: min() iterable argument is empty
+      ^^^^^^^^^
+ValueError: min() iterable argument is empty
+      ^^^^^^^^^
+ValueError: min() iterable argument is empty
+      ^^^^^^^^^
+ValueError: min() iterable argument is empty
+115 g -0.1429 path [-0.02551 -0.35714 -0.35714]
+DONE hec5 n 2 starts 846 violations 5 at start 3 best -0.3571428571428569 secs 17.0
+11 g -0.1429 path [-0.04808 -0.35714 -0.35714]
+DONE hec5 n 4 starts 715 violations 24 at start 16 best -0.357142857142857 secs 17.0

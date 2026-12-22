@@ -1,0 +1,5 @@
+{'about': ('str', 217, 'S* - b_AB is not realisable; B is the purifier o; regions are strings of the other parties; label = list of it'), 'o': ('str', 1, 'B'), 'order_of_S': ('str', 143, 'entry number sum of 2^k over the parties in the region, k = place of the party in the list; here O is the puri')
+Sat pairs 1239 labels 140
+pairs 9730 violations 0 cuts 180 a>0: 29 LHS 77811488 RHS 77719766 certificate True
+graph of S*: vertices 49 edges 65 regions equal to the printed vector 127
+ways 39 with exchange of A and B 21

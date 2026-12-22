@@ -1,0 +1,14 @@
+RESULT all t=4 theta333 nodes 8 edges 9 labels 4 orbits 2795 fully-blocked 6 fewest-unblocked 0 first 1 1 2 4 2 8 4 8 sec 0.0
+RESULT all t=4 theta244 nodes 9 edges 10 labels 4 orbits 11051 fully-blocked 0 fewest-unblocked 1 first sec 0.0
+DONE
+RESULT all t=5 theta333 nodes 8 edges 9 labels 5 orbits 3845 fully-blocked 56 fewest-unblocked 0 first 1 1 2 4 2 8 2 16 sec 0.0
+RESULT all t=5 theta244 nodes 9 edges 10 labels 5 orbits 18002 fully-blocked 219 fewest-unblocked 0 first 1 1 2 2 4 8 8 2 16 sec 0.2
+DONE
+RESULT all t=6 theta333 nodes 8 edges 9 labels 6 orbits 4111 fully-blocked 130 fewest-unblocked 0 first 1 1 2 4 2 8 2 16 sec 0.0
+RESULT all t=6 theta244 nodes 9 edges 10 labels 6 orbits 20648 fully-blocked 738 fewest-unblocked 0 first 1 1 2 2 4 8 4 16 32 sec 0.6
+DONE
+RESULT all t=4 theta333 nodes 8 edges 9 labels 8 orbits 715520 fully-blocked 1288 fewest-unblocked 0 first 1 1 2 4 2 8 4 8 sec 3.5
+RESULT all t=4 theta244 nodes 9 edges 10 labels 8 orbits 5658112 fully-blocked 1204 fewest-unblocked 0 first 1 1 2 2 4 13 4 8 11 sec 44.0
+DONE
+RESULT all t=5 theta333 nodes 8 edges 9 labels 16 orbits 37208717 fully-blocked 694600 fewest-unblocked 0 first 1 1 2 4 2 8 2 16 sec 335.0
+DONE

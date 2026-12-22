@@ -1,0 +1,14 @@
+1 S minus Bell (expect not) ok 140
+   it 1 lo 0.00000 up 8689.36600 cuts 453 viol 125 ratio 0.0845 t 0.2
+   it 11 lo 0.00000 up 1251.25361 cuts 1215 viol 62 ratio 0.6855 t 1.8
+   it 21 lo 0.00000 up 614.08154 cuts 1899 viol 55 ratio 0.8423 t 5.5
+   it 31 lo 0.00000 up 433.95288 cuts 2461 viol 49 ratio 0.8608 t 10.6
+   it 41 lo 0.00000 up 266.76383 cuts 2909 viol 57 ratio 0.8923 t 15.7
+RESULT 1 S minus Bell (expect not) not 0.05604292644547327 266.7638264676425 47 21.0
+1 S itself (expect realisable) ok 140
+   it 1 lo 0.00000 up 4740.65200 cuts 437 viol 125 ratio 0.0768 t 0.2
+   it 11 lo 0.00000 up 820.28367 cuts 1205 viol 52 ratio 0.7334 t 1.9
+   it 21 lo 0.00000 up 317.21301 cuts 2096 viol 64 ratio 0.8347 t 6.2
+   it 31 lo 0.00000 up 205.34832 cuts 2727 viol 33 ratio 0.8906 t 11.5
+   it 41 lo 0.00000 up 0.01003 cuts 3422 viol 4 ratio 1.0000 t 18.3
+RESULT 1 S itself (expect realisable) realisable -1.0252481125532344e-12 3.009483773297461e-10 43 18.8

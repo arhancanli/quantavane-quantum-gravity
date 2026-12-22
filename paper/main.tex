@@ -1,0 +1,746 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,array,booktabs,enumitem,tikz,xcolor}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[lemma]{Remark}
+\newcommand{\bell}{b_{AB}}
+\newcommand{\HN}{\mathcal H_N}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\zero}{\mathbf 0}
+\newcommand{\Qi}{Q^{\circ}}
+\newcommand{\sd}{\mathbin{\triangle}}
+\newcommand{\rev}{\operatorname{rev}}
+\newcommand{\Lab}{\operatorname{Lab}}
+\newcommand{\Sat}{\operatorname{Sat}}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\anc}[1]{\path{anc/#1}}
+\emergencystretch=2em
+\title{When can a Bell pair be removed?\\ Constraints on non-superbalanced holographic entropy inequalities}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, 22 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Ju and Czech showed that a holographic entropy inequality for seven parties need not be superbalanced, and left six parties open. In terms of graphs the question is this: if $S$ is the vector of minimum-cut entropies of a graph and $2g=I(A:B)$, is $S$ minus $g$ Bell pairs of $A$ and $B$ again the entropy vector of a graph?
+For any number of parties we give a condition on the graph under which the answer is yes, and two conditions on a valid inequality under which it cannot be an obstruction. They restrict every facet of the holographic entropy cone that is positive on the Bell pair of $A,B$ and is not subadditivity.
+At least four of its positive terms separate $A$ from $B$. In every graph that saturates it with $I(A:B)>0$, and for every minimum cut of $AB$, the entanglement wedge of $AB$ without $A$ and $B$ has a component with at least two independent cycles.
+Three of its negative terms separate $A$ from $B$ and, named by the side of $A$, are pairwise not nested; this is a corollary of the locking theorem of Karzanov and Lomonosov. The theorem behind it, on valid inequalities, fails for three pairwise non-nested terms if the number of parties is not bounded; our examples have three such terms (eleven parties) and four (nine parties).
+We certify exactly, without a valid inequality, that one seven-party vector from the data of Ju and Czech stops being realisable when its Bell pair is removed; that such vectors exist is their result.
+For superbalanced inequalities, the light-cone (majorization) test for time-dependent geometries, of first order around the vacuum, is the evaluation of the inequality on the star graphs in which two legs carry half of the total weight. That valid ones pass it was announced before.
+The same condition can be asked of any inequality. A valid one satisfies it for a central region $c$ and a purifier $o$ if it vanishes on the Bell pairs $co$, $ci$, $oi$ for all other parties $i$; for other pairs $(c,o)$ it can fail.
+\textbf{The six-party question remains open.}
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+In a holographic state described by the Ryu--Takayanagi (RT) formula \cite{RT1,RT2}, the entropies of the boundary regions are areas of minimal surfaces, and they satisfy linear inequalities
+that general quantum states violate. The first example is the monogamy of mutual information \cite{HHM}. For a fixed number $N$ of regions the entropy vectors form a polyhedral cone, the
+holographic entropy cone, and every such vector is the vector of minimum cuts of a finite weighted graph \cite{Bao}.
+
+An inequality is called superbalanced if it vanishes on the entropy vector of a Bell pair shared by any two parties, the purifier included. Superbalanced combinations are free of area-law
+divergences. It was stated in \cite[Corollary~2]{HHR} that all facets other than subadditivity are superbalanced, for every $N$. Ju and Czech \cite{JC} found counterexamples for $N=7$. They report no example for $N=6$ and no proof that there is none.
+
+\medskip\noindent\textbf{The question.} \emph{Is every facet of the six-party holographic entropy cone, other than subadditivity, superbalanced?} This paper does not answer it. \textbf{The six-party question
+remains open here.} What we prove about it holds for every $N$, except for some computations with particular vectors in Section~\ref{sec:cert}.
+
+\medskip
+By duality (\cite{JC}, and Proposition~\ref{prop:dual} below) the question is about graphs. If a graph has entropy vector $S$ and $I(A:B)=2g$, is $S-g\,\bell$ the entropy vector of some graph, where $\bell$ is the entropy vector of the Bell pair?
+If so, we say that \emph{the Bell pair can be removed from the graph}. If $e\ge0$ is a valid inequality with the value $e(\bell)$ on the Bell pair, and $e-\frac12e(\bell)\,I(A:B)\ge0$ is valid too, we say that \emph{the Bell part can be removed from the inequality}.
+For $N\le5$ the Bell pair can be removed from every graph. The reason is that the cones are known completely \cite{Bao,HC5} and that all their facets other than subadditivity turn out to be superbalanced; Proposition~\ref{prop:dual} does the rest. We checked the superbalance
+for the eight classes of facets for $N=5$ (file \anc{facets_five_parties.json}, see Section~\ref{sec:cert}); for $N\le4$ the facets are subadditivity and monogamy of mutual information \cite{Bao}. For $N=7$ the Bell pair cannot always be removed. Ju and Czech proved that it
+can always be removed from tree graphs. Our results are these.
+\begin{itemize}[itemsep=2pt]
+\item \emph{Theorem~\ref{thm:three}.} The Bell part can be removed from an inequality if at most three of its positive regions separate $A$ from $B$.
+\item \emph{Theorem~\ref{thm:cycle}.} The Bell pair can be removed from a graph if the wedge of $AB$, after $A$ and $B$ are deleted from it, has at most one cycle in each connected component. This contains the tree theorem of \cite{JC}.
+\item \emph{Theorem~\ref{thm:two}, a corollary of the locking theorem of Karzanov and Lomonosov \cite{KL}.} The Bell part can be removed from an inequality if the negative regions that separate $A$ from $B$, each named by its side containing $A$, are covered by two chains under inclusion. The other regions are arbitrary. The proof combines the locking theorem with a lemma on small changes of the weights (Lemma~\ref{lem:small}).
+\item \emph{Section~\ref{sec:sharp}.} Theorem~\ref{thm:two} fails for three pairwise incomparable negative regions if the number of parties is not bounded. There is an example with three such regions and eleven parties, and one with four such regions and nine parties. Both have more than six parties, so they do not settle the six-party question.
+\end{itemize}
+Only Theorem~\ref{thm:cycle} realises $S-g\,\bell$ by a graph. Theorems~\ref{thm:three} and~\ref{thm:two} say that certain inequalities are not an obstruction to this: they hold at $S-g\,\bell$.
+
+A second corollary of the locking theorem (Corollary~\ref{cor:lock}) concerns inequalities whose negative regions, of any kind, contain no three pairwise crossing members. Such an inequality is valid if and only if it is nonnegative on all Bell pairs, and all its Bell parts can be removed.
+That the locking theorem can be used to prove holographic entropy inequalities was pointed out by Cui et al.\ \cite[footnote~16]{CHHHSW} and worked out by Headrick, Held and Herman \cite{HHH}. We follow them in this.
+
+Corollary~\ref{cor:shape} collects what a counterexample must look like.
+Section~\ref{sec:cert} gives an exact certificate and some small computations, Section~\ref{sec:lc} treats the light-cone test, Section~\ref{sec:lean} says what has been formalised in Lean~4, and Section~\ref{sec:credit} says which parts were known before.
+
+\section{Graphs, inequalities and the wedge of \texorpdfstring{$AB$}{AB}}\label{sec:prelim}
+\subsection{Entropies of a graph}
+A graph $G=(V,c)$ is a finite vertex set $V$ with a symmetric weight $c\ge0$ on pairs of distinct vertices. Weight $0$ means that there is no edge. The set $P$ of parties has $N+1$ elements, one of which is
+called the purifier, and each party is a vertex of $G$, denoted by the same letter. If a party has several external vertices we identify them, which does not change any of the cuts below. For disjoint $M,M'\subseteq V$ let $c(M,M')$ be the total weight between
+them, and let $\delta(U)=c(U,V\setminus U)$. A set $U\subseteq V$ with $U\cap P=R$ is called an \emph{$R$-cut}, and
+\[ S_G(R)=\min\{\delta(U): U\cap P=R\}\qquad(R\subseteq P). \]
+Thus $S_G(R)=S_G(P\setminus R)$ and $S_G(\emptyset)=0$. We use the two standard inequalities
+\begin{equation}\label{eq:submod}
+\delta(U)+\delta(W)\ge\delta(U\cap W)+\delta(U\cup W),\qquad \delta(U)+\delta(W)\ge\delta(U\setminus W)+\delta(W\setminus U).
+\end{equation}
+The set $\HN$ of all vectors $S_G$ is a rational polyhedral cone \cite[Prop.~7]{Bao}. A vector is \emph{realisable} if it lies in $\HN$.
+
+Fix two parties $A,B$ and let $T=P\setminus\{A,B\}$. A region \emph{separates} $A$ from $B$ if it contains exactly one of them. The Bell vector $\bell$ is $1$ on the separating regions and $0$ on the others, and $b_{pq}$ is defined in the same way for any two parties. A \emph{star graph} has one inner vertex, and its edges join this vertex to the parties; they are called legs. We write
+$i_{AB}(S)=S(A)+S(B)-S(AB)=I(A:B)$ and $g=\tfrac12 I(A:B)$.
+
+\subsection{Inequalities}
+Since $S(R)=S(P\setminus R)$, a region and its complement count as the same region, and we name each region by the side that does not contain $B$. (In the literature it is usually named by the side without the purifier.) The separating regions are then $AX$ with $X\subseteq T$, where $AX$ means $\{A\}\cup X$, and the others are $Y$ with $\emptyset\ne Y\subseteq T$. For instance $AB$ appears as $T$, and $B$ as $AT$.
+All parties play the same role here. In particular $A$ or $B$ may be the purifier.
+
+A linear functional $e$ that vanishes on the entropies of all star graphs is zero. For if $o$ is a party and $s$ the weight of its leg, then, for generic weights of the other legs, the terms $S(R)$ with $o\notin R$ have their kinks at different values of $s$, and every $R$ has its kink at a positive $s$ for suitable legs. So $\HN$ has the full dimension $2^N-1$, and a functional is determined by its values on $\HN$. An inequality is therefore written in one way, after collecting equal regions, as
+\[ e(S)=\sum_{X\subseteq T}e_{AX}\,S(AX)+\sum_{\emptyset\ne Y\subseteq T}e_Y\,S(Y)\ \ge0 ,\qquad\text{so that}\quad e(\bell)=\sum_{X\subseteq T}e_{AX}. \]
+It is \emph{valid} if it holds on $\HN$. The \emph{positive} and \emph{negative regions} of $e$ are those with positive and negative coefficient. A valid $e\ne0$ is a \emph{facet} if in every decomposition $e=e_1+e_2$ into valid inequalities both $e_1$ and $e_2$ are multiples of $e$. Every valid inequality is a sum of facets, because $\HN$ is a polyhedral cone of full dimension. We call $e$ \emph{superbalanced} if it vanishes on the Bell vectors of all pairs of parties.
+Subadditivity means $i_{pq}(S)=S(p)+S(q)-S(pq)\ge0$ for some pair of parties; if one of them is the purifier this is the Araki--Lieb inequality.
+
+\begin{proposition}\label{prop:dual}
+For fixed $N$ and fixed parties $A,B$ the following are equivalent.
+\begin{enumerate}[label=\textup{(\roman*)},itemsep=1pt]
+\item Every facet $e$ with $e(\bell)>0$ is a multiple of $i_{AB}$.
+\item For every $S\in\HN$ the vector $S-\tfrac12 i_{AB}(S)\,\bell$ lies in $\HN$.
+\end{enumerate}
+\end{proposition}
+This is the duality of Lemmas L1 and L2 in \cite{JC}.
+\begin{proof}
+Assume (ii) and let $e$ be a facet with $e(\bell)>0$. For $S\in\HN$ and $g=\frac12i_{AB}(S)$ we get $0\le e(S-g\bell)=e(S)-g\,e(\bell)$, so $e-\frac12e(\bell)\,i_{AB}$ is valid. Hence $e$ is the sum of
+this inequality and a positive multiple of $i_{AB}$, and so it is a multiple of $i_{AB}$.
+Assume (i) and suppose that $S-g\bell\notin\HN$. Then some facet has $e(S-g\bell)<0$. As $e(S)\ge0$, we have $g>0$ and $e(\bell)>0$, so $e=\lambda i_{AB}$ with $\lambda>0$ and
+$e(S-g\bell)=\lambda(2g-2g)=0$, a contradiction.
+\end{proof}
+
+For a given inequality one needs less than (ii).
+\begin{lemma}\label{lem:compare}
+Let $e$ be valid. Let $G$ be a graph with $I(A:B)=2g$ and $S=S_G$. Suppose there is a graph $G'$ whose entropies $S'$ satisfy
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item $S'(AX)\le S(AX)-g$ if $e_{AX}>0$, and $S'(AX)\ge S(AX)-g$ if $e_{AX}<0$;
+\item $S'(Y)\le S(Y)$ if $e_Y>0$, and $S'(Y)\ge S(Y)$ if $e_Y<0$.
+\end{enumerate}
+Then $e(S)\ge g\,e(\bell)$. If such a $G'$ exists for every $G$, then $e-\tfrac12e(\bell)\,i_{AB}$ is valid.
+\end{lemma}
+\begin{proof}
+$e(S)-e(S')=\sum_Re_R\,(S(R)-S'(R))\ge g\sum_Xe_{AX}=g\,e(\bell)$, and $e(S')\ge0$. The last claim follows because $g=\frac12i_{AB}(S)$.
+\end{proof}
+So the Bell part can be removed from $e$ in this case. If in addition $e$ is a facet with $e(\bell)>0$, then $e$ is a multiple of $i_{AB}$, as in the proof of Proposition~\ref{prop:dual}.
+
+\subsection{Changing the inside of the wedge}
+Let $K$ be a minimum $AB$-cut, so $K\cap P=\{A,B\}$ and $\delta(K)=S(AB)$. In a holographic geometry $K$ is the entanglement wedge of $AB$. For $M\subseteq K$ let $w(M)=c(M,V\setminus K)$ be its weight to the outside of $K$.
+
+\begin{lemma}\label{lem:wedge}
+Let $G'=(V',c')$ with $V'=K'\sqcup(V\setminus K)$ and $K'\cap P=\{A,B\}$. Suppose that $c'=c$ on pairs of vertices of $V\setminus K$, and that $c'(K',\{v\})=c(K,\{v\})$ for every $v\in V\setminus K$. Then $S_{G'}(Y)\le S_G(Y)$ for every $Y\subseteq T$. If moreover
+\begin{equation}\label{eq:pull}
+c'(M,K'\setminus M)\ \ge\ c'(M,V\setminus K)\qquad\text{for all }M\subseteq K'\setminus\{A,B\},
+\end{equation}
+then $S_{G'}(Y)=S_G(Y)$ for every $Y\subseteq T$. In particular $S_{G'}(AB)=S_G(AB)$.
+\end{lemma}
+\begin{proof}
+Let $W$ be a minimum $Y$-cut of $G$. The set $K\setminus W$ is an $AB$-cut, so $\delta(K\setminus W)\ge\delta(K)$, and \eqref{eq:submod} gives $\delta(W\setminus K)\le\delta(W)$. So $W\setminus K$ is also a minimum $Y$-cut. It has the same
+weight in $G'$, hence $S_{G'}(Y)\le S_G(Y)$. Now assume \eqref{eq:pull}. Let $U$ be a $Y$-cut of $G'$ and $M=U\cap K'$, which contains neither $A$ nor $B$. If we replace $U$ by $U\setminus M$, the edges between $M$ and $K'\setminus M$ are no longer cut, and the weight of cut edges
+between $M$ and $V\setminus K$ grows by at most $c'(M,V\setminus K)$. So the weight of $U\setminus M$ is at most that of $U$. But $U\setminus M\subseteq V\setminus K$ is a $Y$-cut of $G$ of the same weight, so $S_{G'}(Y)\ge S_G(Y)$. The last claim is the case $Y=T$.
+\end{proof}
+
+\begin{lemma}\label{lem:small}
+Let $K$ be the intersection of all minimum $AB$-cuts of $G$. By \eqref{eq:submod} it is itself a minimum $AB$-cut, the smallest one. Then $c(M,K\setminus M)>w(M)$ for every nonempty $M\subseteq K\setminus\{A,B\}$. Hence no entropy $S(Y)$ with $Y\subseteq T$ changes if the weights inside $K$ are changed, up or down, by sufficiently small amounts and stay nonnegative.
+\end{lemma}
+\begin{proof}
+The set $K\setminus M$ is an $AB$-cut and smaller than $K$, so $0<\delta(K\setminus M)-\delta(K)=c(M,K\setminus M)-w(M)$. There are finitely many $M$, so the strict inequalities survive small changes. Now use Lemma~\ref{lem:wedge} with $K'=K$.
+\end{proof}
+
+\subsection{Labels on the wedge}\label{sec:labels}
+The proof of Theorem~\ref{thm:three} uses the following construction. In words: the points of the wedge of $AB$ are sorted by which of the RT regions of $AX_1,AX_2,AX_3$ contain them. Each answer is a corner of a cube, with $A$ and $B$ at opposite corners (Figure~\ref{fig:cube}). We then keep everything outside the wedge and replace its inside by this cube, with new weights on the edges of the cube.
+
+\begin{figure}[ht]\centering
+\begin{tikzpicture}[scale=1.55,every node/.style={font=\small},vt/.style={circle,fill=black,inner sep=1.3pt},ex/.style={circle,fill=black,inner sep=2.4pt}]
+\foreach \x/\y/\z in {0/0/0,1/0/0,0/1/0,0/0/1,1/1/0,1/0/1,0/1/1,1/1/1}{\coordinate (c\x\y\z) at ({\x+0.45*\y},{\z+0.38*\y});}
+\draw (c000)--(c100)--(c101)--(c001)--cycle (c101)--(c111)--(c011)--(c001) (c100)--(c110)--(c111);
+\draw[densely dashed] (c000)--(c010)--(c110) (c010)--(c011);
+\node[ex,label=below left:{$B$ at $000$}] at (c000) {}; \node[ex,label=above right:{$A$ at $111$}] at (c111) {};
+\foreach \n in {001,010,011,100,101,110}{\node[vt] at (c\n) {};}
+\node[anchor=north] at (c100) {$100$}; \node[anchor=west] at (c110) {$110$}; \node[anchor=east] at (c001) {$001$}; \node[anchor=south east] at (c011) {$011$}; \node[anchor=north west,inner sep=2pt] at (c101) {$101$}; \node[anchor=south east,inner sep=2pt] at (c010) {$010$};
+\draw[->] (2.5,0.45)--(3.3,0.45); \node at (2.9,0.65) {direction $1$};
+\end{tikzpicture}
+\caption{The labels. A point of the wedge has the label $x_1x_2x_3$, where $x_i=1$ if it lies in the RT region $U_i$ of $AX_i$. The set $H_1$ is the right face of the cube.}\label{fig:cube}
+\end{figure}
+
+Let $X_1,X_2,X_3\subseteq T$, let $U_i$ be a minimum $AX_i$-cut of $G$, and let $Q=\{0,1\}^3$. Give $v\in K$ the label $\lambda(v)\in Q$ with $\lambda(v)_i=1$ if and only if $v\in U_i$. Then $\lambda(A)=\one=(1,1,1)$ and
+$\lambda(B)=\zero=(0,0,0)$. Let $\Qi=Q\setminus\{\zero,\one\}$ and $H_i=\{x\in Q:x_i=1\}$. For $x\ne y$ in $Q$ and $M,V_1\subseteq Q$ put
+\[ c_Q(x,y)=c(\lambda^{-1}(x),\lambda^{-1}(y)),\qquad c_Q(\delta V_1)=\sum_{x\in V_1,\,y\notin V_1}c_Q(x,y),\qquad w(M)=w(\lambda^{-1}(M)). \]
+For $U\subseteq Q$ and $O\subseteq V\setminus K$ let $\beta(U,O)$ be the weight of those edges of $G$ that do not lie inside $K$ and have exactly one end in $\lambda^{-1}(U)\cup O$. Then:
+\begin{align}
+&\text{the cut }\lambda^{-1}(U)\cup O\text{ of $G$ has weight }c_Q(\delta U)+\beta(U,O); \label{eq:F1}\\
+&\beta(U',O)\le\beta(U,O)+w(U\sd U'); \label{eq:F2}\\
+&S(AX_i)=c_Q(\delta H_i)+\beta(H_i,U_i\setminus K); \label{eq:F3}\\
+&S(A)\le c_Q(\delta U)+w(U),\quad S(B)\le c_Q(\delta U)+w(Q\setminus U)\quad\text{if }\one\in U,\ \zero\notin U; \label{eq:F4}\\
+&S(AB)=w(Q)=w(\one)+w(\zero)+w(\Qi). \label{eq:F5}
+\end{align}
+Here \eqref{eq:F4} holds because $\lambda^{-1}(U)$ is an $A$-cut and $\lambda^{-1}(Q\setminus U)$ is a $B$-cut of $G$.
+
+Two labels that differ only in coordinate $i$ are \emph{neighbours} and form a \emph{cube edge of direction $i$}. For a weight $c'\ge0$ on the cube edges let $G(c')$ be the graph with vertex set $Q\sqcup(V\setminus K)$, with $A$ at $\one$ and $B$ at $\zero$, with weights $c'$ on the cube edges,
+$c(\lambda^{-1}(x),\{v\})$ between $x\in Q$ and $v\in V\setminus K$, and $c$ inside $V\setminus K$. The weight of the cut $U\cup O$ in $G(c')$ is $c'(\delta U)+\beta(U,O)$. Lemma~\ref{lem:wedge} applies to $G(c')$. By \eqref{eq:F3},
+\begin{equation}\label{eq:H}
+c'(\delta H_i)\le c_Q(\delta H_i)-g\quad\Longrightarrow\quad S_{G(c')}(AX_i)\le S(AX_i)-g .
+\end{equation}
+
+\section{At most three positive regions}\label{sec:three}
+\begin{theorem}\label{thm:three}
+Let $G$ be a graph with entropies $S$ and $I(A:B)=2g$, and let $X_1,X_2,X_3\subseteq T$. There is a graph $G'$ with entropies $S'$ such that
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item $S'(AX_i)\le S(AX_i)-g$ for $i=1,2,3$;
+\item $S'(AZ)\ge S(AZ)-g$ for every $Z\subseteq T$;
+\item $S'(Y)=S(Y)$ for every $Y\subseteq T$, and in particular $S'(AB)=S(AB)$.
+\end{enumerate}
+\end{theorem}
+\begin{corollary}\label{cor:four}
+Let $e$ be valid with at most three positive regions that separate $A$ from $B$. Then $e-\tfrac12e(\bell)\,i_{AB}$ is valid. Hence a facet with $e(\bell)>0$ that is not a multiple of $i_{AB}$ has at least four positive regions that separate $A$ from $B$.
+\end{corollary}
+\begin{proof}
+If there are fewer than three such regions, repeat one, or take any region if there is none. Apply Theorem~\ref{thm:three} to them and then Lemma~\ref{lem:compare}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:three}]
+\emph{Idea.} We look for new weights on the edges of the cube of Figure~\ref{fig:cube}. This is a linear program. If it has no solution, Farkas' lemma gives a dual solution. In words, that is a weighted family of cuts of the cube, with weights $z_1,z_2,z_3$ for the three directions, that crosses each edge of direction $i$ with total weight at most $z_i$ and yet is too expensive.
+We move the labels between the two sides of these cuts until each edge of direction $i$ is crossed with weight exactly $z_i$. This is the repair below. The label $x$ is moved by at most a number $\rho(x)$ that the dual solution pays for. Then the cost can be computed along the three directions, and it is not too expensive after all.
+
+Use the labels of Section~\ref{sec:labels}. For $U\subseteq Q$ with $\one\in U$, $\zero\notin U$ put
+\begin{equation}\label{eq:f}
+f(U)=\min\{c_Q(\delta V_1)+w(U\sd V_1):\ \one\in V_1\subseteq Q,\ \zero\notin V_1\}.
+\end{equation}
+By \eqref{eq:F4}, $f(\{\one\})\ge S(A)-w(\one)$ and $f(Q\setminus\{\zero\})\ge S(B)-w(\zero)$. With \eqref{eq:F5},
+\begin{equation}\label{eq:2g}
+2g\ \le\ f(\{\one\})+f(Q\setminus\{\zero\})-w(\Qi).
+\end{equation}
+
+\emph{What is enough.} We look for $c'\ge0$ on the twelve cube edges with
+\begin{align}
+&c'(\delta U)\ge f(U)-g &&\text{for all }U\subseteq Q,\ \one\in U,\ \zero\notin U; \label{eq:A1}\\
+&c'(\delta M)\ge w(M) &&\text{for all }M\subseteq\Qi; \label{eq:A2}\\
+&c'(\delta H_i)\le c_Q(\delta H_i)-g &&\text{for }i=1,2,3. \label{eq:A3}
+\end{align}
+Then $G'=G(c')$ has the required properties. Property (a) is \eqref{eq:H}, and (c) is Lemma~\ref{lem:wedge}, since \eqref{eq:pull} is \eqref{eq:A2}. For (b) let $U\cup O$ be an $AZ$-cut of $G'$ and let $V_1$ attain the minimum in $f(U)$. By \eqref{eq:F1} and \eqref{eq:F2},
+\begin{align*}
+S(AZ)&\le c_Q(\delta V_1)+\beta(V_1,O)\le c_Q(\delta V_1)+w(U\sd V_1)+\beta(U,O)\\
+&=f(U)+\beta(U,O)\le c'(\delta U)+\beta(U,O)+g .
+\end{align*}
+
+\emph{Duality.} Suppose that \eqref{eq:A1}--\eqref{eq:A3} has no solution. By Farkas' lemma there are numbers $y_U,\nu_M,z_i\ge0$ such that for every cube edge $\eta$, with $i$ its direction,
+\begin{equation}\label{eq:dualedge}
+\sum_Uy_U\,[\eta\in\delta U]+\sum_M\nu_M\,[\eta\in\delta M]\ \le\ z_i ,
+\end{equation}
+and, with $|y|=\sum_Uy_U$, $|z|=z_1+z_2+z_3$ and $\theta=|z|-|y|$,
+\begin{equation}\label{eq:dualval}
+\sum_Uy_Uf(U)+\sum_M\nu_Mw(M)+\theta g\ >\ \sum_iz_i\,c_Q(\delta H_i).
+\end{equation}
+Summing \eqref{eq:dualedge} along a path of three cube edges from $\zero$ to $\one$ gives $|y|\le|z|$, because each $\delta U$ meets the path. So $\theta\ge0$. Let $r=\theta/2$. By \eqref{eq:2g}, a contradiction follows once we prove
+\begin{equation}\label{eq:goalA}
+\sum_Uy_Uf(U)+r f(\{\one\})+r f(Q\setminus\{\zero\})\ \le\ \sum_iz_i\,c_Q(\delta H_i)+r\,w(\Qi)-\sum_M\nu_Mw(M).
+\end{equation}
+
+\emph{Sets $\Pi(x)$.} Let $\Omega$ be an interval of length $|z|=|y|+2r$, divided into pieces: one of length $y_U$ for each $U$, one of length $r$ for the set $\{\one\}$ and one of length $r$ for the set $Q\setminus\{\zero\}$. For $\omega\in\Omega$ let $U_\omega$ be the set of its piece, and let
+$\Pi(x)=\{\omega:x\in U_\omega\}$. Then $\Pi(\one)=\Omega$ and $\Pi(\zero)=\emptyset$. Write $|\cdot|$ for length and put
+\[ z(x)=\sum_{i:\,x_i=1}z_i,\quad n(x)=\sum_{M\ni x}\nu_M,\quad d(x)=|\Pi(x)|-z(x),\quad \rho(x)=r-n(x)\qquad(x\in\Qi). \]
+\begin{itemize}[itemsep=2pt]
+\item[(i)] $|d(x)|\le\rho(x)$ for $x\in\Qi$. The part of $\Pi(x)$ in the pieces of the $U$'s has length $|\Pi(x)|-r$. Summing \eqref{eq:dualedge} along a shortest path from $\zero$ to $x$ gives $|\Pi(x)|-r+n(x)\le z(x)$. Along a shortest path from $x$ to $\one$ it gives $|y|-(|\Pi(x)|-r)+n(x)\le|z|-z(x)$, that is $-d(x)\le\rho(x)$.
+\item[(ii)] Let $x<x'$ be neighbours in $\Qi$, with direction $i$. Inequality \eqref{eq:dualedge} gives $|\Pi(x)\sd\Pi(x')|+|n(x)-n(x')|\le z_i$. Since $|\Pi(x')|-|\Pi(x)|=d(x')-d(x)+z_i$, we get
+\begin{equation}\label{eq:b}
+2\,|\Pi(x)\setminus\Pi(x')|\ \le\ d(x)-d(x')-|n(x)-n(x')| .
+\end{equation}
+\end{itemize}
+
+\emph{Repair.} The set $\Qi$ consists of three labels of level $1$ (one coordinate equal to $1$) and three of level $2$. Each label has exactly two neighbours in the other level. For each of the six pairs $x<x'$ divide $\Pi(x)\setminus\Pi(x')$ into two halves. Remove one half from $\Pi(x)$ and add the other half to $\Pi(x')$. Call the new sets
+$\Pi_1(x)=\Pi(x)\setminus R(x)$ at level $1$ and $\Pi_1(x')=\Pi(x')\cup R(x')$ at level $2$. Then $\Pi_1(x)\subseteq \Pi_1(x')$ for every pair $x<x'$. By \eqref{eq:b}, by $-d(x')\le r-n(x')$, and by $n(x')+|n(x)-n(x')|\ge n(x)$, each of the two halves at $x$ has length at most $\frac14(d(x)+\rho(x))$. The same argument applies at $x'$. Hence
+\begin{equation}\label{eq:R}
+|R(x)|\le\tfrac12(d(x)+\rho(x))\ \text{ at level }1,\qquad |R(x')|\le\tfrac12(\rho(x')-d(x'))\ \text{ at level }2 .
+\end{equation}
+Next we correct the lengths to $z(x)$, in this order.
+\begin{enumerate}[itemsep=1pt]
+\item A level $1$ set longer than $z(x)$ is shrunk to length $z(x)$. A level $2$ set shorter than $z(x')$ is enlarged to length $z(x')$. Inclusions are kept.
+\item A level $2$ set longer than $z(x')$ is shrunk to length $z(x')$ by removing points outside the two level $1$ sets below it. This is possible, since by step 1 the union of these two sets has length at most $z(x')$.
+\item A level $1$ set shorter than $z(x)$ is enlarged to length $z(x)$ inside the intersection of the two level $2$ sets above it. These now have exact lengths $z(x')$, $z(x'')$, so the intersection has length at least $z(x')+z(x'')-|z|=z(x)$.
+\end{enumerate}
+Call the result $\Psi(x)$, and put $\Psi(\one)=\Omega$, $\Psi(\zero)=\emptyset$. Then $|\Psi(x)|=z(x)$ and $\Psi(x)\subseteq\Psi(x')$ for $x<x'$. So
+\begin{equation}\label{eq:psi}
+|\Psi(x)\sd\Psi(x')|=z_i\ \text{ on every cube edge of direction }i .
+\end{equation}
+Moreover $|\Pi(x)\sd\Psi(x)|\le\rho(x)$ for $x\in\Qi$. At level $1$, if $|\Pi_1(x)|\ge z(x)$ then $\Psi(x)\subseteq\Pi(x)$ and the change is $d(x)\le\rho(x)$. Otherwise the change is at most $|R(x)|+(z(x)-|\Pi(x)|+|R(x)|)=2|R(x)|-d(x)\le\rho(x)$. At level $2$, if
+$|\Pi_1(x)|\le z(x)$ then $\Psi(x)\supseteq\Pi(x)$ and the change is $-d(x)\le\rho(x)$. Otherwise it is at most $2|R(x)|+d(x)\le\rho(x)$.
+
+\emph{End of the proof.} Put $U'_\omega=\{x:\omega\in\Psi(x)\}$, so that $\one\in U'_\omega$ and $\zero\notin U'_\omega$. By \eqref{eq:f}, $f(U_\omega)\le c_Q(\delta U'_\omega)+w(U_\omega\sd U'_\omega)$. Integrate over $\Omega$. The left side becomes the left side of \eqref{eq:goalA}. By \eqref{eq:psi} and the triangle inequality along a shortest path between two labels $x,y$,
+\[ \int_\Omega c_Q(\delta U'_\omega)\,d\omega=\sum_{\{x,y\}}c_Q(x,y)\,|\Psi(x)\sd\Psi(y)|\le\sum_{\{x,y\}}c_Q(x,y)\sum_{i:\,x_i\ne y_i}z_i=\sum_iz_i\,c_Q(\delta H_i). \]
+Finally $\int_\Omega w(U_\omega\sd U'_\omega)\,d\omega=\sum_{x\in\Qi}w(x)\,|\Pi(x)\sd\Psi(x)|\le\sum_{x\in\Qi}w(x)(r-n(x))=r\,w(\Qi)-\sum_M\nu_Mw(M)$. This proves \eqref{eq:goalA}.
+\end{proof}
+
+\begin{remark}[Four regions]\label{rem:sharp}
+The statement of Theorem~\ref{thm:three} is false for four regions. The inequality (14) of \cite{JC},
+\begin{multline}\label{eq:14}
+5S_{ACDE}+4S_{BCDF}+4S_{BCEG}+5S_{ACFG}\\ \ge\ 4S_{B}+2S_{ADE}+3S_{ACEF}+2S_{BCDEF}+S_{ACDG}+2S_{AFG}+2S_{BCEFG},
+\end{multline}
+is valid, takes the value $2$ on $\bell$, and has four positive regions, all of which separate $A$ from $B$. It is saturated by a graph with $I(A:B)=2$ and both sides equal to $152$ (Section~\ref{sec:example}), so $\eqref{eq:14}-I(A:B)$ is not valid. We do not know whether four regions can occur for a facet. Inequality \eqref{eq:14} is not a facet: it takes the value $2$ on the Bell pair of $A$ and $D$, and only two of its
+positive regions, $BCDF$ and $ACFG$, separate $A$ from $D$, so $\eqref{eq:14}-I(A:D)$ is valid by Corollary~\ref{cor:four}. The seven explicit facets printed in \cite{JC} have between $8$ and $10$ positive regions that separate $A$ from $B$.
+\end{remark}
+
+\section{Wedges with at most one cycle in each component}\label{sec:cycle}
+The theorem of this section has a condition on the graph and not on the inequality. Let $K$ be a minimum $AB$-cut and let
+\[ I_K=G[K\setminus\{A,B\}] \]
+be the graph on the vertices of $K$ other than $A,B$, with the edges of positive weight, parallel edges merged. A connected graph with $n$ vertices and $k$ edges has $k-n+1$ independent cycles.
+
+The next statement deletes $A$ and $B$ from the wedge first. This matters: cycles through $A$ or $B$ are allowed.
+
+\begin{theorem}\label{thm:cycle}
+Let $G$ be a graph with $I(A:B)=2g$, and let $K$ be a minimum $AB$-cut such that every connected component of $I_K$ has at most as many edges as vertices, that is, at most one independent cycle. Then $S_G-g\,\bell$ is realised by $G$ itself with some weights inside $K$ lowered.
+\end{theorem}
+\begin{proof}
+\emph{Set-up.} Consider the pairs $(c',\xi)$ where $0\le c'\le c$, $c'=c$ on all pairs that do not lie inside $K$, $0\le\xi\le g$, and $c'$ realises $S_G-\xi\bell$. They form a compact set that contains $(c,0)$. Choose one with $\xi$ largest and suppose $\xi<g$. Replace $c$ by this $c'$ and $g$ by $g-\xi>0$. The weight $\delta(K)$ and the entropy $S(AB)$ have not changed, so
+$K$ is still a minimum $AB$-cut. Replace $K$ by the intersection of all minimum $AB$-cuts, which by \eqref{eq:submod} is a minimum $AB$-cut contained in $K$. The new $I_K$ is a subgraph of the old one, so each of its components still has at most as many edges as vertices. We show that for some $d>0$ the vector $S-d\,\bell$ is realised after lowering weights inside $K$ further. Then
+$I(A:B)\ge0$ for the new graph gives $d\le g$, and this contradicts the choice of $\xi$.
+
+\emph{Step 1: regions that do not separate.} By Lemma~\ref{lem:small} all entropies $S(Y)$, $Y\subseteq T$, stay the same if the weights inside $K$ are lowered by a sufficiently small amount.
+
+\emph{Step 2: allowed steps.} A \emph{tight cut} is a minimum $AX$-cut for some $X\subseteq T$. It contains $A$ and not $B$. Let $xy$ be an edge of positive weight inside $K$. The step $x\to y$ is \emph{allowed} if no tight cut contains $y$ but not $x$, and \emph{blocked} otherwise. Suppose some simple path from $A$ to $B$ inside $K$ consists of allowed steps. A tight cut contains $A$, and once the path has left it the path cannot enter it again. So every
+tight cut cuts exactly one edge of the path. Lower all weights on the path by $d>0$. The tight cuts lose exactly $d$. Every other $AX$-cut exceeds $S(AX)$ by a positive amount and loses at most $d$ times the length of the path, so for small $d$ it stays above $S(AX)-d$. So $S(AX)$ drops by exactly $d$ for all $X\subseteq T$. With Step 1 the new entropy vector is $S-d\,\bell$, and we are done.
+
+Otherwise let $R$ be the set of vertices of $K$ that can be reached from $A$ by allowed steps. Then $A\in R$ and $B\notin R$. Let $\cE$ be the set of edges $xy$ of positive weight with $x\in R$ and $y\in K\setminus R$. For each of them the step $x\to y$ is blocked: some tight cut contains $y$ but not $x$. In particular $x\ne A$ and $y\ne B$. Also $x\neq B$ and $y\ne A$. So $A$ has no neighbour in $K\setminus R$, $B$ has no neighbour in $R$, and all edges of $\cE$ lie in $I_K$.
+
+\emph{Step 3: an inequality.} The inequality \eqref{eq:star} below holds for every choice of the tight cuts $C_{\mathsf N}$. The choice that we need is made in Step 4. Let $\cN$ be the set of connected components of $G[R\setminus\{A\}]$ and of $G[K\setminus(R\cup\{B\})]$. For each $\mathsf N\in\cN$ choose any tight cut $C_{\mathsf N}$. Let $\rev(\mathsf N)$ be the total weight of the edges $xy\in\cE$ ($x\in R$, $y\notin R$) that have an end in $\mathsf N$ and satisfy $x\notin C_{\mathsf N}$, $y\in C_{\mathsf N}$. We claim
+\begin{equation}\label{eq:star}
+g\ \le\ c(\cE)-\sum_{\mathsf N\in\cN}\rev(\mathsf N).
+\end{equation}
+Put $M_{\mathsf N}=\mathsf N\setminus C_{\mathsf N}$ if $\mathsf N\subseteq R$, and $M_{\mathsf N}=\mathsf N\cap C_{\mathsf N}$ otherwise. Let $\mathsf N\subseteq R$. Then $C_{\mathsf N}\cup M_{\mathsf N}$ is a cut for the same region, so $M_{\mathsf N}$ has at least as much weight to the vertices outside $C_{\mathsf N}\cup M_{\mathsf N}$ as to $C_{\mathsf N}$. Therefore
+\[ w(M_{\mathsf N})\ \ge\ c(M_{\mathsf N},K\cap C_{\mathsf N})-c(M_{\mathsf N},K\setminus(C_{\mathsf N}\cup M_{\mathsf N})). \]
+The neighbours of $M_{\mathsf N}$ in $K\setminus M_{\mathsf N}$ are $A$ and vertices of $\mathsf N\setminus M_{\mathsf N}$, which lie in $C_{\mathsf N}$, and ends $y\notin R$ of edges in $\cE$. Hence
+\begin{equation}\label{eq:wM}
+w(M_{\mathsf N})\ \ge\ c(M_{\mathsf N},\{A\})+c(M_{\mathsf N},\mathsf N\setminus M_{\mathsf N})+\sum_{xy\in\cE,\ x\in M_{\mathsf N}}\pm\,c(xy),
+\end{equation}
+with the sign $+$ if $y\in C_{\mathsf N}$ and $-$ if not. For $\mathsf N\subseteq K\setminus R$ we compare $C_{\mathsf N}$ with $C_{\mathsf N}\setminus M_{\mathsf N}$ in the same way. This gives \eqref{eq:wM} with $B$ in place of $A$ and with the sum over the edges $xy\in\cE$ with $y\in M_{\mathsf N}$, where the sign is $+$ if $x\notin C_{\mathsf N}$ and $-$ if not.
+
+Let $M=\bigcup_{\mathsf N}M_{\mathsf N}$, $R'=R\setminus M$ and $L'=K\setminus(R\cup M)$. Then $R'$ is an $A$-cut and $L'$ is a $B$-cut, so
+\[ S(A)+S(B)\le\delta(R')+\delta(L')=w(K)-w(M)+c(M,K\setminus M)+2c(R',L'),\qquad w(K)=S(AB), \]
+and thus $2g\le c(M,K\setminus M)+2c(R',L')-w(M)$. Insert \eqref{eq:wM} for $w(M)=\sum_{\mathsf N}w(M_{\mathsf N})$. The edges between $M$ and $A$, between $M$ and $B$, and inside one $\mathsf N$ cancel. All remaining edges are in $\cE$. An edge $xy\in\cE$ with $j$ ends in $M$ contributes $(2-j)c(xy)$ to the first two terms. Let $\rho$ be the number of its ends that are counted in some $\rev(\mathsf N)$. The end $x$, lying in $\mathsf N$, is counted if and only if $x\in M_{\mathsf N}$ and its sign in
+\eqref{eq:wM} is $+$. The same holds for $y$. So the signs of the $j$ ends add up to $2\rho-j$, and the edge contributes $\bigl((2-j)-(2\rho-j)\bigr)c(xy)=(2-2\rho)c(xy)$ in total. Summing over $\cE$ gives \eqref{eq:star}.
+
+\emph{Step 4: counting.} The members of $\cN$ partition the vertices of $I_K$, and the edges of $I_K$ between different members of $\cN$ are exactly those of $\cE$. Contract every $\mathsf N\in\cN$ to a point. This gives a graph with vertex set $\cN$ and edge set $\cE$, in which parallel edges may occur. Contracting a connected set with $n$ vertices removes $n-1$ vertices and at least $n-1$ edges. So each component of the
+new graph still has at most as many edges as vertices, and its edges can be assigned to pairwise different end points: in a tree, orient the edges away from a root and assign each edge to its head; with one cycle, orient the cycle cyclically and all other edges away from it. If $\eta=xy\in\cE$ is assigned to $\mathsf N$, choose for $C_{\mathsf N}$ a tight cut that contains $y$ and not $x$. Then $\rev(\mathsf N)\ge c(\eta)$. For the other $\mathsf N$
+choose any tight cut. Now $\sum_{\mathsf N}\rev(\mathsf N)\ge c(\cE)$, and \eqref{eq:star} gives $g\le0$, a contradiction.
+\end{proof}
+
+\begin{corollary}\label{cor:quant}
+Let $K$ be any minimum $AB$-cut, let $l=\sum_J\max(0,k_J-n_J)$, where the sum runs over the components $J$ of $I_K$ with $n_J$ vertices and $k_J$ edges, and let $\mu$ be the largest weight of an edge of $I_K$, with $\mu=0$ if there is no edge. Then $S_G-\xi\,\bell$ is realisable for some $\xi$ with $\max(0,g-l\mu)\le\xi\le g$.
+\end{corollary}
+\begin{proof}
+Take $\xi$ largest as in the set-up. If $\xi<g$, there is no path of allowed steps, and \eqref{eq:star} holds for the new weights with $g-\xi$ in place of $g$. The number $l$ does not grow when edges or vertices are deleted or connected sets are contracted. For $\max(0,k_J-n_J)$ is the number of independent cycles of $J$ less one, or $0$ if there is no cycle. If a component splits, the numbers of cycles of the pieces add up to at most the old one, and at least one is subtracted if any piece has a cycle. A contraction of a connected set with $n$ vertices removes $n-1$ vertices and at least $n-1$ edges. So all but at most $l$ edges of $\cE$ can be assigned as in Step 4: in a component of the contracted graph with more edges than vertices, assign the edges of a connected spanning subgraph with exactly one cycle. The unassigned edges have weight at most $\mu$ each. Hence $g-\xi\le l\mu$.
+\end{proof}
+
+\begin{corollary}\label{cor:cycles}
+Let $e$ be valid with $e(\bell)>0$, and let $G$ be a graph with $e(S_G)=0$ and $I(A:B)>0$. Then for every minimum $AB$-cut $K$ some component of $I_K$ has at least two independent cycles.
+\end{corollary}
+\begin{proof}
+Otherwise $S_G-g\bell$ is realisable by Theorem~\ref{thm:cycle}, and $e(S_G-g\bell)=-g\,e(\bell)<0$.
+\end{proof}
+
+\begin{remark}\label{rem:tree}
+Theorem~\ref{thm:cycle} contains the theorem of \cite[Suppl.~A]{JC} that the Bell pair can be removed from every tree graph with a forest as result. There a party may have many external vertices. If these are identified, $I_K$ is a subgraph of the tree and has no cycle, and the graph with lowered weights is again a forest. The theorem does not say that two cycles prevent the removal. It is sharp in the sense that there is a graph with exactly two independent cycles in $I_K$ from which nothing can be removed, see
+Section~\ref{sec:example}.
+\end{remark}
+
+\section{Negative regions covered by two chains}\label{sec:two}
+The theorem of this section is a corollary of the locking theorem for multiflows. We recall that theorem first.
+
+\subsection{The locking theorem}\label{sec:lock}
+A \emph{multiflow} in $G$ is a finite set of paths, each joining two different parties, with values $\ge0$ such that the total value on every edge is at most its weight. In the language of \cite{CHHHSW,HHH} it is a configuration of bit threads. We may take the paths to be simple, since leaving out a closed part of a path lowers the load of the edges and keeps the ends. For $\emptyset\neq R\subsetneq P$ the total value of the paths that join $R$ to $P\setminus R$ is at most $S_G(R)$, because each of them crosses every $R$-cut.
+The multiflow \emph{locks} $R$ if equality holds, that is, if the threads fill the RT surface of $R$. To lock $R$ is the same as to lock $P\setminus R$. Two sets $R,R'\subset P$ \emph{cross} if none of $R\setminus R'$, $R'\setminus R$, $R\cap R'$, $P\setminus(R\cup R')$ is empty. This does not change if one of them is replaced by its complement. Sets with one element cross nothing.
+Two regions $AZ$, $AZ'$ with $Z,Z'\subseteq T$ cross if and only if $Z$ and $Z'$ are incomparable, because $A$ lies in both and $B$ in neither.
+
+\medskip\noindent\textbf{Locking theorem} (Karzanov and Lomonosov \cite{KL}; see \cite[Thm.~1.1]{Hirai}, \cite[Thm.~A.1 and Cor.~A.3]{HHH} and \cite{FKS}). \emph{Let $\mathcal L$ be a family of nonempty proper subsets of $P$ with no three pairwise crossing members. Then every graph has a multiflow that locks all members of $\mathcal L$.}
+
+\medskip
+Conversely, a family with three pairwise crossing members cannot be locked in every graph \cite{Hirai,HHH}. In \cite{HHH} the theorem is proved for rational weights, and the case of real weights is left open there; \cite{Hirai} states it for real weights. The passage from rational to real weights is short. For real weights $c$ take rational weights $c_n\to c$, with $c_n=0$ where $c=0$, and multiflows on simple paths that lock $\mathcal L$ for $c_n$. There are finitely many simple paths, and their values are bounded. So a subsequence converges to a multiflow for $c$. It locks $\mathcal L$, because minimum cuts are continuous in the weights.
+
+\subsection{The theorem}
+\begin{theorem}[a corollary of the locking theorem]\label{thm:two}
+Let $G$ be a graph with $I(A:B)=2g$, let $K$ be a minimum $AB$-cut, and let $\cF$ be a family of subsets of $T$ that is a union of two chains under inclusion. There is a graph $G'$, equal to $G$ with some weights inside $K$ lowered (possibly none, for instance if $g=0$), with
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item $S'(AX)\le S(AX)-g$ for every $X\subseteq T$;
+\item $S'(AZ)=S(AZ)-g$ for every $Z\in\cF$;
+\item $S'(Y)=S(Y)$ for every $Y\subseteq T$, and in particular $S'(AB)=S(AB)$.
+\end{enumerate}
+\end{theorem}
+\begin{corollary}\label{cor:two}
+Let $e$ be valid, and suppose that its negative regions that separate $A$ from $B$, written as $AZ$, are covered by two chains. Then $e-\tfrac12e(\bell)\,i_{AB}$ is valid. Nothing is assumed about the other regions of $e$.
+Hence a facet with $e(\bell)>0$ that is not a multiple of $i_{AB}$ has three negative regions $AZ,AZ',AZ''$ with $Z,Z',Z''$ pairwise incomparable.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:two} with $\cF=\{Z\subseteq T:e_{AZ}<0\}$. By (a) to (c), $G'$ has the properties that Lemma~\ref{lem:compare} asks for. For the last claim use Dilworth's theorem \cite{Dil}: a finite family of sets without three pairwise incomparable members is a union of two chains.
+\end{proof}
+
+\noindent\emph{Idea.} Two chains are exactly what is needed to lock the regions $AZ$. By Dilworth's theorem $\cF$ is a union of two chains if and only if no three of the regions $AZ$, $Z\in\cF$, cross pairwise. So there are bit threads that fill the RT surfaces of $A$, of $B$ and of all $AZ$ at once.
+The surface of $AB$ is too small for all the threads that leave $A$ and $B$, and it follows that threads of value $g$ go from $A$ to $B$ without leaving the wedge of $AB$. We take them out, together with the part of the weights that they use. Each $S(AZ)$ then drops by exactly $g$, since the other threads still fill its surface.
+The other regions need no locking. Every $S(AX)$ drops by at least $g$, because each of these threads crosses each surface that separates $A$ from $B$. The entropies $S(Y)$ with $Y\subseteq T$ could drop as well if all threads were taken out at once. Therefore we take out a little at a time. By Lemma~\ref{lem:small} this keeps every $S(Y)$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:two}]
+\emph{Set-up: a largest total extraction.} The sets $\emptyset$ and $T$ are comparable with every subset of $T$. So we may assume that they lie in $\cF$, which remains a union of two chains. Consider all pairs $(c',\xi)$ for which $0\le c'\le c$, $c'=c$ on all pairs of vertices that do not lie inside $K$, $0\le\xi\le g$, and the entropies $S'$ of the graph $(V,c')$ satisfy
+\begin{equation}\label{eq:extract}
+S'(AX)\le S(AX)-\xi,\qquad S'(AZ)=S(AZ)-\xi,\qquad S'(Y)=S(Y)\qquad(X,Y\subseteq T,\ Z\in\cF).
+\end{equation}
+An entropy is the minimum of finitely many linear functions of the weights, so it is continuous. Hence these pairs form a closed and bounded set. It contains $(c,0)$. So there is a pair $(c_1,\xi)$ in it with $\xi$ largest. We show that $\xi=g$. Then $(V,c_1)$ is the graph $G'$ that we want.
+
+Suppose $\xi<g$. Let $G_1=(V,c_1)$, let $S_1$ be its entropies, and let $g_1=g-\xi>0$. We have $\emptyset\in\cF$ and $A\emptyset=\{A\}$, so $S_1(A)=S(A)-\xi$. We have $T\in\cF$, and $AT$ is the complement of $B$, so $S_1(B)=S(B)-\xi$. The third part of \eqref{eq:extract} with $Y=T$ gives $S_1(AB)=S(AB)$. So
+\begin{equation}\label{eq:gone}
+S_1(A)+S_1(B)-S_1(AB)=2g_1>0 .
+\end{equation}
+The weight $\delta(K)$ has not changed, and it equals $S(AB)=S_1(AB)$. So $K$ is a minimum $AB$-cut of $G_1$ too. Let $K_1\subseteq K$ be the smallest minimum $AB$-cut of $G_1$, as in Lemma~\ref{lem:small}. We shall find a number $d>0$ and weights $0\le c_2\le c_1$, equal to $c_1$ on all pairs that do not lie inside $K_1$, such that the entropies $S_2$ of $(V,c_2)$ satisfy
+\begin{equation}\label{eq:onestep}
+S_2(AX)\le S_1(AX)-d,\quad S_2(AZ)=S_1(AZ)-d,\quad S_2(Y)=S_1(Y)\qquad(X,Y\subseteq T,\ Z\in\cF).
+\end{equation}
+Then $c_2$ satisfies \eqref{eq:extract} with $\xi+d$ in place of $\xi$. As in \eqref{eq:gone}, the mutual information of $A$ and $B$ in $(V,c_2)$ is $2(g_1-d)$. It is not negative, so $\xi+d\le g$. This contradicts the choice of $\xi$.
+
+\emph{Step 1: a multiflow.} The regions $AZ$ with $Z\in\cF$ are nonempty proper subsets of $P$. Among any three of them two belong to the same chain, and these do not cross. So by the locking theorem $G_1$ has a multiflow on simple paths that locks all $AZ$, $Z\in\cF$. As $\emptyset,T\in\cF$, it locks $\{A\}$ and $\{B\}$.
+
+\emph{Step 2: paths inside the wedge.} Let $\varphi$ be the total value of the paths between $A$ and $B$, and $\varphi_{\mathrm{out}}$ the total value of those among them that leave $K_1$. Let $a$ and $b$ be the total values of the paths from $A$ to $T$ and from $B$ to $T$. Since $\{A\}$ and $\{B\}$ are locked,
+\[ S_1(A)=\varphi+a,\qquad S_1(B)=\varphi+b . \]
+Recall that $K_1\cap P=\{A,B\}$. A path from $A$ or $B$ to a party in $T$ has at least one edge between $K_1$ and $V\setminus K_1$. A path between $A$ and $B$ that leaves $K_1$ has at least two. The total weight of these edges is $S_1(AB)$. So $a+b+2\varphi_{\mathrm{out}}\le S_1(AB)$, and
+\begin{equation}\label{eq:count}
+2(\varphi-\varphi_{\mathrm{out}})\ \ge\ (S_1(A)-a)+(S_1(B)-b)+(a+b-S_1(AB))=2g_1>0 .
+\end{equation}
+Hence some path $\pi$ between $A$ and $B$ has a positive value $v$ and all its vertices in $K_1$.
+
+\emph{Step 3: a small step.} Let $0<d\le v$, and let $c_2$ be $c_1$ lowered by $d$ on every edge of $\pi$. The total value on an edge of $\pi$ is at least $v$ and at most its weight, so $c_2\ge0$. All edges of $\pi$ lie inside $K_1$. We check \eqref{eq:onestep}.
+
+Let $X\subseteq T$ and let $U$ be a minimum $AX$-cut of $G_1$. It contains $A$ and not $B$, so $\pi$ has an edge between $U$ and $V\setminus U$. So the weight of $U$ drops by at least $d$, and $S_2(AX)\le S_1(AX)-d$.
+
+Let $Z\in\cF$. If we lower the value of $\pi$ by $d$, we get a multiflow for the weights $c_2$. The path $\pi$ joins $A\in AZ$ to $B\notin AZ$. So the total value of the paths that join $AZ$ to its complement was $S_1(AZ)$ and is now $S_1(AZ)-d$. Therefore $S_2(AZ)\ge S_1(AZ)-d$. With $X=Z$ in the previous paragraph we get equality.
+
+Finally, the weights have changed only inside $K_1$ and by at most $d$. By Lemma~\ref{lem:small}, applied to $G_1$ and $K_1$, we have $S_2(Y)=S_1(Y)$ for all $Y\subseteq T$ if $d$ is small enough. This proves \eqref{eq:onestep}.
+\end{proof}
+
+Estimates like \eqref{eq:count} are known. Cui et al.\ show, for four regions, that in a multiflow that locks all single regions the paths between $A$ and $B$ have a total value of at least $\frac12I(A:B)$ \cite[eq.~(3.30)]{CHHHSW}, and for three regions they place these paths inside the wedge of $AB$ \cite[Section~3.1]{CHHHSW}.
+
+\begin{remark}\label{rem:leantwo}
+Theorem~\ref{thm:two} has a second proof, which does not use the locking theorem. It replaces the inside of the wedge by a cube of labels and finds the new weights with a linear program, in the manner of the proof of Theorem~\ref{thm:three}. That proof has been formalised in Lean, see Section~\ref{sec:lean}. It gives a graph $G'$ with (a), (b) and (c), but it does not show that lowering weights of $G$ is enough.
+\end{remark}
+
+\subsection{Negative regions of any kind}
+If the negative regions that do not separate $A$ from $B$ are restricted as well, the locking theorem gives more.
+\begin{corollary}[of the locking theorem]\label{cor:lock}
+Let $e$ be a linear functional whose negative regions, separating or not, contain no three pairwise crossing members.
+\begin{enumerate}[label=\textup{(\roman*)},itemsep=1pt]
+\item $e$ is valid if and only if $e(b_{pq})\ge0$ for every pair $p,q$ of parties.
+\item If $e$ is valid, then $e=e_0+\sum_{\{p,q\}}\frac12e(b_{pq})\,i_{pq}$ with a valid superbalanced inequality $e_0$. So all Bell parts can be removed.
+\item If $e$ is a facet, it is superbalanced or a multiple of some $i_{pq}$.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+Bell vectors are realisable, so a valid $e$ is nonnegative on them. Let $e(b_{pq})\ge0$ for all pairs, let $G$ be a graph and $S=S_G$. One-element sets cross nothing. So there is a multiflow that locks all negative regions of $e$ and all one-element sets. Let $\varphi_{pq}$ be the total value of its paths between $p$ and $q$. Then $\sum_{p\in R,\,q\notin R}\varphi_{pq}\le S(R)$ for every $R$, with equality for the negative regions of $e$. Hence
+\[ e(S)\ \ge\ \sum_Re_R\sum_{p\in R,\,q\notin R}\varphi_{pq}=\sum_{\{p,q\}}\varphi_{pq}\,e(b_{pq}). \]
+Since $\{p\}$ and $\{q\}$ are locked, the paths between $\{p,q\}$ and the other parties have the total value $S(p)+S(q)-2\varphi_{pq}$, and this is at most $S(pq)$. So $\varphi_{pq}\ge\frac12i_{pq}(S)$, as in \cite[eq.~(3.30)]{CHHHSW}, and
+$e(S)\ge\sum_{\{p,q\}}\frac12e(b_{pq})\,i_{pq}(S)\ge0$. This proves (i), and it shows that $e_0$ in (ii) is valid. The functional $i_{pq}$ has the value $2$ on $b_{pq}$ and $0$ on all other Bell vectors, so $e_0$ is superbalanced. (iii) follows from (ii) and the definition of a facet.
+\end{proof}
+
+This too is a direct application of a known theorem, by a known method. Headrick, Held and Herman \cite{HHH} prove inequalities by locking and point out which known inequalities have no crossing triple among their negative terms. We add only the conclusions about Bell pairs.
+
+The hypothesis is needed in (i). The combination $S_A+S_B+S_C+S_{ABC}-S_{AB}-S_{BC}-S_{CA}$ vanishes on every Bell pair, its three negative regions cross pairwise, and it has the value $4-6$ on the star with four legs of weight $1$.
+
+\begin{remark}\label{rem:lock}
+For regions that separate $A$ from $B$ the hypotheses of Corollaries~\ref{cor:two} and~\ref{cor:lock} are the same, by Dilworth's theorem. Corollary~\ref{cor:two} allows arbitrary negative regions that do not separate $A$ from $B$, and these may contain crossing triples. No locking is needed for them. The region $AB$ is not locked either. In general it cannot be locked together with the $AZ$: if $Z_1,Z_2\in\cF$ are incomparable, then $AB$, $AZ_1$, $AZ_2$ cross pairwise. The count \eqref{eq:count} takes its place.
+
+Corollary~\ref{cor:two} implies parts (ii) and (iii) of Corollary~\ref{cor:lock}. For let $e$ be valid, with negative regions as in Corollary~\ref{cor:lock}. Then $e-\frac12e(\bell)\,i_{AB}$ is valid by Corollary~\ref{cor:two}. Since $e(\bell)\ge0$, it has no negative regions besides those of $e$ and possibly $\{A\}$ and $\{B\}$, which cross nothing. So the step can be repeated for all pairs of parties. Part (i) does not follow in this way.
+\end{remark}
+
+\section{Three or four incomparable negative regions}\label{sec:sharp}
+Theorem~\ref{thm:two} cannot be extended to three pairwise incomparable sets if the number of parties is arbitrary. We give two examples. The first has nine parties, and four pairwise incomparable negative regions. The second has eleven parties, and three. The purifier is not counted here. \textbf{Both have more than six parties and do not settle the six-party question.}
+
+Three is also the threshold in the locking theorem: for any three pairwise crossing regions there is a graph on which they cannot be locked together \cite[Thm.~A.4]{HHH}. That fact does not imply the examples below. It denies one multiflow that fills three RT surfaces, while we deny that the Bell part can be removed, by whatever means. The difference is real. For $N=4$ and $N=5$ there are crossing triples of separating regions, for instance $A1,A2,A3$, and yet the Bell part can always be removed. The examples show that
+three is the threshold for the removal of the Bell part as well, if the number of parties is not bounded.
+
+\begin{proposition}\label{prop:data}
+Let $z_1,\dots,z_m\ge0$ and $b_1,\dots,b_n\ge0$, let $\zero$ and $\one$ be the vectors $(0,\dots,0)$ and $(1,\dots,1)$ in $\{0,1\}^m$, and let $p_k:\{0,1\}^m\to[0,b_k]$ for $k=1,\dots,n$ satisfy $p_k(\zero)=0$, $p_k(\one)=b_k$ and $\sum_k|p_k(x)-p_k(x')|\le z_i$ whenever $x,x'$ differ only in coordinate $i$. For every $q\in T$ let $x_q\in\{0,1\}^m$, and let $Z_1,\dots,Z_n\subseteq T$. Put $X_i=\{q\in T:(x_q)_i=1\}$ and
+\[ d_q=\sum_{k:\,q\in Z_k}(b_k-p_k(x_q))+\sum_{k:\,q\notin Z_k}p_k(x_q). \]
+Then the inequality
+\begin{equation}\label{eq:data}
+\sum_{i=1}^mz_i\,S(AX_i)+\sum_{q\in T}d_q\,S(q)-\sum_{k=1}^nb_k\,S(AZ_k)\ \ge\ 0
+\end{equation}
+is valid. Its value on $\bell$ is $\sum_iz_i-\sum_kb_k$.
+\end{proposition}
+\begin{proof}
+Let $G$ be a graph, let $U_i$ be a minimum $AX_i$-cut, and give every vertex $v\in V$ the label $\lambda(v)\in\{0,1\}^m$ with $\lambda(v)_i=1$ if and only if $v\in U_i$. Then $\lambda(A)=\one$, $\lambda(B)=\zero$ and $\lambda(q)=x_q$. For $0\le s<b_k$ the set $U_{k,s}=\{v:p_k(\lambda(v))>s\}$ contains $A$ and not $B$. For each $q\in Z_k$ outside $U_{k,s}$ we add a minimum cut of $\{q\}$ to it, and for each $q\in T\setminus Z_k$ in $U_{k,s}$ we remove such a cut. The result is an $AZ_k$-cut, and its weight
+is at most $\delta(U_{k,s})$ plus the sum of $S(q)$ over the parties $q$ that were moved. We integrate over $s$ and sum over $k$. This gives $\sum_kb_kS(AZ_k)\le\sum_{\{u,v\}}c(u,v)\sum_k|p_k(\lambda(u))-p_k(\lambda(v))|+\sum_qd_qS(q)$. The sum over $k$ is at most $\sum_{i:\lambda(u)_i\ne\lambda(v)_i}z_i$, so the first term is at most $\sum_iz_i\,\delta(U_i)=\sum_iz_iS(AX_i)$. The last claim is clear, since the regions $\{q\}$ do not separate $A$ from $B$.
+\end{proof}
+
+\begin{remark}
+Such data give a contraction map. Let $\varepsilon\in\{0,1\}^T$ stand for the regions $\{q\}$ on the left side of \eqref{eq:data}, and put $f_k(x,\varepsilon)=p_k(x)$ for $\varepsilon=0$. For a unit vector $\varepsilon=\varepsilon_q$ with $q\in T$ let $f_k(x,\varepsilon)$ be $\min(b_k,\,p_k(x)+b_k-p_k(x_q))$ if $q\in Z_k$, and $\max(0,\,p_k(x)-p_k(x_q))$ if not; for several unit vectors compose these maps. After division by $b_k$ this is a real contraction map in the sense of \cite{GHHS2} for \eqref{eq:data}, so the proposition is an instance of the general criterion proved there. We gave the short direct proof.
+\end{remark}
+
+\noindent\textbf{Four negative regions, nine parties.} Let $T$ consist of eight parties $0,1,\dots,7$, and write $123$ for $\{1,2,3\}$. Let $m=n=4$ and
+\begin{align*}
+&X_1,\dots,X_4=123,\ 145,\ 0246,\ 167, & z&=(4,3,3,4),\\
+&Z_1,\dots,Z_4=0467,\ 1356,\ 0237,\ 0245, & b&=(2,5,3,2).
+\end{align*}
+The labels $x_0,\dots,x_7$ are $0100,1011,0101,0001,0110,0010,1100,1000$, where coordinate $i$ is the $i$-th digit from the right. The values of $p_1,\dots,p_4$ at $0000,0001,0010,\dots,1111$ are
+\begin{center}\ttfamily 0001102221112222\quad 0111000102152225\quad 0302130322221323\quad 0021122201110222\end{center}
+and $(d_0,\dots,d_7)=(4,4,0,4,0,4,4,1)$. So \eqref{eq:data} is
+\begin{multline*}
+4S_{A123}+3S_{A145}+3S_{A0246}+4S_{A167}+4(S_0+S_1+S_3+S_5+S_6)+S_7\\ \ge\ 2S_{A0467}+5S_{A1356}+3S_{A0237}+2S_{A0245}.
+\end{multline*}
+It is valid by Proposition~\ref{prop:data}, its value on $\bell$ is $2$, and its four negative regions are pairwise incomparable. Now take the graph on the sixteen labels with $A$ at $1111$, $B$ at $0000$, each party $q\in T$ joined to its label $x_q$ with weight $1$, and with the cube edges
+\begin{center}\small
+0000--0001, 0000--0010, 0000--1000, 0001--0011, 0001--0101, 0010--0011, 0010--0110, 0011--0111, 0011--1011, 0100--0101, 0100--0110, 0100--1100, 0101--0111, 0110--0111, 1000--1001, 1000--1100, 1001--1011, 1011--1111, 1100--1101, 1101--1111
+\end{center}
+of weight $1$, $0000$--$0100$ of weight $2$ and $0111$--$1111$ of weight $3$. It has $S(A)=S(B)=5$ and $S(AB)=8$, so $I(A:B)=2$, and both sides of the inequality are equal to $108$ (exact, by enumeration of all cuts and by a separate flow program; file \anc{example_four.json}). So the inequality minus $I(A:B)$ has the value $-2$ on this graph and is not valid.
+
+\medskip\noindent\textbf{Three negative regions, eleven parties.} Here $|T|=10$, $m=6$, $n=3$, $z=(3,5,3,2,3,4)$ and $b=(4,9,5)$, so the value on $\bell$ is again $2$. The three sets $Z_k$ are pairwise incomparable. The complete data and a graph are in Appendix~\ref{app:three} and in the file \anc{example_three.json}. On this graph $S(A)=S(B)=6$ and $S(AB)=10$, so $I(A:B)=2$, and both sides of \eqref{eq:data} are equal to $198$. This was checked exactly by two separate programs.
+
+\medskip
+In both cases all negative regions separate $A$ from $B$. The second example shows that Corollary~\ref{cor:two} is false for three pairwise incomparable separating negative regions if it is to cover all numbers of parties, and that part (ii) of Corollary~\ref{cor:lock} is false for three pairwise crossing ones. For nine parties the first example shows the same for four regions; we do not know whether three are enough there. We do not claim that these inequalities are facets.
+
+\section{What a counterexample must look like}\label{sec:shape}
+\begin{corollary}\label{cor:shape}
+Let $e$ be a facet of the $N$-party holographic entropy cone with $e(\bell)>0$ for two parties $A,B$, and suppose that $e$ is not a multiple of $i_{AB}$. The purifier may be $A$, $B$ or any other party. Then:
+\begin{enumerate}[itemsep=2pt]
+\item $N\ge6$.
+\item At least four positive regions of $e$ separate $A$ from $B$.
+\item There is a graph with $e(S_G)=0$ and $I(A:B)>0$. For every such graph and every minimum $AB$-cut $K$, some connected component of $I_K$ has at least two independent cycles.
+\item Three negative regions of $e$ separate $A$ from $B$ and are pairwise incomparable, when each is named by the side that contains $A$. In particular $e$ has three pairwise crossing negative regions, and its negative regions that separate $A$ from $B$ do not form a chain.
+\end{enumerate}
+\end{corollary}
+Here a region and its complement count as one region, and equal regions have been collected.
+\begin{proof}
+(1) For $N\le5$ all facets are known \cite{Bao,HC5}, and those other than subadditivity are superbalanced, as recalled in Section~\ref{sec:intro}. A multiple of $i_{pq}$ with $\{p,q\}\ne\{A,B\}$ vanishes on $\bell$. (2) is Corollary~\ref{cor:four}.
+(3) If $i_{AB}$ vanished at all points of $\HN$ with $e(S)=0$, then $e-\kappa\,i_{AB}$ would be valid for small $\kappa>0$, because the polyhedral cone $\HN$ has finitely many extreme rays. Then $e$ would be a multiple of $i_{AB}$. So a graph as described exists, and Corollary~\ref{cor:cycles} applies.
+(4) is Corollary~\ref{cor:two}; if two regions are incomparable when named by the side of $A$, they are so when named by the side of $B$, and they cross.
+\end{proof}
+
+For $N=6$ this describes what a counterexample to superbalance would have to satisfy, with five parties in $T$. Whether one exists is the open question. For $N=7$ there are examples \cite{JC}. The seven facets printed there have $8$ to $10$ positive and $12$ to $15$ negative regions that separate $A$ from $B$. The proofs of Theorems~\ref{thm:three}, \ref{thm:cycle} and~\ref{thm:two} do not use the number of parties. Since the statement in question fails for $N=7$, a proof for $N=6$ has to use this
+number somewhere, and we have not found the place.
+
+\section{An exact certificate and small computations}\label{sec:cert}
+In this section ``exact'' means that the statement was verified in integer arithmetic by a program that does not depend on the solver that found the object. The data are in ancillary files. Each file has a small checker that uses only the standard library of Python and no floating point, and the checkers for graphs prove every minimum cut by a flow of the same value.
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}@{}}
+\toprule
+file in \path{anc/}&content, and what the checker does\\\midrule
+\path{graph_Sstar.json}&the graph with $49$ vertices that realises $S^\ast$; \path{check_graphs.py} computes all $127$ entropies\\
+\path{certificate_Sstar.json}&the $140$ labels, the numbers $a_J$, $b_\kappa$ and the sets $U_\kappa$ of Section~\ref{sec:nonreal}; \path{check_certificate.py} lists all labels again and tests \eqref{eq:cert1} and \eqref{eq:cert2}\\
+\path{graph_JC.json}&the graph $G_0$ of Section~\ref{sec:example}, inequality \eqref{eq:14} and its contraction map from \cite{JC}; \path{check_JC.py}\\
+\path{graphs_merged.json}&the $15$ six-party graphs of Section~\ref{sec:merged}; \path{check_graphs.py} compares them with $G_0$\\
+\path{example_four.json}, \newline\path{example_three.json}&the examples of Section~\ref{sec:sharp}; \path{check_examples.py} tests the hypotheses of Proposition~\ref{prop:data} and the values on the graphs\\
+\path{facets_five_parties.json}&the eight classes of facets for $N=5$ from \cite{HC5,DB}; \path{check_facets5.py} tests superbalance, not completeness\\
+\bottomrule
+\end{tabular}
+\end{center}
+The file \path{README.txt} explains the formats, \path{MANIFEST.sha256} has the hashes, and \path{test_tamper.py} confirms that each checker rejects altered copies. The files, the programs and the Lean proofs are at \url{https://github.com/arhancanli/quantavane-quantum-gravity}.
+
+\subsection{Certificates of non-realisability}\label{sec:nonreal}
+The idea is this. In a graph that realises $S$, give each vertex a label that records which RT regions contain it. Conditions (L1) and (L2) below are entanglement wedge nesting. Condition (L3) says what happens when strong subadditivity is saturated: then the RT region of a union is the union of the RT regions. For a given $S$ only few labels are left, and an inequality needs to be a contraction on these labels only.
+
+Let $S$ be a real vector on the regions with $S(\emptyset)=0$ and $S(R)=S(P\setminus R)$. Choose a party $o$ as purifier and let $J,J'$ run over the nonempty subsets of $P\setminus\{o\}$. Let $\Sat(S)$ be the set of pairs $(J,J')$ with $S(J)+S(J')=S(J\cup J')+S(J\cap J')$. Let $\Lab(S)$ be the set of all $0/1$ vectors $x=(x_J)$ with
+\begin{enumerate}[label=(L\arabic*),itemsep=1pt]
+\item $x_J\le x_{J'}$ if $J\subseteq J'$;
+\item $x_Jx_{J'}=0$ if $J\cap J'=\emptyset$;
+\item $x_{J\cup J'}=\max(x_J,x_{J'})$ if $(J,J')\in\Sat(S)$.
+\end{enumerate}
+The label of a party $p\ne o$ is given by $x_J=1$ if $p\in J$ and $x_J=0$ otherwise, and that of $o$ is $0$. These labels lie in $\Lab(S)$.
+
+\begin{proposition}\label{prop:cert}
+Let $a_J\ge0$ be numbers, let $J_1,\dots,J_n$ be nonempty subsets of $P\setminus\{o\}$, let $U_1,\dots,U_n\subseteq\Lab(S)$ be such that $U_\kappa$ contains the labels of exactly the parties in $J_\kappa$, and let $b_\kappa\ge0$ be numbers. If
+\begin{align}
+\sum_\kappa b_\kappa\,\bigl[U_\kappa\text{ contains exactly one of }x,y\bigr]&\le\sum_Ja_J|x_J-y_J|\quad\text{for all }x,y\in\Lab(S),\label{eq:cert1}\\
+\sum_\kappa b_\kappa\,S(J_\kappa)&>\sum_Ja_J\,S(J),\label{eq:cert2}
+\end{align}
+then $S$ is not realisable. In other words, $S$ is then not a vector of entropies.
+\end{proposition}
+\begin{proof}
+Suppose that $G$ realises $S$. By \eqref{eq:submod} the intersection $W_J$ of all minimum $J$-cuts is a minimum $J$-cut. If $J\subseteq J'$, then $W_J\cap W_{J'}$ is a $J$-cut and $W_J\cup W_{J'}$ is a $J'$-cut, and \eqref{eq:submod} shows that both are minimum, so $W_J\subseteq W_{J'}$. If $J\cap J'=\emptyset$, the second inequality in \eqref{eq:submod} shows that $W_J\setminus W_{J'}$ is a minimum $J$-cut, so $W_J\cap W_{J'}=\emptyset$.
+If $(J,J')\in\Sat(S)$, then $\delta(W_J\cup W_{J'})+\delta(W_J\cap W_{J'})\le S(J\cup J')+S(J\cap J')$, so $W_J\cup W_{J'}$ is a minimum $J\cup J'$-cut and contains $W_{J\cup J'}$. The other inclusion was shown before. So the label $x(v)$ of a vertex $v$, defined by $x(v)_J=1$ if and only if $v\in W_J$, lies in $\Lab(S)$, and the label of a party is as stated above. For $x\ne y$ in $\Lab(S)$ let $c_{xy}$ be the total weight of $G$ between the vertices labelled $x$ and those labelled $y$. Since $W_J$ is the set of vertices whose label has $x_J=1$,
+$\sum_{\{x,y\}}c_{xy}|x_J-y_J|=S(J)$. The set of vertices with label in $U_\kappa$ is a $J_\kappa$-cut. Hence
+\begin{align*}
+\sum_\kappa b_\kappa S(J_\kappa)&\le\sum_{\{x,y\}}c_{xy}\sum_\kappa b_\kappa[U_\kappa\text{ contains exactly one of }x,y]\\
+&\le\sum_{\{x,y\}}c_{xy}\sum_Ja_J|x_J-y_J|=\sum_Ja_JS(J),
+\end{align*}
+which contradicts \eqref{eq:cert2}.
+\end{proof}
+
+Condition \eqref{eq:cert1} needs to be checked only for pairs $x,y$ without a third label $u$ between them, that is, with $\min(x_J,y_J)\le u_J\le\max(x_J,y_J)$ for all $J$. For then the right side for $x,y$ is the sum of those for $x,u$ and $u,y$, while the left side satisfies the triangle inequality.
+
+\medskip
+\noindent\textbf{One vector from the data of Ju and Czech.} That there are seven-party vectors from which the Bell pair cannot be removed is their result; the vector of their graph $G_0$ in Section~\ref{sec:example} is one. What we add here is a certificate for another vector that uses no valid inequality. The ancillary file of \cite{JC} lists $200{,}000$ seven-party vectors with $I(A:B)>0$ that the authors report as extreme rays. Let $S^\ast$ be the second data line of that file. Its $127$ entries are printed in Appendix~\ref{app:vector}, and $I(A:B)=2$, so $g=1$.
+\begin{enumerate}[label=(\roman*),itemsep=2pt]
+\item $S^\ast$ is realised by an explicit graph with $49$ vertices and $65$ edges of integer weight. This was checked exactly for all $127$ regions, with separate flow programs (file \anc{graph_Sstar.json}).
+\item $S^\ast-\bell$ is not realisable. For the integer vector $2(S^\ast-\bell)$ and the purifier $o=B$ the set $\Lab$ has $140$ elements. The certificate in the file \anc{certificate_Sstar.json} is one as in Proposition~\ref{prop:cert}, with integer entries, $29$ nonzero numbers $a_J$ and $180$ sets $U_\kappa$. The two sides of \eqref{eq:cert2} are $77{,}811{,}488>77{,}719{,}766$. They differ by only $0.12$ percent, so the exact integers matter. A checker has to list $\Lab$ completely, compare the parties in each $U_\kappa$ with $J_\kappa$, and test \eqref{eq:cert1} and \eqref{eq:cert2}. Programs that do not use the solver did this for all $9{,}730$ pairs of labels; $513$ pairs have no label between them and would be enough.
+\end{enumerate}
+So the Bell pair cannot be removed completely from $S^\ast$. We did not check that $S^\ast$ is an extreme ray, and we did not treat the other $199{,}999$ vectors in this way.
+
+The numbers in a certificate do not define a valid inequality. If the labels are restricted by (L3), the inequality $\sum_Ja_JS'(J)\ge\sum_\kappa b_\kappa S'(J_\kappa)$ is proved only for vectors $S'\in\HN$ with $\Sat(S)\subseteq\Sat(S')$. In our example it fails for $4{,}372$ of the $200{,}000$ vectors of the same file (exact; \path{check_certificate.py} counts them if it is given that file).
+
+\subsection{The example of Ju and Czech}\label{sec:example}
+Let $G_0$ be the following graph, which is Figure~1 of \cite{JC} as we read it. It has parties $A,\dots,G,O$ and inner vertices $u_1,\dots,u_4$, $v_{12},v_{13},v_{14},v_{23},v_{24}$, $w_1,w_2$. All weights are $1$ except $c(A,u_1)=c(A,u_2)=2$. The edges are the eight-cycle $u_1v_{13}u_3v_{23}u_2v_{24}u_4v_{14}$, the path $u_1v_{12}u_2$, the edges $u_1w_1$, $u_2w_2$, the edges from $A$ to all $u_i$ and from $B$ to all $v_{ij}$, and
+\[ Cu_3,\ Cu_4,\quad Dv_{13},\ Dw_1,\quad Ev_{14},\ Ew_1,\quad Fv_{23},\ Fw_2,\quad Gv_{24},\ Gw_2,\quad Ov_{12},\ Ow_1,\ Ow_2 . \]
+\begin{figure}[ht]\centering
+\begin{tikzpicture}[scale=1.2,every node/.style={font=\small},un/.style={circle,draw,fill=black!12,inner sep=0.5pt,minimum size=17pt},vn/.style={circle,draw,inner sep=0.5pt,minimum size=17pt}]
+\node[un] (u1) at (180:1.7) {$u_1$}; \node[vn] (v13) at (135:1.7) {$v_{13}$}; \node[un] (u3) at (90:1.7) {$u_3$}; \node[vn] (v23) at (45:1.7) {$v_{23}$};
+\node[un] (u2) at (0:1.7) {$u_2$}; \node[vn] (v24) at (-45:1.7) {$v_{24}$}; \node[un] (u4) at (-90:1.7) {$u_4$}; \node[vn] (v14) at (-135:1.7) {$v_{14}$}; \node[vn] (v12) at (0,0) {$v_{12}$};
+\draw (u1)--(v13)--(u3)--(v23)--(u2)--(v24)--(u4)--(v14)--(u1) (u1)--(v12)--(u2);
+\end{tikzpicture}
+\caption{The graph $I_K$ for $G_0$: nine vertices, ten edges, two independent cycles. The shaded vertices are joined to $A$ and the others to $B$.}\label{fig:IK}
+\end{figure}
+
+By enumeration of all cuts, $I(A:B)=2$ and \eqref{eq:14} is an equality for $S_{G_0}$, with both sides equal to $152$. The left side of \eqref{eq:14} minus the right side has the value $2$ on $\bell$, and we rechecked the contraction map printed in \cite{JC} that proves the inequality (file \anc{graph_JC.json}). So $S_{G_0}-\xi\,\bell$ is not realisable for any $\xi>0$. There is one minimum $AB$-cut $K$. Its graph $I_K$ (Figure~\ref{fig:IK}) is connected with nine vertices and ten edges, hence with exactly two independent cycles. In Corollary~\ref{cor:quant} we have $l=\mu=g=1$, and the bound $\xi\ge0$ given there is the best possible for this graph.
+
+\subsection{Six-party graphs from the seven-party example}\label{sec:merged}
+If two of the six parties $C,D,E,F,G,O$ of $G_0$ are identified, one gets a six-party graph with $I(A:B)=2$. In all $15$ cases the Bell pair can be removed: for each we have an explicit graph with integer weights that realises $S-\bell$, checked exactly for all $63$ regions by separate flow programs. These graphs have between $16$ and $29$ vertices (file \anc{graphs_merged.json}). This concerns $15$ particular vectors and is no evidence for other six-party graphs.
+
+\subsection{Further checks}
+The programs and results of the following three items are not in the ancillary files. No statement in the other sections rests on them.
+\begin{itemize}[itemsep=3pt]
+\item \emph{Theorem~\ref{thm:cycle}.} A separate program ran the procedure of the proof on $48{,}782$ random graphs with $g>0$ that satisfy the hypothesis. The Bell pair was removed in every case, and every region was compared in integers by enumeration of cuts. Among $9{,}417$ graphs made by varying $G_0$ and similar graphs, with a component of two or more independent cycles, the procedure stopped before the end $190$ times, each time with exactly two independent cycles in the worst component. A stop means that no path of allowed steps is left. It does not prove that no graph realises the target.
+\item \emph{Catalogued six-party rays.} We scanned the $3{,}807{,}774$ six-party extreme rays of the catalogue \cite{DB} (commit \texttt{695490ac}) in integer arithmetic. The only one with $I(p:q)>0$ for some pair of parties is the Bell pair. This is weak evidence. The catalogue describes its six-party lists as partial, part of it was found by a search restricted to vectors whose pairwise mutual informations all vanish, and rays realised by trees cannot be counterexamples in any case.
+\item \emph{Four positive regions.} We searched numerically, with linear programs in floating point, for six-party graphs and four pairwise incomparable sets $X_1,\dots,X_4$ for which no $G'$ as in Theorem~\ref{thm:three} exists. The five parties of $T$ can be distributed over the four sets in $21$ essentially different ways with pairwise different memberships. Here two ways are the same if they differ by a permutation of the four sets or by the exchange of $A$ and $B$, which replaces each $X_i$ by its complement in $T$; without the exchange there are $39$ ways. In $208$ random starts, at least nine for each of the $21$ ways, no failure was found. The same program found a failure in $5$ of $15$ starts for seven parties with the four sets that occur in \eqref{eq:14}. The search
+says nothing about nested sets or about five or more positive regions, and the known facets for $N=7$ have at least eight.
+\end{itemize}
+
+\section{Light cones}\label{sec:lc}
+For time-dependent geometries the entropies are given by the covariant formula of \cite{HRT}. Grimaldi, Headrick and Hubeny \cite{GHH} test superbalanced inequalities on regions that lie on one light cone, to first order around the vacuum. The test is a majorization condition. That valid superbalanced inequalities pass it was announced in \cite{GHHS2}. We write out a short proof that, for superbalanced inequalities, the test is the evaluation of the inequality on the star graphs in which two legs together have half of the total weight (Theorem~\ref{thm:startest}(ii)). This also gives pairs at which a valid inequality that is not superbalanced must pass. At other pairs it can fail.
+
+\subsection{The test and star graphs}
+Let $e$ be a linear functional of the entropies, and let $e(b_{pq})$ be its value on the Bell vector of the parties $p,q$. Fix two parties $c,o$ and put $M=P\setminus\{c,o\}$. For $J\subseteq M$ let $q_J$ be the coefficient of $S(cJ)$, and for $\emptyset\neq J\subseteq M$ let $p_J$ be the coefficient of $S(J)$. For $y\in[0,\infty)^M$ write $y(J)=\sum_{i\in J}y_i$ and $Y=y(M)$.
+In \cite{GHH}, $c$ is the central region, $o$ is the purifier, and $y_i$ is the width of region $i$ along a null ray. We say that $e$ \emph{passes the test for $(c,o)$} if
+\begin{equation}\label{eq:test}
+\sum_{J\subseteq M}q_J\,h(y(J))\ \ge\ 0\qquad\text{for all }y\in[0,\infty)^M\text{ and all concave }h:[0,Y]\to\mathbb R .
+\end{equation}
+For superbalanced $e$ this is the test of \cite[eq.~(69)]{GHH}. There the $y_i$ are positive, which makes no difference by continuity. Counting separations gives, with $r_i=\sum_{J\ni i}q_J$ and $m_i=\sum_{J\ni i}p_J$,
+\begin{equation}\label{eq:counts}
+\sum_Jq_J=e(b_{co}),\qquad r_i+m_i=e(b_{oi}),\qquad e(b_{co})-r_i+m_i=e(b_{ci})\qquad(i\in M).
+\end{equation}
+
+\begin{lemma}\label{lem:star}
+Let $0\le s\le Y$, and let $\Sigma$ be the star with one inner vertex and legs of weight $Y-s$ to $c$, $s$ to $o$, and $y_i$ to $i\in M$. Then
+\[ e(S_\Sigma)=e(b_{co})\,(Y-s)+\sum_{i\in M}e(b_{oi})\,y_i-2\sum_{J\subseteq M}q_J\,\bigl(y(J)-s\bigr)_+ . \]
+\end{lemma}
+\begin{proof}
+Placing the inner vertex on either side gives $S(cJ)=\min(s+Y-y(J),\,Y-s+y(J))=Y-|y(J)-s|$ and $S(J)=\min(y(J),2Y-y(J))=y(J)$. Insert $|t|=2t_+-t$ and use \eqref{eq:counts}.
+\end{proof}
+
+\begin{theorem}\label{thm:startest}
+\textup{(i)} Let $e\ge0$ on all star graphs, for instance let $e$ be valid. If $e(b_{co})=0$ and $e(b_{oi})=0$ for all $i\in M$, then \eqref{eq:test} holds for all nonincreasing concave $h$. If in addition $e(b_{ci})=0$ for all $i\in M$, then it holds for all concave $h$, that is, $e$ passes the test for $(c,o)$.
+
+\noindent\textup{(ii)} A superbalanced $e$ passes the test for all pairs of parties if and only if $e\ge0$ on every star graph in which two legs together have exactly half of the total weight.
+\end{theorem}
+\begin{proof}
+Let $F(s)=\sum_Jq_J(y(J)-s)_+$. In all cases $e(b_{co})=e(b_{oi})=0$, so $\sum_Jq_J=0$ and $r_i=-\frac12e(b_{ci})$ by \eqref{eq:counts}, and $e(S_\Sigma)=-2F(s)$ for $0\le s\le Y$ by Lemma~\ref{lem:star}. Suppose $F\le0$ on $[0,Y]$, and let $h$ be concave. Only the values of $h$ at the finitely many points $y(J)$ matter. There $h$ agrees with a function $\alpha+\alpha't-\sum_j\kappa_j(t-s_j)_+$ with $\kappa_j\ge0$ and $s_j\in(0,Y)$, and with $\alpha'\le0$ if $h$ is nonincreasing. So
+\[ \sum_Jq_Jh(y(J))=\alpha\sum_Jq_J+\alpha'\sum_ir_iy_i-\sum_j\kappa_jF(s_j)\ \ge\ \alpha'\sum_ir_iy_i=-\tfrac12\,\alpha'\sum_ie(b_{ci})\,y_i . \]
+In (i) we have $F\le0$, because $\Sigma$ is a star graph. A Bell pair is a star graph with two legs of weight $1$, so $e(b_{ci})\ge0$. Hence the right side is $\ge0$ if $\alpha'\le0$, and it is $0$ if all $e(b_{ci})$ vanish. This proves (i). The ``if'' part of (ii) follows in the same way, because $\Sigma$ has total weight $2Y$ and its legs to $c$ and $o$ have total weight $Y$. Conversely, let $e$ be superbalanced and pass the test. The function $-(t-s)_+$ is concave, so $F(s)\le0$ and $e(S_\Sigma)\ge0$. Every star in which two legs have half of the total weight is of this form.
+\end{proof}
+By the graph model of \cite{Bao}, a valid inequality is nonnegative on star graphs. So part (i) says that a valid $e$ passes the test for those pairs $(c,o)$ at which
+\begin{equation}\label{eq:where}
+e(b_{co})=e(b_{ci})=e(b_{oi})=0\qquad\text{for all other parties }i .
+\end{equation}
+This condition is sufficient and not necessary. On the Bell coefficients, passing forces only $e(b_{co})=0$ and $e(b_{ci})=e(b_{oi})$ for all $i$: take $h=\pm1$ and $h(t)=\pm t$ in \eqref{eq:test} and use \eqref{eq:counts}. For example, $S(co)+S(i)-S(cio)\ge0$ is valid and has $e(b_{ci})=e(b_{oi})=2$ for the party $i$ that occurs in it, and it passes for $(c,o)$, because no region $cJ$ occurs.
+At a pair where \eqref{eq:where} does not hold, a valid inequality can also fail. For example, $i_{co}\ge0$ has $q_\emptyset=q_M=1$, and $h=-1$ gives $-2$. Each of the seven facets printed in \cite{JC} has only one nonzero Bell coefficient, $e(\bell)=2$. Take $c=A$ and any $o\ne A,B$. Then $r_B=-1$ and all other $r_i$ vanish, so $h(t)=t$ gives $-y_B<0$. For this pair the first half of (i) still applies, and \eqref{eq:test} holds for all nonincreasing concave $h$. This is the weak majorization
+condition of \cite[eq.~(1.6)]{CFWX}, here without a contraction map as hypothesis.
+
+\begin{lemma}\label{lem:release}
+For every star graph with entropy vector $S$ one has $S=\sum_{\{i,j\}}\frac12I(i:j)\,b_{ij}+S_0$, where the sum runs over all pairs of parties, $b_{ij}$ is the Bell vector of $i,j$, and $S_0$ is the entropy vector of a star graph with $I(i:j)=0$ for all pairs.
+\end{lemma}
+\begin{proof}
+Let $w_i$ be the legs, $w(R)=\sum_{i\in R}w_i$ and $W=w(P)$, so $S(R)=\min(w(R),W-w(R))$. If $w_j>W/2$ for some $j$, we may lower $w_j$ to $W-w_j$ without changing an entropy. So let all $w_i\le W/2$. Then $I(i:j)=(2w_i+2w_j-W)_+$. Suppose $\gamma=w_i+w_j-W/2>0$. Replace the two legs by $w_i-\gamma=W/2-w_j\ge0$ and $w_j-\gamma=W/2-w_i\geq0$, and split off a Bell pair $ij$ with weight $\gamma$. The new total is $W-2\gamma$. For $R$ with $i\in R$, $j\notin R$ the sum of the two
+entropies is $\gamma+\min(w(R)-\gamma,\,W-\gamma-w(R))=S(R)$. For $R$ without $i$ and $j$ we have $w(R)\le W-w_i-w_j=\frac12(W-2\gamma)$, so the entropy is $w(R)$ before and after. The other cases follow by complement. The new legs are at most half of the new total: $w_i-\gamma=W/2-w_j\le W/2-\gamma$ because $\gamma\le w_j$, likewise for $j$, and the other legs are at most $\frac12(W-2\gamma)$. Now $I(i:j)=0$. For every other pair
+the mutual information has not changed, since it is linear in $S$ and vanishes on $b_{ij}$. So each pair is used at most once, and the process ends.
+\end{proof}
+
+\begin{theorem}\label{thm:nonsb}
+Let $e\ge0$ on all star graphs, for instance let $e$ be valid, and put $e_0=e-\sum_{\{i,j\}}\frac12e(b_{ij})\,i_{ij}$. Then $e_0$ is superbalanced, it is nonnegative on all star graphs, and it passes the test for every pair of parties.
+\end{theorem}
+\begin{proof}
+$i_{ij}$ has the value $2$ on the Bell vector of $i,j$ and $0$ on the other Bell vectors, so $e_0$ is superbalanced. For a star graph with $S=\sum\frac12I(i:j)b_{ij}+S_0$ as in Lemma~\ref{lem:release}, $e_0(S)=e_0(S_0)=e(S_0)\ge0$. All Bell coefficients of $e_0$ vanish, so Theorem~\ref{thm:startest}(i) applies to $e_0$ and every pair.
+\end{proof}
+The inequality $e_0\ge0$ need not be valid. If $e$ is a facet that is not superbalanced and not subadditivity, then it is not: otherwise $e$ would be a sum of valid inequalities that are not all multiples of it. So passing the test for all pairs does not make an inequality valid. This is known, already for six parties. The converse was Conjecture~2 of \cite{GHH}. Grimaldi, Headrick, Hubeny and Shteyner \cite{GHHS1} disproved it, and their eq.~(78) is a superbalanced six-party inequality that is not valid although it passes for every central region and every purifier. The functionals $e_0$ obtained from the seven-party facets of \cite{JC} are examples of a different origin.
+
+\subsection{What follows for spacetimes}
+The following statement is conditional. Fix a functional $e\ge0$ on star graphs, a light-cone configuration with central region $c$ and purifier $o$ as in \cite{GHH}, and the metric perturbation $2\epsilon h_{\mu\nu}$ of the vacuum of \cite[eq.~(44)]{GHH} with $\epsilon>0$ and trace $h$, where $h$ falls off at the boundary like a normalisable perturbation. Consider the following assumptions on a family of regulators $\varrho$, for which all entropies $S^\varrho(R)$ are finite with $S^\varrho(R)=S^\varrho(P\setminus R)$.
+\begin{enumerate}[label=(A\arabic*),itemsep=2pt]
+\item $S^\varrho$ satisfies subadditivity for all pairs of parties, the purifier included.
+\item For every superbalanced $e_1$ with coefficients $q^1_J$ of $S(cJ)$, $\lim_\varrho e_1(S^\varrho)=\epsilon\int d\tilde\Omega\sum_Jq^1_J\,h(u_c+y(J))/4G_{\mathrm N}+O(\epsilon^2)$, where the integral is over the null rays of the cone in the bulk, $u_c$ is the position of the surface of $c$, and $u_c+y(J)$ is that of $cJ$. This is the combination of eqs.~(19), (20) and (50) of \cite{GHH}. That one family of regulators satisfies both (A1) and (A2) is our assumption and is not stated there.
+\item $h$ is concave along each ray. This follows from the Einstein equation and the null energy condition \cite[eqs.~(57), (58)]{GHH}.
+\end{enumerate}
+\begin{proposition}[conditional on (A1) to (A3)]\label{prop:cond}
+Let $e\ge0$ on star graphs and let $e_0$ be as in Theorem~\ref{thm:nonsb}. Then $e(S^\varrho)\ge e_0(S^\varrho)$ for every $\varrho$, and $\lim_\varrho e_0(S^\varrho)=\epsilon\,n+O(\epsilon^2)$ with $n\ge0$. Hence $\liminf_\varrho e(S^\varrho)\ge\epsilon\,n+O(\epsilon^2)$.
+\end{proposition}
+\begin{proof}
+The first claim is (A1), since $e-e_0=\sum\frac12e(b_{ij})i_{ij}$ and $e(b_{ij})\ge0$. For the second apply (A2) to $e_0$. By (A3) and Theorem~\ref{thm:nonsb} the integrand is nonnegative on every ray.
+\end{proof}
+We do not prove (A1) to (A3). If two of the regions other than $c$ and $o$ share an edge and the boundary has dimension three or more, we do not know a family of regulators that satisfies (A1) and (A2) together, and we make no claim for such configurations. The proposition says nothing at order $\epsilon^2$, about states far from the vacuum, or about regions that do not lie on one light cone. Its content is negative: under these assumptions a valid static inequality cannot be violated at this order, so, under the same assumptions, this first-order test gives no evidence of a difference between the static and the time-dependent cone. For the seven-party facets $e$ of \cite{JC}, the fact that $e_0$ passes it for all pairs, and $e$ for the pairs in \eqref{eq:where}, is no evidence of anything beyond their validity.
+
+\section{Formal proofs}\label{sec:lean}
+The following statements have been formalised and proved in Lean~4 \cite{Lean}, version 4.35.0, with the library Mathlib \cite{Mathlib} at commit \texttt{56a0058}. All of them compile.
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.47\textwidth}>{\raggedright\arraybackslash}p{0.47\textwidth}@{}}
+\toprule
+statement in this paper&name in Lean\\\midrule
+Theorem~\ref{thm:three}&\path{QG.theoremA}\\
+Corollary~\ref{cor:four}&\path{QG.corollaryA}, \path{QG.at_least_four}\\\addlinespace
+Theorem~\ref{thm:cycle}&\path{QGW.theoremW}, \path{QGW.theoremW_bell}\\
+Corollary~\ref{cor:cycles}&\path{QGW.corollaryW}\\\addlinespace
+Theorem~\ref{thm:two}, with ``there is a graph $G'$'' in place of ``equal to $G$ with some weights inside $K$ lowered''&\path{QGE.theoremE_graph}\\\addlinespace
+Corollary~\ref{cor:two}&\path{QGE.theoremE}, \path{QGE.three_incomparable_separating}\\\addlinespace
+Dilworth's theorem for two chains&\path{QGD.width_two}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\emph{The proof of Theorem~\ref{thm:two} in Lean is independent of the locking theorem.} It is the second proof mentioned in Remark~\ref{rem:leantwo}. So Corollary~\ref{cor:two} does not rest on \cite{KL}. Two special cases were formalised before the general one, also without the locking theorem: one chain (\path{QGL.theoremL_graph}, \path{QGL.theoremL}, \path{QGL.two_incomparable_negatives}), and two chains if all negative regions separate $A$ from $B$ (\path{QGD.theoremD_graph}, \path{QGD.theoremD}, \path{QGD.theoremD_regions}, \path{QGD.three_incomparable_negatives}, \path{QGC.theoremC}).
+
+The definitions of graph, cut, entropy, Bell pair and valid inequality are the ones used here, with real weights. A facet appears as an extreme valid inequality, as in Section~\ref{sec:prelim}. The proofs use only the three standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}, and neither \texttt{sorry} nor \texttt{native\_decide}.
+The proofs of Theorems~\ref{thm:three} and~\ref{thm:cycle} follow the arguments above with small changes; for instance, the interval $\Omega$ in the proof of Theorem~\ref{thm:three} is replaced by finitely many weighted points.
+
+\emph{Not formalised} are: the proof of Theorem~\ref{thm:two} that is printed here, and with it the clause that only weights inside $K$ are lowered; the locking theorem and Corollary~\ref{cor:lock}; the examples of Section~\ref{sec:sharp} and Remark~\ref{rem:sharp}; Proposition~\ref{prop:dual} and Corollary~\ref{cor:quant}; the certificate and the computations of Section~\ref{sec:cert}; and all of Section~\ref{sec:lc}.
+
+All $26$ files (\texttt{QG}, \texttt{QGC}, \texttt{QGD}, \texttt{QGDil}, \texttt{QGE}, \texttt{QGL} and \texttt{QGW}) were built again from the sources on a second machine, and the compiled files were replayed through Lean's kernel with \texttt{leanchecker}, without error. This is not an independent implementation of the kernel. They are in the folder \path{lean} of the repository named in Section~\ref{sec:cert}, with the log of this run.
+
+\section{Relation to earlier work}\label{sec:credit}
+This section says, item by item, what was known. It rests on searches made on 22 December 2026 in arXiv, in the catalogue \cite{DB} with its public code, on the site Physics Commons and in the literature on multiflows. They were repeated in the evening of the same day, before this version was released.
+
+We did not find the following in print: Theorem~\ref{thm:three}, Theorem~\ref{thm:cycle}, the two examples of Section~\ref{sec:sharp}, and the statement of Theorem~\ref{thm:two}, whose tool is known. We claim no more than that.
+
+\smallskip\noindent\textbf{The six-party question.} For all $N$ it was answered in \cite[Cor.~2]{HHR}, and Ju and Czech \cite{JC} showed that the argument fails and that the statement is false for $N=7$. We found no proof and no counterexample for $N=6$. That all $88{,}160$ catalogued six-party facets other than subadditivity are superbalanced was checked by Zhang and Cui \cite{ZC}. This is not our result.
+
+\smallskip\noindent\textbf{Theorem~\ref{thm:three}.} We did not find this theorem, or the consequence that four positive regions are needed, in print. The nearest results that we know are the locking theorem and the tree theorem of \cite{JC}.
+
+\smallskip\noindent\textbf{Theorem~\ref{thm:cycle}.} It contains the tree theorem of \cite[Suppl.~A]{JC}. We did not find it in print. Hubeny and Rota construct tree graphs for given entropy vectors \cite{HR1} and characterise the vectors that are realised by simple trees \cite{HR2}. We could not consult the survey of Lomonosov on multiflow problems \cite{Lom}, so an earlier source there is not excluded.
+
+\smallskip\noindent\textbf{Theorem~\ref{thm:two} and Corollary~\ref{cor:lock}.} Both are corollaries of the locking theorem of Karzanov and Lomonosov \cite{KL,Hirai,FKS}, the first one together with Lemma~\ref{lem:small} and a compactness argument. We claim no new method. Cui et al.\ \cite{CHHHSW} used multiflows of bit threads to prove monogamy. They proved that the single regions can be locked together, related the threads between two regions to the mutual information and to Bell pairs, split every network with three regions into one part for each pair of regions \cite[Thm.~4]{CHHHSW}, and remarked that the locking theorem gives the cyclic inequality for five parties \cite[footnote~16]{CHHHSW}.
+Headrick, Held and Herman \cite{HHH} studied the locking theorem for holographic entropy inequalities in general, together with its limits. They lock the negative regions of an inequality in order to prove it. We searched the text of \cite{HHH}, and the full texts of the $31$ papers that the database INSPIRE lists as citing it, for the relevant terms, and did not find the statement of Theorem~\ref{thm:two} or those of Corollary~\ref{cor:lock} about Bell pairs.
+Chen and Tan \cite[Thm.~1]{CT} show that an inequality is valid if its negative regions form a laminar family and its positive side separates every pair of parties at least as much as the negative side. A laminar family has no crossing members, so this statement is contained in Corollary~\ref{cor:lock}(i).
+
+\smallskip\noindent\textbf{Section~\ref{sec:sharp}.} We did not find the two examples in print. The corresponding fact for locking is known \cite[Thm.~A.4]{HHH}. As explained in Section~\ref{sec:sharp}, it does not imply them.
+
+\smallskip\noindent\textbf{The certificate.} Merging vertices with the same minimum-cut pattern is in \cite[Lemma~6]{Bao} and in Khan, Raghavendra, Tetali and V\'egh \cite[Thm.~3.1]{KRTV}. Conditions (L1), (L2) and the resulting count of vertices are due to Avis and Hern\'andez-Cuenca \cite[Thm.~1 and eqs.~(2.11)--(2.13)]{AHC}, who also decide realisability on a fixed number of vertices with a mixed integer program \cite[Prop.~9]{AHC}. The rule (L3) for
+saturated pairs has been used in the public code of the catalogue \cite{DB} since October 2026. The dual point of view, with real contraction maps, is in \cite{GHHS2}. Hubeny and Rota \cite{HR1} discuss how one may detect that a vector is not realisable without knowing the inequalities, and \cite{HR2} decides this for simple trees. Here the complete list of labels allowed by (L1) to (L3) is used in one linear program without integer variables. Proposition~\ref{prop:cert} is the direction that we use: a certificate shows that a vector is not realisable by a graph of any size. We make no claim of novelty for this.
+
+\smallskip\noindent\textbf{Light cones.} The test is due to Grimaldi, Headrick and Hubeny \cite{GHH}, for superbalanced inequalities. That valid superbalanced inequalities pass it was their Conjecture~1. It was proved for superbalanced inequalities with a contraction map in \cite{GHHS1}, and for null reductions of balanced inequalities with a contraction map in \cite{CFWX}, there in the form for nonincreasing $h$ that also occurs in Theorem~\ref{thm:startest}(i).
+The facets of \cite{JC} are balanced for every choice of purifier other than $A$ and $B$. The authors say that they certified inequalities with contraction maps, but the maps that they print are for \eqref{eq:14} and for their inequalities (19) to (24), not for the facets. If the facets have contraction maps, the result for the corresponding pairs is contained in \cite{CFWX}. We did not check this. The paper \cite{GHHS2} shows that every valid inequality has a real contraction map and announces that this suffices for the test.
+Theorem~\ref{thm:startest}(i) for superbalanced $e$ is therefore an announced result, with a different and short proof here. The converse, that passing the test implies validity, was Conjecture~2 of \cite{GHH}. It was disproved in \cite{GHHS1}; the six-party inequality (78) there passes for all pairs and is not valid.
+Special cases of Lemma~\ref{lem:star}, with unit legs and one further leg, are in the note of Zhang and Cui \cite{ZC}. Star graphs with unit legs are also used in \cite[Prop.~3]{HCHJ} and
+\cite[Thm.~5]{GHHS1}. Lemma~\ref{lem:release} is essentially known: applying the tree theorem of \cite{JC} pair by pair gives what Theorem~\ref{thm:nonsb} needs. Only the closed formula, and the fact that the rest is again a star, are added here. We make no claim of novelty for part (ii) of Theorem~\ref{thm:startest} or for Theorem~\ref{thm:nonsb}.
+Whether the static and the time-dependent cone agree is studied by other means too. Zhao \cite{Zhao} constructs graph models for the covariant formula under a geometric condition on the extremal surfaces, and under this condition the two cones agree.
+
+\section*{Use of AI tools}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the Lean files, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. Section~\ref{sec:lean} says which statements are checked by Lean. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it.
+
+\section*{Acknowledgements}
+This work starts from the paper of Xin-Xiang Ju and Bart\l omiej Czech \cite{JC} and uses their published data. It also uses the public catalogue of Sergio Hern\'andez-Cuenca \cite{DB}, the Lean proof assistant with the library Mathlib, and the linear programming solver HiGHS. None of these authors took part in this work.
+
+\appendix
+\section{The vector \texorpdfstring{$S^\ast$}{S*}}\label{app:vector}
+The parties $A,B,C,D,E,F,G$ are the parties called $i,j,A,B,C,D,E$ in the header of the ancillary file \path{HEC7_NBE_200000_Entropy_Vectors.txt} of \cite{JC}, in this order, and $O$ is the purifier. The region $R\subseteq\{A,\dots,G\}$ has the index $\sum_{p\in R}2^{n(p)}$ with $n(A)=0,\dots,n(G)=6$. The entries for the indices $0$ (the empty region) to $127$ are, in rows of sixteen:
+\begin{center}\small\ttfamily
+\input{vector.tex}
+\end{center}
+
+\section{Three incomparable negative regions: the data}\label{app:three}
+The ten parties of $T$ are called $0,1,\dots,9$. A label $x\in\{0,1\}^6$ is written as the number $\sum_ix_i2^{i-1}$, so that $\one=63$. The values of $p_k$ are listed at $0,1,\dots,63$.
+
+\medskip\noindent{\small\raggedright
+\input{example_three.tex}
+}
+
+\medskip\noindent The graph has the vertices $0,\dots,63$ and ten further vertices for the parties of $T$, with $A$ at $63$, $B$ at $0$ and party $q$ joined to $x_q$ with weight $1$. It has $S(A)=S(B)=6$, $S(AB)=10$ and $I(A:B)=2$, and both sides of \eqref{eq:data} are equal to $198$ on it. The same data are in the file \anc{example_three.json}.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+\end{document}

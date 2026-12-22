@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these proofs, certificates or programs, please cite them as below."
+type: article
+title: "When can a Bell pair be removed? Constraints on non-superbalanced holographic entropy inequalities"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-22
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-quantum-gravity"
+keywords:
+  - holographic entropy cone
+  - Ryu-Takayanagi formula
+  - superbalance
+  - minimum cuts
+  - Lean 4

@@ -1,0 +1,16 @@
+A label enumeration: vectors 400 with a zero entropy 103 disagreements with brute force 0 | sizes [4, 12, 81, 2646]
+B theorem A/B: {'graphs': 250, 'frames': 1025, 'zero_entropy': 613, 'label_outside': 0, 'merge_changes': 0, 'subdivision_lowers': 0, 'CJ_not_min': 0, 'edge_not_reduced': 0, 'no_terminal': 54}
+C1 empty region entropy -1, alpha on region 0, no cuts: (True, 'N=3 labels 12 pairs 66 regions left 1 cuts 0 right side 0 > left side -1')
+C2 empty region entropy +1, one cut for region 0: (True, 'N=3 labels 12 pairs 66 regions left 0 cuts 1 right side 1 > left side 0')
+C3 one extra entry -5, alpha on region 8: (True, 'N=3 labels 5 pairs 10 regions left 1 cuts 0 right side 0 > left side -5')
+C4 target equal to a realisable integer vector, one entry written as a float: [0, 9007199254740992, 1, 9007199254740993, 1, 9007199254740993, 2, 9007199254740994] (True, 'N=3 labels 4 pairs 6 regions left 3 cuts 1 right side 9007199254740994 > left side 9007199254740992.0')
+   same with integers only: (False, 'no violation: 9007199254740994 <= 9007199254740994')
+C5 SSA-violating target: ('crash', 'ValueError: SSA violated: not realisable without any certificate')
+C6 wrong length (short): ('crash', 'IndexError: list index out of range')
+D original ghz4 True purifier 0
+D original ghz7 True purifier 0
+D original row1_minus_bell True purifier 1
+D forgeries on realisable well-formed targets: tried 632 accepted 0 reasons {'coefficients must be n': 61, 'cut for region 47 sepa': 511, 'cut for region 0 separ': 6, 'contraction fails betw': 9, 'cut for region 9 separ': 20, 'cut for region 34 sepa': 9, 'cut for region 64 sepa': 3, 'cut for region 6 separ': 1, 'cut for region 4 separ': 2, 'cut for region 14 sepa': 1, 'cut for region -1 sepa': 3, 'cut for region 2 separ': 1, 'cut for region 58 sepa': 1, 'cut for region 12 sepa': 1, 'cut for region 40 sepa': 1, 'cut for region 51 sepa': 1, 'cut for region 16 sepa': 1}
+D label removed (False, "label list differs from the verifier's own enumeration")
+D purifier 9 (True, 'N=6 labels 11 pairs 55 regions left 3 cuts 4 right side 4 > left side 3')
+D purifier -1 (True, 'N=6 labels 11 pairs 55 regions left 3 cuts 4 right side 4 > left side 3')

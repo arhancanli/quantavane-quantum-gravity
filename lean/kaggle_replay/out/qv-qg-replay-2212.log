@@ -1,0 +1,190 @@
+[{"stream_name":"stdout","time":0.844883557,"data":"[0s] exit 0: free -g | head -2; nproc; df -h /tmp | tail -1\n"}
+,{"stream_name":"stdout","time":0.844921599,"data":"    total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":0.844925834,"data":"    Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":0.844928457,"data":"    4\n"}
+,{"stream_name":"stdout","time":0.844930772,"data":"    overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.575795604,"data":"[1s] exit 0: curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolc\n"}
+,{"stream_name":"stdout","time":1.5758222929999999,"data":"    info: downloading installer\n"}
+,{"stream_name":"stdout","time":1.575828969,"data":"    info: default toolchain set to 'leanprover/lean4:v4.35.0'\n"}
+,{"stream_name":"stdout","time":1.57693582,"data":"QGDefs 251dfe24be8f9a50d3102af75764ea00025e0c24cd5d0aa5a0516b01584e4b89\n"}
+,{"stream_name":"stdout","time":1.5772364479999998,"data":"QGFarkas 44adae24e447769592e4458853ac255fc9fa8e2275d2628c8cafb0cfc5a5f078\n"}
+,{"stream_name":"stdout","time":1.5773974210000001,"data":"QGCube cbe42469239f1b63af187d801101c9882ce364fda0c1aafef4e5b5dd69a06843\n"}
+,{"stream_name":"stdout","time":1.577781458,"data":"QGLocal 969db470a77184253a53ad406842bf543bae34ed0e19227c8206ebbb579016bf\n"}
+,{"stream_name":"stdout","time":1.578005674,"data":"QGGraph 86146ba42927b18a0466b2a36cc5480071da329539600863b39f71a13cae8a15\n"}
+,{"stream_name":"stdout","time":1.5781936330000002,"data":"QGThmA f4149e2e27406287c6b1c2133516ac2ed4c86db54c4ab2de0197ea3371e8d8a1\n"}
+,{"stream_name":"stdout","time":1.5783831400000001,"data":"QGCFun cc6b549d139a9e7a93d301aece3cd367d3d89216fb0ef44efe22c36ed24d00d5\n"}
+,{"stream_name":"stdout","time":1.578675662,"data":"QGCGraph 924108bca317d1ed6e14634a901e4ddf5bdbd36949850aab976250659b9a5c9c\n"}
+,{"stream_name":"stdout","time":1.578869158,"data":"QGCLocal 8790b54542b394858f91310490f8ac88644e9a333c5d61be332fdbff46d46a3a\n"}
+,{"stream_name":"stdout","time":1.5791218,"data":"QGCThm 5802250e1d9d764247e12c2ffbdfa02d5fe00171718e097781644fe9bd9b1ef7\n"}
+,{"stream_name":"stdout","time":1.579315421,"data":"QGCCheck 7ccd6224e844c26a6bf27086c4917414187bbcf0b322b8c3b9782cfb3004417c\n"}
+,{"stream_name":"stdout","time":1.57951076,"data":"QGDChain e2f9f1413a067c35f7ac07123e8162d31ba45d9d9271f80a9017c60a31b6d9a4\n"}
+,{"stream_name":"stdout","time":1.579818572,"data":"QGDGraph 1b74c2bce9777b47e86a132c2d4c830d05b9e0454f3ad3f8d835aeeae6ea2d8f\n"}
+,{"stream_name":"stdout","time":1.579971649,"data":"QGDThm 291b033b500d7ae4ed41022630278e1603c94d40d67be7f94859487b22065cc6\n"}
+,{"stream_name":"stdout","time":1.580181006,"data":"QGDil 846213dbf008748cb4d31993833a16909572e0cd28bc8289fba505418f676a2b\n"}
+,{"stream_name":"stdout","time":1.5803965899999999,"data":"QGLFun 68d16b86304edfa9f434349ea578a18997cfdb3790c2f817c72b9f0e6cb9a2c2\n"}
+,{"stream_name":"stdout","time":1.5806362900000002,"data":"QGLGraph 1e2b0c1c1801252fe9c56f035b5887e7f080ca7adb6c9e63cc447fa0c31c6285\n"}
+,{"stream_name":"stdout","time":1.5807809910000001,"data":"QGLThm 3389f8621da6c4e2d1eb8acfa5bf8a887ed1a0e4a02c79ba08951eaeaf77f663\n"}
+,{"stream_name":"stdout","time":1.580987119,"data":"QGWGraph c908c7fc6a1c04ac6672adf6c61010664ee2111c171f29fb0dd8ee109ee83a92\n"}
+,{"stream_name":"stdout","time":1.5812091179999999,"data":"QGWStar c232f2dbc7cc7775a92fbc60e560ccbff4a3ee855c31a50cf5508c45cd565fde\n"}
+,{"stream_name":"stdout","time":1.5814385199999998,"data":"QGWStep fb5243fb54683700a2a3c5aa91c4fc6bea95a5e26ee50adcd856e56bbdb42953\n"}
+,{"stream_name":"stdout","time":1.581632908,"data":"QGWImprove 93d80d6bb7b97ad101116325a39d25270805d214b215730b97428d9255a9552f\n"}
+,{"stream_name":"stdout","time":1.58184671,"data":"QGWThm 277761c40eb1a118f30f678f27def707484bba28206254e206cddc6997f72489\n"}
+,{"stream_name":"stdout","time":1.582099934,"data":"QGEStep ea6fd5cfd08f35cd27b4a799d7b03cb07f80ba51d50d256b5a5a30f09e267c26\n"}
+,{"stream_name":"stdout","time":1.5823105800000001,"data":"QGEMax 6d64035121597b37a80d3ba4bf66891a8b5c7b780451bceef08aa7b7d9cfd89a\n"}
+,{"stream_name":"stdout","time":1.582588179,"data":"QGEThm c37a25ad849737ab45445b434a171b310c8b4206396a58c129749b2b29cbb55a\n"}
+,{"stream_name":"stdout","time":126.85093067,"data":"[126s] exit 0: lake update 2\u003e\u00261 | tail -5\n"}
+,{"stream_name":"stdout","time":126.850996976,"data":"    Downloaded: 8323 file(s) [attempted 8323/9031 = 92%, 2705 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851004982,"data":"    Downloaded: 8395 file(s) [attempted 8395/9031 = 92%, 135 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851014746,"data":"    Downloaded: 8445 file(s) [attempted 8445/9031 = 93%, 1425 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851018317,"data":"    Downloaded: 8546 file(s) [attempted 8546/9031 = 94%, 1777 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851021255,"data":"    Downloaded: 8647 file(s) [attempted 8647/9031 = 95%, 11367 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851024222,"data":"    Downloaded: 8746 file(s) [attempted 8746/9031 = 96%, 945 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851027075,"data":"    Downloaded: 8844 file(s) [attempted 8844/9031 = 97%, 534 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851029912,"data":"    Downloaded: 8962 file(s) [attempted 8962/9031 = 99%, 1173 KB/s]\n"}
+,{"stream_name":"stdout","time":126.85103279,"data":"    Downloaded: 9031 file(s) [attempted 9031/9031 = 100%, 1173 KB/s]\n"}
+,{"stream_name":"stdout","time":126.851035637,"data":"    Still decompressing downloaded files...\n"}
+,{"stream_name":"stdout","time":126.851038432,"data":"    Decompressed 9031 file(s)\n"}
+,{"stream_name":"stdout","time":126.8510413,"data":"    Already decompressed 9031 file(s)\n"}
+,{"stream_name":"stdout","time":134.602487584,"data":"[134s] exit 0: lake exe cache get 2\u003e\u00261 | tail -4\n"}
+,{"stream_name":"stdout","time":134.602526061,"data":"    Current branch: HEAD\n"}
+,{"stream_name":"stdout","time":134.602530991,"data":"    Using cache from origin: (some leanprover-community/mathlib4)\n"}
+,{"stream_name":"stdout","time":134.602535668,"data":"    No files to download\n"}
+,{"stream_name":"stdout","time":134.60255392,"data":"    Already decompressed 9031 file(s)\n"}
+,{"stream_name":"stdout","time":210.612959311,"data":"[210s] exit 0: lake build 2\u003e\u00261 | tail -40\n"}
+,{"stream_name":"stdout","time":210.613015936,"data":"    The goal is a proposition, so `have` is preferred over `haveI`.\n"}
+,{"stream_name":"stdout","time":210.613023981,"data":"    The difference between `have` and `haveI` is that `haveI` inlines the value.\n"}
+,{"stream_name":"stdout","time":210.61302998,"data":"    But this is not relevant for proofs because of proof irrelevance.\n"}
+,{"stream_name":"stdout","time":210.613035527,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613040905,"data":"    Note: This linter can be disabled with `set_option linter.style.haveILetI false`\n"}
+,{"stream_name":"stdout","time":210.613046496,"data":"    warning: QGEThm.lean:107:55: `if_false` has been deprecated: Use `ite_false` instead\n"}
+,{"stream_name":"stdout","time":210.61305177,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613057033,"data":"    Hint: Replace the deprecated name:\n"}
+,{"stream_name":"stdout","time":210.613062306,"data":"      i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\n"}
+,{"stream_name":"stdout","time":210.613081239,"data":"    warning: QGEThm.lean:114:25: `if_true` has been deprecated: Use `ite_true` instead\n"}
+,{"stream_name":"stdout","time":210.613086103,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613090256,"data":"    Hint: Replace the deprecated name:\n"}
+,{"stream_name":"stdout","time":210.613094819,"data":"      i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲\n"}
+,{"stream_name":"stdout","time":210.613099286,"data":"    warning: QGEThm.lean:177:21: `if_true` has been deprecated: Use `ite_true` instead\n"}
+,{"stream_name":"stdout","time":210.613103641,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613112768,"data":"    Hint: Replace the deprecated name:\n"}
+,{"stream_name":"stdout","time":210.613116035,"data":"      i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲\n"}
+,{"stream_name":"stdout","time":210.613120603,"data":"    warning: QGEThm.lean:209:19: `if_neg` has been deprecated: Use `ite_eq_right` instead\n"}
+,{"stream_name":"stdout","time":210.613125057,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613129409,"data":"    Hint: Replace the deprecated name:\n"}
+,{"stream_name":"stdout","time":210.613133443,"data":"      i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n"}
+,{"stream_name":"stdout","time":210.613137666,"data":"    warning: QGEThm.lean:211:19: `if_neg` has been deprecated: Use `ite_eq_right` instead\n"}
+,{"stream_name":"stdout","time":210.613142136,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613146195,"data":"    Hint: Replace the deprecated name:\n"}
+,{"stream_name":"stdout","time":210.61315035,"data":"      i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n"}
+,{"stream_name":"stdout","time":210.613154593,"data":"    warning: QGEThm.lean:220:10: `if_neg` has been deprecated: Use `ite_eq_right` instead\n"}
+,{"stream_name":"stdout","time":210.613159038,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613163084,"data":"    Hint: Replace the deprecated name:\n"}
+,{"stream_name":"stdout","time":210.613167318,"data":"      i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n"}
+,{"stream_name":"stdout","time":210.613171497,"data":"    warning: QGEThm.lean:220:40: `if_neg` has been deprecated: Use `ite_eq_right` instead\n"}
+,{"stream_name":"stdout","time":210.613176321,"data":"    \n"}
+,{"stream_name":"stdout","time":210.613180119,"data":"    Hint: Replace the deprecated name:\n"}
+,{"stream_name":"stdout","time":210.613184302,"data":"      i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n"}
+,{"stream_name":"stdout","time":210.613188763,"data":"    info: QGEThm.lean:230:0: 'QGE.theoremE_graph' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":210.613193439,"data":"    info: QGEThm.lean:231:0: 'QGE.theoremE' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":210.613197628,"data":"    info: QGEThm.lean:232:0: 'QGE.three_incomparable_separating' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":210.613201578,"data":"    info: QGEThm.lean:233:0: 'QGE.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":210.613209471,"data":"    info: QGEThm.lean:234:0: 'QGE.e₃_strong' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":210.613213316,"data":"    Build completed successfully (2742 jobs).\n"}
+,{"stream_name":"stdout","time":213.952573546,"data":"[213s] exit 0: lake env lean Ax.lean\n"}
+,{"stream_name":"stdout","time":213.952605704,"data":"    'QG.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952621869,"data":"    'QG.corollaryA' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952626046,"data":"    'QG.at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952629815,"data":"    'QGC.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952633538,"data":"    'QGC.theoremC_graph' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952637365,"data":"    'QGC.theoremC_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.95264115,"data":"    'QGD.theoremD' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952645105,"data":"    'QGD.width_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952648979,"data":"    'QGD.three_incomparable_negatives' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952652796,"data":"    'QGL.theoremL' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952656808,"data":"    'QGL.two_incomparable_negatives' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952660634,"data":"    'QGW.theoremW' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.95266423,"data":"    'QGW.corollaryW' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952667869,"data":"    'QGW.atMostOneLoop_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952671485,"data":"    'QGE.theoremE' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952675499,"data":"    'QGE.three_incomparable_separating' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952679329,"data":"    'QGE.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n"}
+,{"stream_name":"stdout","time":213.952683254,"data":"    @QG.theoremA : ∀ {P : Type} [inst : DecidableEq P] [Fintype P] (N : QG.Network P) (A B : P),\n"}
+,{"stream_name":"stdout","time":213.952687836,"data":"      A ≠ B →\n"}
+,{"stream_name":"stdout","time":213.952691627,"data":"        ∀ (X : Fin 3 → Finset P),\n"}
+,{"stream_name":"stdout","time":213.952695214,"data":"          (∀ (i : Fin 3), A ∉ X i ∧ B ∉ X i) →\n"}
+,{"stream_name":"stdout","time":213.952699034,"data":"            ∃ N',\n"}
+,{"stream_name":"stdout","time":213.952702863,"data":"              (∀ (i : Fin 3), N'.S (insert A (X i)) ≤ N.S (insert A (X i)) - N.I A B / 2) ∧\n"}
+,{"stream_name":"stdout","time":213.952706765,"data":"                (∀ (Z : Finset P), A ∉ Z → B ∉ Z → N.S (insert A Z) - N.I A B / 2 ≤ N'.S (insert A Z)) ∧\n"}
+,{"stream_name":"stdout","time":213.952710745,"data":"                  (∀ (Y : Finset P), A ∉ Y → B ∉ Y → N'.S Y = N.S Y) ∧ N'.S {A, B} = N.S {A, B}\n"}
+,{"stream_name":"stdout","time":213.952715784,"data":"    @QGC.theoremC : ∀ {P : Type} [inst : DecidableEq P] [inst_1 : Fintype P] (e : Finset P → ℝ),\n"}
+,{"stream_name":"stdout","time":213.952719661,"data":"      QG.Valid e →\n"}
+,{"stream_name":"stdout","time":213.952723216,"data":"        ∀ (A B : P),\n"}
+,{"stream_name":"stdout","time":213.952727411,"data":"          A ≠ B →\n"}
+,{"stream_name":"stdout","time":213.95273121,"data":"            (∀ (X : Finset P), B ∈ X → e X = 0) →\n"}
+,{"stream_name":"stdout","time":213.952738191,"data":"              ∀ (Z₁ Z₂ : Finset P),\n"}
+,{"stream_name":"stdout","time":213.952742534,"data":"                (∀ (X : Finset P), e X \u003c 0 → X = insert A Z₁ ∨ X = insert A Z₂) →\n"}
+,{"stream_name":"stdout","time":213.952746798,"data":"                  ∀ (N : QG.Network P), 0 ≤ QG.val e N - QG.val e (QG.bell A B) / 2 * N.I A B\n"}
+,{"stream_name":"stdout","time":213.952750745,"data":"    @QGD.theoremD : ∀ {P : Type} [inst : Fintype P] [inst_1 : DecidableEq P] (e : Finset P → ℝ),\n"}
+,{"stream_name":"stdout","time":213.952754739,"data":"      QG.Valid e →\n"}
+,{"stream_name":"stdout","time":213.952758359,"data":"        ∀ (A B : P),\n"}
+,{"stream_name":"stdout","time":213.952762049,"data":"          A ≠ B →\n"}
+,{"stream_name":"stdout","time":213.952765996,"data":"            (∀ (X : Finset P), B ∈ X → e X = 0) →\n"}
+,{"stream_name":"stdout","time":213.95276978,"data":"              ∀ (F₁ F₂ : Set (Finset P)),\n"}
+,{"stream_name":"stdout","time":213.952773589,"data":"                IsChain (fun x1 x2 =\u003e x1 ⊆ x2) F₁ →\n"}
+,{"stream_name":"stdout","time":213.952777496,"data":"                  IsChain (fun x1 x2 =\u003e x1 ⊆ x2) F₂ →\n"}
+,{"stream_name":"stdout","time":213.952781349,"data":"                    (∀ (X : Finset P), e X \u003c 0 → ∃ Z ∈ F₁ ∪ F₂, X = insert A Z) →\n"}
+,{"stream_name":"stdout","time":213.952785394,"data":"                      ∀ (N : QG.Network P), 0 ≤ QG.val e N - QG.val e (QG.bell A B) / 2 * N.I A B\n"}
+,{"stream_name":"stdout","time":213.952789296,"data":"    @QGL.theoremL : ∀ {P : Type} [inst : Fintype P] [inst_1 : DecidableEq P] (e : Finset P → ℝ),\n"}
+,{"stream_name":"stdout","time":213.952793148,"data":"      QG.Valid e →\n"}
+,{"stream_name":"stdout","time":213.952796992,"data":"        ∀ (A B : P),\n"}
+,{"stream_name":"stdout","time":213.952800641,"data":"          A ≠ B →\n"}
+,{"stream_name":"stdout","time":213.952804249,"data":"            (∀ (X : Finset P), B ∈ X → e X = 0) →\n"}
+,{"stream_name":"stdout","time":213.952807881,"data":"              ∀ (F : Set (Finset P)),\n"}
+,{"stream_name":"stdout","time":213.95281166,"data":"                IsChain (fun x1 x2 =\u003e x1 ⊆ x2) F →\n"}
+,{"stream_name":"stdout","time":213.952815807,"data":"                  (∀ (X : Finset P), A ∈ X → e X \u003c 0 → ∃ Z ∈ F, X = insert A Z) →\n"}
+,{"stream_name":"stdout","time":213.952819974,"data":"                    ∀ (N : QG.Network P), 0 ≤ QG.val e N - QG.val e (QG.bell A B) / 2 * N.I A B\n"}
+,{"stream_name":"stdout","time":213.952823882,"data":"    @QGW.theoremW : ∀ {P : Type} [inst : DecidableEq P] (N : QG.Network P) (A B : P),\n"}
+,{"stream_name":"stdout","time":213.952827618,"data":"      A ≠ B →\n"}
+,{"stream_name":"stdout","time":213.952831321,"data":"        ∀ (K : Finset N.V),\n"}
+,{"stream_name":"stdout","time":213.952835063,"data":"          N.IsCut {A, B} K →\n"}
+,{"stream_name":"stdout","time":213.952838775,"data":"            QG.cut N.w K = N.S {A, B} →\n"}
+,{"stream_name":"stdout","time":213.952842464,"data":"              QGW.AtMostOneLoop (QGW.inside N K A B) →\n"}
+,{"stream_name":"stdout","time":213.952846249,"data":"                ∃ w',\n"}
+,{"stream_name":"stdout","time":213.95284987,"data":"                  ∃ (hs : ∀ (u v : N.V), w' u v = w' v u) (h0 : ∀ (u v : N.V), 0 ≤ w' u v),\n"}
+,{"stream_name":"stdout","time":213.952853793,"data":"                    (∀ (u v : N.V), w' u v ≤ N.w u v) ∧\n"}
+,{"stream_name":"stdout","time":213.952861028,"data":"                      (∀ (u v : N.V), ¬(u ∈ K ∧ v ∈ K) → w' u v = N.w u v) ∧\n"}
+,{"stream_name":"stdout","time":213.95286526,"data":"                        ∀ (X : Finset P), (N.reweight w' hs h0).S X = N.S X - if A ∈ X ↔ B ∈ X then 0 else N.I A B / 2\n"}
+,{"stream_name":"stdout","time":213.952869521,"data":"    @QGW.corollaryW : ∀ {P : Type} [inst : DecidableEq P] [inst_1 : Fintype P] (e : Finset P → ℝ),\n"}
+,{"stream_name":"stdout","time":213.95287351,"data":"      QG.Valid e →\n"}
+,{"stream_name":"stdout","time":213.952877138,"data":"        ∀ (A B : P),\n"}
+,{"stream_name":"stdout","time":213.952880832,"data":"          A ≠ B →\n"}
+,{"stream_name":"stdout","time":213.952884434,"data":"            0 \u003c QG.val e (QG.bell A B) →\n"}
+,{"stream_name":"stdout","time":213.952888231,"data":"              ∀ (N : QG.Network P),\n"}
+,{"stream_name":"stdout","time":213.952891881,"data":"                QG.val e N = 0 →\n"}
+,{"stream_name":"stdout","time":213.952895627,"data":"                  0 \u003c N.I A B →\n"}
+,{"stream_name":"stdout","time":213.952899436,"data":"                    ∀ (K : Finset N.V),\n"}
+,{"stream_name":"stdout","time":213.952903123,"data":"                      N.IsCut {A, B} K → QG.cut N.w K = N.S {A, B} → ∃ C, Nat.card ↥C \u003c Nat.card ↑C.toSimpleGraph.edgeSet\n"}
+,{"stream_name":"stdout","time":213.952907276,"data":"    @QGE.theoremE : ∀ {P : Type} [inst : Fintype P] [inst_1 : DecidableEq P] (e : Finset P → ℝ),\n"}
+,{"stream_name":"stdout","time":213.952911078,"data":"      QG.Valid e →\n"}
+,{"stream_name":"stdout","time":213.95291457,"data":"        ∀ (A B : P),\n"}
+,{"stream_name":"stdout","time":213.952918168,"data":"          A ≠ B →\n"}
+,{"stream_name":"stdout","time":213.952921764,"data":"            (∀ (X : Finset P), B ∈ X → e X = 0) →\n"}
+,{"stream_name":"stdout","time":213.952925559,"data":"              ∀ (F₁ F₂ : Set (Finset P)),\n"}
+,{"stream_name":"stdout","time":213.952929313,"data":"                IsChain (fun x1 x2 =\u003e x1 ⊆ x2) F₁ →\n"}
+,{"stream_name":"stdout","time":213.952932994,"data":"                  IsChain (fun x1 x2 =\u003e x1 ⊆ x2) F₂ →\n"}
+,{"stream_name":"stdout","time":213.952936918,"data":"                    (∀ (X : Finset P), A ∈ X → e X \u003c 0 → ∃ Z ∈ F₁ ∪ F₂, X = insert A Z) →\n"}
+,{"stream_name":"stdout","time":213.952940996,"data":"                      ∀ (N : QG.Network P), 0 ≤ QG.val e N - QG.val e (QG.bell A B) / 2 * N.I A B\n"}
+,{"stream_name":"stdout","time":213.959056542,"data":"[213s] exit 0: grep -nE \"sorry|native_decide|^axiom\" Q*.lean | head; echo forbidden-word scan done\n"}
+,{"stream_name":"stdout","time":213.959081012,"data":"    forbidden-word scan done\n"}
+,{"stream_name":"stdout","time":213.963488894,"data":"[213s] exit 0: which leanchecker || ls $(lean --print-prefix)/bin\n"}
+,{"stream_name":"stdout","time":213.963507645,"data":"    /root/.elan/bin/leanchecker\n"}
+,{"stream_name":"stdout","time":414.617018254,"data":"[414s] exit 0: lake env leanchecker QGDefs QGFarkas QGCube QGLocal QGGraph QGThmA QGCFun QGCGraph QGCLocal QGCThm QGCCheck QG\n"}
+,{"stream_name":"stdout","time":414.617080628,"data":"    leanchecker exit 0\n"}
+,{"stream_name":"stdout","time":414.617085309,"data":"SUMMARY update 0 cache 0 build 0 axioms 0 leanchecker 0 414s\n"}
+,{"stream_name":"stderr","time":416.984993396,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":416.985025609,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":417.243458545,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":417.243483826,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":418.589884114,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":419.603753875,"data":"[NbConvertApp] Writing 641185 bytes to __results__.html\n"}
+]

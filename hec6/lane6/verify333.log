@@ -1,0 +1,11 @@
+graphs checked for the ownership rule: 15
+Lemma P: the chord changes nu only on W = {p,q}
+labellings (paths unordered) {'total': 631400, 'one': 631372, 'exc': 28}
+[1, 2, 4, 8, 16, 21, 25, 13] 63 regions match the formula S - g b_AB: True
+[1, 2, 4, 8, 19, 21, 25, 7] 63 regions match the formula S - g b_AB: True
+[1, 2, 4, 8, 19, 21, 25, 14] 63 regions match the formula S - g b_AB: True
+[1, 2, 4, 8, 19, 21, 25, 22] 63 regions match the formula S - g b_AB: True
+[1, 2, 4, 8, 19, 21, 25, 31] 63 regions match the formula S - g b_AB: True
+[1, 2, 4, 14, 19, 21, 8, 22] 63 regions match the formula S - g b_AB: True
+RESULT exceptional classes realised: 6 of 6
+exit 0

@@ -1,0 +1,14 @@
+types 327
+   it 1 lo 0.00000 up 4227.60116 cuts 157 viol 1 ratio 0.9159 t 0.1
+   it 11 lo 0.00000 up 2460.30665 cuts 862 viol 61 ratio 0.5650 t 1.0
+   it 21 lo 0.00000 up 1182.68431 cuts 1672 viol 50 ratio 0.6727 t 3.6
+   it 31 lo 0.00000 up 554.18696 cuts 2318 viol 43 ratio 0.7855 t 15.5
+   it 41 lo 0.00000 up 330.42812 cuts 3193 viol 41 ratio 0.8639 t 54.1
+   it 51 lo -0.00000 up 247.74739 cuts 4111 viol 43 ratio 0.8547 t 115.3
+   it 61 lo 0.00000 up 187.81549 cuts 5009 viol 40 ratio 0.8933 t 194.6
+   it 71 lo -0.00000 up 151.44568 cuts 5795 viol 42 ratio 0.9007 t 284.3
+   it 81 lo -0.00000 up 134.20684 cuts 6469 viol 30 ratio 0.9340 t 404.5
+   it 91 lo 0.00000 up 117.36220 cuts 7153 viol 35 ratio 0.9327 t 516.3
+   it 101 lo -0.00000 up 84.64906 cuts 7795 viol 33 ratio 0.9530 t 656.6
+   it 111 lo 0.00000 up 50.07816 cuts 8407 viol 25 ratio 0.9772 t 791.9
+RESULT 22 realisable 4.082868109190023e-11 3.8713015015900964e-09 118 850

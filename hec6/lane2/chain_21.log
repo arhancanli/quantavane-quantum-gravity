@@ -1,0 +1,5 @@
+$QG_ROOT/hec6/lane2/homo.py:90: RuntimeWarning: divide by zero encountered in scalar divide
+  h0,h1=s.h01(c,z,b); th=1.0 if h1<-TOL else h0/(h0-h1) if h0<0 else 0
+state 121s chains 1 removal success/attempts by size before removal {7: '0/28', 8: '5/18', 9: '1/1', 10: '1/1'} classes reached {7: 1, 8: 1, 9: 1}
+state 244s chains 2 removal success/attempts by size before removal {7: '0/56', 8: '8/33', 9: '4/8', 10: '2/2'} classes reached {7: 2, 8: 3, 9: 2}
+state 367s chains 3 removal success/attempts by size before removal {7: '0/70', 8: '11/48', 9: '7/22', 10: '3/3'} classes reached {7: 2, 8: 4, 9: 2}

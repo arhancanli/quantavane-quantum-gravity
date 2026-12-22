@@ -1,0 +1,5 @@
+status infeasible lo 25.999999999999993 up 26.0 max w 4.0 targets max 20 singles [11, 9, 4, 4, 4, 4]
+designated cut minus S: min -8.881784197001252e-15 max 8.0
+violated cuts 0 ratio 1.0
+{'status': 'realisable', 'used': 21, 'types': 27, 'rounds': 2, 'sec': 0.2079300880432129}
+WITHOUT the status check: infeasible lo 25.999999999999993 max w 4.0 designated minus S max 8.0

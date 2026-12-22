@@ -1,0 +1,13 @@
+START Tue Dec 22 13:07:21 2026
+repair: random dual solutions 435797 all asserts hold; with something to halve: 309771 ; uses of steps 1,2,3: [2064320, 95500, 95331]
+see-saw theorem : runs 7353 max F = 1.1102230246251565e-16 runs with F>1e-7: 0
+see-saw CONTROL 1.05 g : runs 6042 max F = 0.01666666666666703 runs with F>1e-7: 6042
+app:hec7-facet-0 43 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', 2, 9)]
+app:hec7-facet-1 46 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', 2, 10)]
+app:hec7-facet-2 45 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', 2, 10)]
+app:hec7-facet-3 44 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', 2, 9)]
+app:hec7-facet-5 43 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', 2, 9)]
+app:hec7-facet-6 47 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', 2, 8)]
+app:hec7-facet-f1 42 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', -3, 9), ('AC', -1, 9), ('AE', -3, 9), ('AG', -3, 8), ('AO', -4, 8), ('BC', -2, 6), ('BD', -1, 8), ('BE', -2, 8), ('BF', -1, 8), ('BG', -2, 7), ('BO', -3, 5), ('CD', -3, 10), ('CE', -4, 10), ('CF', -3, 8), ('CG', -4, 11), ('CO', -5, 7), ('DE', -3, 8), ('DF', -2, 10), ('DG', -3, 9), ('EF', -3, 6), ('EG', -2, 7), ('EO', -5, 11), ('FG', -1, 9), ('FO', -4, 9), ('GO', -3, 8)]
+inequality (14) 11 terms; (pair, value on Bell pair, distinct positive separating regions): [('AB', 2, 4), ('AD', 2, 2), ('AE', 2, 2), ('AF', 2, 2), ('AG', 2, 2), ('AO', 2, 2), ('BC', 2, 2), ('CD', 2, 2), ('CE', 6, 2), ('CF', 6, 2), ('CG', 2, 2), ('CO', 10, 4), ('DE', 2, 2), ('DG', 10, 4), ('DO', 4, 2), ('EF', 14, 4), ('FG', 2, 2), ('GO', 4, 2)]
+RESULT done

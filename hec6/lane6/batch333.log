@@ -1,0 +1,8 @@
+(1, 2, 4, 8, 16, 21, 25, 13) realisable lo None exact (1, 42) second True 2.5 s
+(1, 2, 4, 8, 19, 21, 25, 7) realisable lo None exact (1, 48) second True 18.7 s
+(1, 2, 4, 8, 19, 21, 25, 14) realisable lo None exact (2, 99) second True 129.3 s
+(1, 2, 4, 8, 19, 21, 25, 22) realisable lo None exact (1, 48) second True 22.2 s
+(1, 2, 4, 8, 19, 21, 25, 31) realisable lo None exact (1, 67) second True 12.9 s
+(1, 2, 4, 14, 19, 21, 8, 22) realisable lo None exact (1, 61) second True 8.3 s
+DONE 15:49
+exit 0

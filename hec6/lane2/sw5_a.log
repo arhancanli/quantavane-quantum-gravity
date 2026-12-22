@@ -1,0 +1,5 @@
+START 5 classes 21 library 41
+$QG_ROOT/hec6/lane2/homo.py:90: RuntimeWarning: divide by zero encountered in scalar divide
+  h0,h1=s.h01(c,z,b); th=1.0 if h1<-TOL else h0/(h0-h1) if h0<0 else 0
+round 5 starts 104 hits 0 classes hit 0 479s
+round 10 starts 208 hits 0 classes hit 0 1039s

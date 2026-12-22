@@ -1,0 +1,3 @@
+listed graphs 24 all obey the ownership rule: True
+SAT: classes not settled by one graph 42 ; same as left244.txt: True
+RESULT exceptional classes realised and matching the formula: 16 of 42 (finished cases: 16 )

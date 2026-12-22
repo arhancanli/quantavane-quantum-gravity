@@ -1,0 +1,6 @@
+star 2,1,1,1,1 as integers       {'status': 'realisable', 'used': 6, 'types': 6, 'rounds': 2, 'sec': 0.04071617126464844}
+same vector written as floats    {'status': 'not', 'lo': 2.0, 'used': 5, 'types': 0, 'rounds': 1, 'sec': 0.03163003921508789}
+label program killed once (of 5) {'status': 'not', 'lo': 2.0, 'used': 5, 'types': 0, 'rounds': 1, 'sec': 0.02025294303894043}
+star times 1100                  {'status': 'timeout', 'used': 5, 'types': 6, 'rounds': 1, 'sec': 0.005004167556762695}
+inout on star times 1100         timeout 0.0 221100.0
+RESULT realisable vectors tried 80 with a certificate that survives every single label 0

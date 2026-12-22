@@ -1,0 +1,11 @@
+RESULT types N=3 theta(3, 3, 3) vertices=8 edges=9 types=44 colourings=16 solved=16 positive=0 max=0.00000 0.0s
+RESULT types N=4 theta(3, 3, 3) vertices=8 edges=9 types=44 colourings=277 solved=277 positive=116 max=0.14286 0.8s
+0.14286 (0, 1, 2, 2, 1, 3, 3, 1, 0) types used 6
+0.14286 (0, 1, 2, 3, 1, 0, 2, 1, 3) types used 6
+0.125 (0, 1, 2, 3, 1, 3, 2, 1, 0) types used 6
+RESULT types N=3 theta(2, 4, 4) vertices=9 edges=10 types=72 colourings=30 solved=30 positive=0 max=0.00000 0.1s
+Traceback (most recent call last):
+  File "$QG_ROOT/hec6/lane4/types.py", line 66, in <module>
+    pos=[r for r in R if r[0]>1e-7]; print(f'RESULT types N={N} theta{sh} vertices={len(side)} edges={len(E)} types={B[5]} colourings={len(C)} solved={len(R)} positive={len(pos)} max={max(r[0] for r in R):.5f} {time.process_time()-t0:.1f}s',flush=True)
+                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty

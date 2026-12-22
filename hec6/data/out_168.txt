@@ -1,0 +1,5 @@
+  ray 168 it 0 obj 0.000000 cuts 210 new 63 worst 9.0000 t 0.0s
+  ray 168 it 10 obj 0.000000 cuts 836 new 63 worst 5.7137 t 0.3s
+  ray 168 it 20 obj 0.000000 cuts 1417 new 52 worst 2.1115 t 0.9s
+  ray 168 it 22 obj 0.000000 cuts 1471 new 0 worst 0.0000 t 1.1s
+RAY 168: types 65 edges 198 optimum 0.000000  -> REALISABLE (numerically)

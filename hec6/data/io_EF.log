@@ -1,0 +1,10 @@
+   it 1 lo 0.00000 up 1046.64000 cuts 206 viol 63 ratio 0.0823 t 0.1
+   it 11 lo 0.00000 up 418.69652 cuts 899 viol 62 ratio 0.5007 t 0.6
+   it 21 lo 0.00000 up 243.51667 cuts 1583 viol 40 ratio 0.7929 t 2.2
+   it 31 lo 0.00000 up 154.88518 cuts 2189 viol 43 ratio 0.8039 t 8.3
+   it 41 lo 0.00000 up 92.41389 cuts 2794 viol 33 ratio 0.9018 t 21.2
+   it 51 lo 0.00000 up 75.36528 cuts 3396 viol 35 ratio 0.9086 t 43.7
+   it 61 lo 0.00000 up 43.44199 cuts 3956 viol 32 ratio 0.9451 t 75.3
+   it 71 lo 0.00000 up 18.78744 cuts 4558 viol 27 ratio 0.9773 t 120.5
+   it 81 lo -0.00000 up 0.00521 cuts 4986 viol 2 ratio 1.0000 t 151.2
+EF {'status': 'realisable', 'lo': -0.0, 'up': 0.0, 'it': 82, 'types': 243, 'sec': 151.7001}

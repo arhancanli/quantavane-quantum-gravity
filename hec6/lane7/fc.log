@@ -1,0 +1,4 @@
+START fromcert Tue Dec 22 15:55:08 +04 2026
+RESULT certs re-found failing 32 done 32 label classes 1 {'added 9th kept failing': 32, ('added 9th removed', True): 32, ('drop to 7', False): 256} secs 80
+failures with 7: []
+['0001', '0010', '0011', '0100', '0101', '1000', '1001', '1110'] 32

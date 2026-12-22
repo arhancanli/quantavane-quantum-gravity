@@ -1,0 +1,8 @@
+cert_4_333_0.json t 8 N 4 (H) holds; e(S) 0 I(A:B) 2 beta 2 pairwise incomparable True => any S_d has e <= 0 - d* 2 < 0 : every step, however small, impossible
+cert_3_355_0.json t 10 N 3 (H) holds; e(S) 0 I(A:B) 2 beta 2 pairwise incomparable True => any S_d has e <= 0 - d* 2 < 0 : every step, however small, impossible
+g 1 pairs of the four incomparable negatives, with the empty set and T:
+2 negatives: [('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y')]
+3 negatives: [('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y'), ('solvable', 'step ok', 'd=1 breaks Y')]
+4 negatives: ['infeasible']
+RESULT random F infeasible 8 minimal infeasible family contains the empty set or T: 0 None
+nice -n 10 $PY ctl.py 30  16.87s user 0.59s system 67% cpu 25.930 total

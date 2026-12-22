@@ -1,0 +1,50 @@
+[{"stream_name":"stdout","time":135.313431957,"data":"8 [(4, 32, 12, 0.05), (5, 40, 26, 0.05), (6, 80, 42, 0.05), (7, 92, 45, 0.05), (8, 110, 51, 0.05), \"RuntimeError('LP HighsModelStatus.kTimeLimit')\"] 131.8s\n"}
+,{"stream_name":"stdout","time":255.845329588,"data":"3 [(4, 32, 16, 0.05), (5, 48, 20, 0.05), \"RuntimeError('LP HighsModelStatus.kTimeLimit')\"] 120.5s\n"}
+,{"stream_name":"stdout","time":281.20829562,"data":"5 [(4, 32, 15, 0.05), (5, 64, 35, 0.05), (6, 80, 48, 0.05), 'timeout'] 25.4s\n"}
+,{"stream_name":"stdout","time":401.93613762,"data":"12 [(4, 32, 4, 0.05), (5, 40, 24, 0.05), (6, 50, 24, 0.05), \"RuntimeError('LP HighsModelStatus.kTimeLimit')\"] 120.7s\n"}
+,{"stream_name":"stdout","time":523.03138135,"data":"20 [(4, 32, 33, 2e-05), (5, 33, 15, 0.05), (6, 65, 28, 0.05), \"RuntimeError('LP HighsModelStatus.kTimeLimit')\"] 121.1s\n"}
+,{"stream_name":"stdout","time":546.288815722,"data":"B draws: none, failing, bad [5, 0, 5]\n"}
+,{"stream_name":"stderr","time":559.185921508,"data":"/kaggle/src/script.py:231: RuntimeWarning: divide by zero encountered in scalar divide\n"}
+,{"stream_name":"stderr","time":559.185988291,"data":"  h0,h1=lin(c); th=1.0 if h1\u003c-TOL else h0/(h0-h1) if h0\u003c0 else thc\n"}
+,{"stream_name":"stdout","time":566.331947801,"data":"PROGRESS 563s\n"}
+,{"stream_name":"stdout","time":566.331981188,"data":" draws without local failure 1, timeouts 0, errors 1 e 139, in ok\n"}
+,{"stream_name":"stdout","time":566.331988449,"data":"    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n"}
+,{"stream_name":"stdout","time":566.331994364,"data":"                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":566.332000003,"data":"RuntimeError: LP HighsModelStatus.kUnknown\n"}
+,{"stream_name":"stdout","time":566.332005076,"data":"\n"}
+,{"stream_name":"stdout","time":566.332009858,"data":" SIX control, starts A: 0 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0\n"}
+,{"stream_name":"stdout","time":566.332015065,"data":" SIX control, starts B: 0 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0\n"}
+,{"stream_name":"stdout","time":566.332020197,"data":" FIVE from blind-K4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0\n"}
+,{"stream_name":"stdout","time":566.332025436,"data":" FIVE from blind-noK4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0\n"}
+,{"stream_name":"stdout","time":566.332030664,"data":" FIVE from published: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0\n"}
+,{"stream_name":"stderr","time":777.686731413,"data":"/kaggle/src/script.py:231: RuntimeWarning: divide by zero encountered in scalar divide\n"}
+,{"stream_name":"stderr","time":777.686828207,"data":"  h0,h1=lin(c); th=1.0 if h1\u003c-TOL else h0/(h0-h1) if h0\u003c0 else thc\n"}
+,{"stream_name":"stdout","time":866.336506206,"data":"PROGRESS 863s\n"}
+,{"stream_name":"stdout","time":866.336582697,"data":" draws without local failure 6, timeouts 14, errors 3 139, in ok\n"}
+,{"stream_name":"stdout","time":866.336589736,"data":"    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n"}
+,{"stream_name":"stdout","time":866.336595215,"data":"                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":866.336600584,"data":"RuntimeError: LP HighsModelStatus.kTimeLimit\n"}
+,{"stream_name":"stdout","time":866.336623563,"data":"\n"}
+,{"stream_name":"stdout","time":866.336643358,"data":" SIX control, starts A: 1 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0\n"}
+,{"stream_name":"stdout","time":866.336647671,"data":" SIX control, starts B: 0 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0\n"}
+,{"stream_name":"stdout","time":866.336651789,"data":" FIVE from blind-K4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0\n"}
+,{"stream_name":"stdout","time":866.336655889,"data":" FIVE from blind-noK4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0\n"}
+,{"stream_name":"stdout","time":866.336660086,"data":" FIVE from published: 1 removals (1 cut by time), 0 failures, max theta -1.0000, common [(-1.0, 1)], patterns 0\n"}
+,{"stream_name":"stdout","time":1066.341239379,"data":"RESULT 1063s\n"}
+,{"stream_name":"stdout","time":1066.341294553,"data":" draws without local failure 7, timeouts 16, errors 8 139, in ok\n"}
+,{"stream_name":"stdout","time":1066.341309904,"data":"    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n"}
+,{"stream_name":"stdout","time":1066.341315085,"data":"                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":1066.341320114,"data":"RuntimeError: LP HighsModelStatus.kTimeLimit\n"}
+,{"stream_name":"stdout","time":1066.34132524,"data":"\n"}
+,{"stream_name":"stdout","time":1066.341329636,"data":" SIX control, starts A: 2 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0\n"}
+,{"stream_name":"stdout","time":1066.341342571,"data":" SIX control, starts B: 0 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0\n"}
+,{"stream_name":"stdout","time":1066.341346656,"data":" FIVE from blind-K4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0\n"}
+,{"stream_name":"stdout","time":1066.341349932,"data":" FIVE from blind-noK4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0\n"}
+,{"stream_name":"stdout","time":1066.341353256,"data":" FIVE from published: 1 removals (1 cut by time), 0 failures, max theta -1.0000, common [(-1.0, 1)], patterns 0\n"}
+,{"stream_name":"stderr","time":1069.165030647,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1069.165065317,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1069.568257815,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1069.568296256,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1072.684117491,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1074.111061677,"data":"[NbConvertApp] Writing 557952 bytes to __results__.html\n"}
+]

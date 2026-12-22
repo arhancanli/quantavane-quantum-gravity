@@ -1,0 +1,15 @@
+pool 60000, G1 = c1aaf, bad patterns 6: 46 4e c6 146 14c 14e
+pattern 46: labellings 88000000, settled so far 87999796 of 88000000, classes left 13, 9s
+pattern 4e: labellings 48400000, settled so far 136399784 of 136400000, classes left 13, 10s
+pattern b1: labellings 35200000, settled so far 171599616 of 171600000, classes left 14, 11s
+pattern b3: labellings 15488000, settled so far 187087616 of 187088000, classes left 14, 11s
+pattern b9: labellings 14080000, settled so far 201167616 of 201168000, classes left 14, 11s
+pattern c6: labellings 48400000, settled so far 249567616 of 249568000, classes left 14, 12s
+pattern 139: labellings 19360000, settled so far 268927616 of 268928000, classes left 14, 13s
+pattern 146: labellings 35200000, settled so far 304127580 of 304128000, classes left 14, 13s
+pattern 14c: labellings 44000000, settled so far 348126932 of 348128000, classes left 36, 15s
+pattern 14e: labellings 14080000, settled so far 362206488 of 362208000, classes left 42, 15s
+pattern 1b1: labellings 19360000, settled so far 381566488 of 381568000, classes left 42, 16s
+pattern 1b9: labellings 5632000, settled so far 387198488 of 387200000, classes left 42, 16s
+RESULT theta244 t=5 odd stars: labellings 387200000, one graph suffices 387198488, classes left 42, 16s
+exit 0

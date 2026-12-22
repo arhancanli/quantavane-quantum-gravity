@@ -1,0 +1,7 @@
+START; facets 7 parsers agree [True, True, True, True, True, True, True]
+certificates checked 21420 bad or missing 0 pairs per facet {0: 28, 1: 28, 2: 28, 3: 28, 4: 28, 5: 28, 6: 28}
+identity failures 0 of 2100 | min over two-heavy stars 0 | min over arbitrary random stars 0
+(78): stars with a heavy pair 35799 min 0 | stars without 24201 min (0, [0, 0, 1, 2, 2, 2, 2])
+Bell extraction from stars: failures 0 | remainder facet-I(A:B) negative on 0 of 10500
+RESULT done
+nice -n 10 python3 -I -B verify_lcc.py  7.19s user 0.24s system 43% cpu 17.265 total

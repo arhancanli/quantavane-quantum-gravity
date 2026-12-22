@@ -1,0 +1,9 @@
+facets parsed 7 terms [43, 46, 45, 44, 43, 47, 42]
+facet 0 nonzero Bell values {'AB': 2} {'divergent': 26, 'pass': 30} fails []
+facet 1 nonzero Bell values {'AB': 2} {'divergent': 26, 'pass': 30} fails []
+facet 2 nonzero Bell values {'AB': 2} {'divergent': 26, 'pass': 30} fails []
+facet 3 nonzero Bell values {'AB': 2} {'divergent': 26, 'pass': 30} fails []
+facet 4 nonzero Bell values {'AB': 2} {'divergent': 26, 'pass': 30} fails []
+facet 5 nonzero Bell values {'AB': 2} {'divergent': 26, 'pass': 30} fails []
+facet 6 nonzero Bell values {'AB': 2} {'divergent': 26, 'pass': 30} fails []
+controls: catalogue facets pass 25 of 25 other 0 | negated facets fail 25 of 25

@@ -1,0 +1,36 @@
+START Tue Dec 22 15:28:12 +04 2026
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+251dfe24be8f9a50d3102af75764ea00025e0c24cd5d0aa5a0516b01584e4b89  QGDefs.lean
+44adae24e447769592e4458853ac255fc9fa8e2275d2628c8cafb0cfc5a5f078  QGFarkas.lean
+cbe42469239f1b63af187d801101c9882ce364fda0c1aafef4e5b5dd69a06843  QGCube.lean
+969db470a77184253a53ad406842bf543bae34ed0e19227c8206ebbb579016bf  QGLocal.lean
+86146ba42927b18a0466b2a36cc5480071da329539600863b39f71a13cae8a15  QGGraph.lean
+f4149e2e27406287c6b1c2133516ac2ed4c86db54c4ab2de0197ea3371e8d8a1  QGThmA.lean
+c908c7fc6a1c04ac6672adf6c61010664ee2111c171f29fb0dd8ee109ee83a92  QGWGraph.lean
+c232f2dbc7cc7775a92fbc60e560ccbff4a3ee855c31a50cf5508c45cd565fde  QGWStar.lean
+fb5243fb54683700a2a3c5aa91c4fc6bea95a5e26ee50adcd856e56bbdb42953  QGWStep.lean
+93d80d6bb7b97ad101116325a39d25270805d214b215730b97428d9255a9552f  QGWImprove.lean
+277761c40eb1a118f30f678f27def707484bba28206254e206cddc6997f72489  QGWThm.lean
+sorry/native_decide/axiom/set_option lines in the sources: 0
+== QGDefs exit 0, 8 s, errors 0, sorry 0
+== QGFarkas exit 0, 2 s, errors 0, sorry 0
+== QGCube exit 0, 28 s, errors 0, sorry 0
+== QGLocal exit 0, 12 s, errors 0, sorry 0
+== QGGraph exit 0, 6 s, errors 0, sorry 0
+== QGThmA exit 0, 3 s, errors 0, sorry 0
+'QG.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QG.corollaryA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QG.at_least_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QG.star_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+== QGWGraph exit 0, 3 s, errors 0, sorry 0
+== QGWStar exit 0, 8 s, errors 0, sorry 0
+== QGWStep exit 0, 3 s, errors 0, sorry 0
+== QGWImprove exit 0, 39 s, errors 0, sorry 0
+== QGWThm exit 0, 7 s, errors 0, sorry 0
+'QGW.atMostOneLoop_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGW.inequality_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGW.theoremW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGW.corollaryW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGW.theoremW_bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGW.valid_of_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+RESULT done Tue Dec 22 15:30:13 +04 2026

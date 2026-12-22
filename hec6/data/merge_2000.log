@@ -1,0 +1,1 @@
+seed 2000 {'realisable': 154, 'exact': 154, 'timeout': 14} largest type set 5701 | unsettled [('timeout', 1096, 115), ('timeout', 1096, 115), ('timeout', 886, 115), ('timeout', 1011, 115), ('timeout', 3924, 55), ('timeout', 1680, 67), ('timeout', 1093, 115), ('timeout', 1680, 79), ('timeout', 4928, 115), ('timeout', 4742, 115), ('timeout', 737, 115), ('timeout', 1025, 129)]

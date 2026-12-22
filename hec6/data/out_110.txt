@@ -1,0 +1,6 @@
+  ray 110 it 0 obj 0.000000 cuts 206 new 61 worst 6.0000 t 0.0s
+  ray 110 it 10 obj 0.000000 cuts 805 new 61 worst 3.3668 t 0.3s
+  ray 110 it 20 obj 0.000000 cuts 1398 new 58 worst 2.3005 t 0.9s
+  ray 110 it 30 obj 0.000000 cuts 1964 new 56 worst 1.3500 t 2.1s
+  ray 110 it 36 obj 0.000000 cuts 2229 new 0 worst 0.0000 t 3.1s
+RAY 110: types 79 edges 243 optimum 0.000000  -> REALISABLE (numerically)

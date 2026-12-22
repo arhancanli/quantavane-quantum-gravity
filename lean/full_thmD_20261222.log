@@ -1,0 +1,24 @@
+START Tue Dec 22 15:23:40 +04 2026
+7ccd6224e844c26a6bf27086c4917414187bbcf0b322b8c3b9782cfb3004417c  QGCCheck.lean
+cc6b549d139a9e7a93d301aece3cd367d3d89216fb0ef44efe22c36ed24d00d5  QGCFun.lean
+924108bca317d1ed6e14634a901e4ddf5bdbd36949850aab976250659b9a5c9c  QGCGraph.lean
+8790b54542b394858f91310490f8ac88644e9a333c5d61be332fdbff46d46a3a  QGCLocal.lean
+5802250e1d9d764247e12c2ffbdfa02d5fe00171718e097781644fe9bd9b1ef7  QGCThm.lean
+cbe42469239f1b63af187d801101c9882ce364fda0c1aafef4e5b5dd69a06843  QGCube.lean
+e2f9f1413a067c35f7ac07123e8162d31ba45d9d9271f80a9017c60a31b6d9a4  QGDChain.lean
+1b74c2bce9777b47e86a132c2d4c830d05b9e0454f3ad3f8d835aeeae6ea2d8f  QGDGraph.lean
+291b033b500d7ae4ed41022630278e1603c94d40d67be7f94859487b22065cc6  QGDThm.lean
+251dfe24be8f9a50d3102af75764ea00025e0c24cd5d0aa5a0516b01584e4b89  QGDefs.lean
+44adae24e447769592e4458853ac255fc9fa8e2275d2628c8cafb0cfc5a5f078  QGFarkas.lean
+86146ba42927b18a0466b2a36cc5480071da329539600863b39f71a13cae8a15  QGGraph.lean
+969db470a77184253a53ad406842bf543bae34ed0e19227c8206ebbb579016bf  QGLocal.lean
+f4149e2e27406287c6b1c2133516ac2ed4c86db54c4ab2de0197ea3371e8d8a1  QGThmA.lean
+== QGDChain exit 0, 29 s, errors 0, sorry 0
+== QGDGraph exit 0, 4 s, errors 0, sorry 0
+== QGDThm exit 0, 2 s, errors 0, sorry 0
+'QGD.theoremD_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGD.theoremD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGD.theoremD_regions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGD.e₁_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden words: 0
+RESULT done Tue Dec 22 15:24:18 +04 2026

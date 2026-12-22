@@ -1,0 +1,12 @@
+G_0: g 1.0 inner K 9
+all 7 negatives of (14): xi = -0.0
+all Z: xi = -0.0
+60 random pairs of maximal chains: min xi 1.0
+pairs of negatives: min xi 1.0 21
+incomparable triples of negatives: 20 with xi<g: 0
+other triples: 15 min xi 1.0
+nine-party graph: g 1.0 inner K 12
+1 of the Z_k: [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+2 of the Z_k: [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+3 of the Z_k: [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+4 of the Z_k: [np.float64(-0.0)]

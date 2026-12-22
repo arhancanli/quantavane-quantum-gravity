@@ -1,0 +1,1 @@
+RESULT {'graphs': 4000, 'small_ok': 4000, 'small_bad': 0, 'upbig_ok': 4000, 'upbig_bad': 0, 'sepchg': 3993, 'nf_ok': 7099, 'nf_bad': 0, 'nfS_ok': 7099, 'nfS_bad': 0, 'big_bad': 2731, 'big': 4000, 'larg': 369, 'larg_bad': 302, 'zraised': 707}

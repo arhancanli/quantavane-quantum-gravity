@@ -1,0 +1,6 @@
+   it 1 lo 0.00000 up 1046.64000 cuts 206 viol 63 ratio 0.0823 t 0.1
+   it 11 lo 0.00000 up 421.56284 cuts 839 viol 51 ratio 0.6651 t 0.7
+   it 21 lo 0.00000 up 230.92445 cuts 1495 viol 37 ratio 0.8031 t 2.1
+   it 31 lo 0.00000 up 158.50211 cuts 2062 viol 37 ratio 0.8380 t 7.7
+   it 41 lo 0.00000 up 93.51669 cuts 2540 viol 32 ratio 0.9026 t 21.0
+   it 51 lo -0.00000 up 58.44253 cuts 2983 viol 34 ratio 0.9288 t 39.6

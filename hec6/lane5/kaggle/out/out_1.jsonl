@@ -1,0 +1,8 @@
+{"ev": "start", "w": 1, "t": 0}
+{"ev": "timeout", "w": 1, "t": 57}
+{"ev": "timeout", "w": 1, "t": 138}
+{"ev": "timeout", "w": 1, "t": 184}
+{"ev": "error", "msg": "e 139, in ok\n    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: LP HighsModelStatus.kUnknown\n", "w": 1, "t": 231}
+{"ev": "timeout", "w": 1, "t": 289}
+{"ev": "error", "msg": "139, in ok\n    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: LP HighsModelStatus.kTimeLimit\n", "w": 1, "t": 410}
+{"ev": "end", "w": 1, "t": 410}

@@ -1,0 +1,3 @@
+sh: line 1:  7634 Killed: 9               python3 lane3/dechits.py $a
+sh: line 1: 13474 Killed: 9               python3 lane3/dechits.py $a
+sh: line 1: 14245 Killed: 9               python3 lane3/jcctl.py

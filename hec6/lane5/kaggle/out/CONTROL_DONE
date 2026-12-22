@@ -1,0 +1,11 @@
+CONTROL 767s
+ draws without local failure 5, timeouts 13, errors 1 e 139, in ok
+    if h.getModelStatus()!=highspy.HighsModelStatus.kOptimal: s.h=None; raise RuntimeError('LP '+str(h.getModelStatus()))
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: LP HighsModelStatus.kUnknown
+
+ SIX control, starts A: 1 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0
+ SIX control, starts B: 0 local failures, 0 six-terminal failures; minimal regions {}; no K4 pattern fails: 0
+ FIVE from blind-K4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0
+ FIVE from blind-noK4: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0
+ FIVE from published: 0 removals (0 cut by time), 0 failures, max theta 0.0000, common [(0.0, 1)], patterns 0

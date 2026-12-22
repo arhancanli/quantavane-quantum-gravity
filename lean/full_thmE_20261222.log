@@ -1,0 +1,43 @@
+Collected Tue Dec 22 16:30:11 +04 2026 from three separate runs of full_thmE.sh today (QGEStep 16:15, QGEMax 16:20, QGEThm 16:23); no single clean run, the Mac was short of memory.
+7ccd6224e844c26a6bf27086c4917414187bbcf0b322b8c3b9782cfb3004417c  QGCCheck.lean
+cc6b549d139a9e7a93d301aece3cd367d3d89216fb0ef44efe22c36ed24d00d5  QGCFun.lean
+924108bca317d1ed6e14634a901e4ddf5bdbd36949850aab976250659b9a5c9c  QGCGraph.lean
+8790b54542b394858f91310490f8ac88644e9a333c5d61be332fdbff46d46a3a  QGCLocal.lean
+5802250e1d9d764247e12c2ffbdfa02d5fe00171718e097781644fe9bd9b1ef7  QGCThm.lean
+cbe42469239f1b63af187d801101c9882ce364fda0c1aafef4e5b5dd69a06843  QGCube.lean
+e2f9f1413a067c35f7ac07123e8162d31ba45d9d9271f80a9017c60a31b6d9a4  QGDChain.lean
+1b74c2bce9777b47e86a132c2d4c830d05b9e0454f3ad3f8d835aeeae6ea2d8f  QGDGraph.lean
+291b033b500d7ae4ed41022630278e1603c94d40d67be7f94859487b22065cc6  QGDThm.lean
+251dfe24be8f9a50d3102af75764ea00025e0c24cd5d0aa5a0516b01584e4b89  QGDefs.lean
+846213dbf008748cb4d31993833a16909572e0cd28bc8289fba505418f676a2b  QGDil.lean
+6d64035121597b37a80d3ba4bf66891a8b5c7b780451bceef08aa7b7d9cfd89a  QGEMax.lean
+ea6fd5cfd08f35cd27b4a799d7b03cb07f80ba51d50d256b5a5a30f09e267c26  QGEStep.lean
+c37a25ad849737ab45445b434a171b310c8b4206396a58c129749b2b29cbb55a  QGEThm.lean
+44adae24e447769592e4458853ac255fc9fa8e2275d2628c8cafb0cfc5a5f078  QGFarkas.lean
+86146ba42927b18a0466b2a36cc5480071da329539600863b39f71a13cae8a15  QGGraph.lean
+68d16b86304edfa9f434349ea578a18997cfdb3790c2f817c72b9f0e6cb9a2c2  QGLFun.lean
+1e2b0c1c1801252fe9c56f035b5887e7f080ca7adb6c9e63cc447fa0c31c6285  QGLGraph.lean
+3389f8621da6c4e2d1eb8acfa5bf8a887ed1a0e4a02c79ba08951eaeaf77f663  QGLThm.lean
+969db470a77184253a53ad406842bf543bae34ed0e19227c8206ebbb579016bf  QGLocal.lean
+f4149e2e27406287c6b1c2133516ac2ed4c86db54c4ab2de0197ea3371e8d8a1  QGThmA.lean
+c908c7fc6a1c04ac6672adf6c61010664ee2111c171f29fb0dd8ee109ee83a92  QGWGraph.lean
+93d80d6bb7b97ad101116325a39d25270805d214b215730b97428d9255a9552f  QGWImprove.lean
+c232f2dbc7cc7775a92fbc60e560ccbff4a3ee855c31a50cf5508c45cd565fde  QGWStar.lean
+fb5243fb54683700a2a3c5aa91c4fc6bea95a5e26ee50adcd856e56bbdb42953  QGWStep.lean
+277761c40eb1a118f30f678f27def707484bba28206254e206cddc6997f72489  QGWThm.lean
+times (source, compiled file); every compiled file is newer than its source:
+Dec 22 16:15:28 2026 QGEStep.lean
+Dec 22 16:16:39 2026 build/QGEStep.olean
+ok QGEStep, log lines with error or sorry: 0
+Dec 22 16:20:58 2026 QGEMax.lean
+Dec 22 16:21:45 2026 build/QGEMax.olean
+ok QGEMax, log lines with error or sorry: 0
+Dec 22 16:23:34 2026 QGEThm.lean
+Dec 22 16:28:58 2026 build/QGEThm.olean
+ok QGEThm, log lines with error or sorry: 0
+'QGE.theoremE_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGE.theoremE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGE.three_incomparable_separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGE.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QGE.e₃_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+forbidden words: 0

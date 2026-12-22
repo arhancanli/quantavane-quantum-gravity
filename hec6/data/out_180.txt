@@ -1,0 +1,10 @@
+  ray 180 it 0 obj 0.000000 cuts 210 new 63 worst 9.0000 t 0.0s
+  ray 180 it 10 obj 0.000000 cuts 837 new 63 worst 6.8118 t 0.3s
+  ray 180 it 20 obj 0.000000 cuts 1459 new 60 worst 4.0550 t 1.1s
+  ray 180 it 30 obj 0.000000 cuts 2082 new 63 worst 3.3843 t 3.3s
+  ray 180 it 40 obj 0.000000 cuts 2704 new 63 worst 3.0085 t 6.5s
+  ray 180 it 50 obj 0.000000 cuts 3319 new 62 worst 2.5355 t 10.9s
+  ray 180 it 60 obj 0.000000 cuts 3920 new 60 worst 1.5994 t 16.3s
+  ray 180 it 70 obj 0.000000 cuts 4506 new 62 worst 1.3574 t 23.3s
+  ray 180 it 72 obj 0.000000 cuts 4562 new 0 worst 0.0000 t 24.3s
+RAY 180: types 110 edges 341 optimum 0.000000  -> REALISABLE (numerically)

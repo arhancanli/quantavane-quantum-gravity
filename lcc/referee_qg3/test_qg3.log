@@ -1,0 +1,42 @@
+random superbalanced Q: star-negative 243  random-concave-negative 240 of 500
+Lemma 2 coverage {'max simultaneous pairs': 6, 'oversize leg': 728, 'triangle': 511, '>=2 pairs': 2131}
+L1 exhaustive (1) sum q                        tests   17274  failures      0  ok
+L1 exhaustive (1) r+m, b-r+m                   tests   50298  failures      0  ok
+L1 exhaustive (2)                              tests   17274  failures      0  ok
+L1 random n=6-8 (1) sum q                      tests   10922  failures      0  ok
+L1 random n=6-8 (1) r+m, b-r+m                 tests   59286  failures      0  ok
+L1 random n=6-8 (2)                            tests   10922  failures      0  ok
+L1 with b_ci (1) sum q                         tests     600  failures      0  ok
+L1 with b_ci (1) r+m, b-r+m                    tests    1800  failures      0  ok
+CONTROL L1 with b_ci (2)                       tests     600  failures    306  control fails as it must
+L2 exhaustive n<=5                             tests     784  failures      0  ok
+L2 random n=4-7                                tests    1500  failures      0  ok
+CONTROL L2 coefficient I not I/2               tests     100  failures    100  control fails as it must
+CONTROL L2 on two-vertex trees                 tests     100  failures    100  control fails as it must
+T2 b(Q')=0                                     tests     400  failures      0  ok
+L2 inside T2                                   tests     400  failures      0  ok
+T2 Q'(S)=Q(S*)                                 tests     400  failures      0  ok
+T1 random superbalanced Q stars<=>concave      tests     500  failures      0  ok
+T1 random superbalanced Q stars ok => random concave ok tests     500  failures      0  ok
+known Q superbalanced                          tests       4  failures      0  ok
+T1 known MMI stars<=>concave                   tests      48  failures      0  ok
+T1 known MMI stars ok => random concave ok     tests      48  failures      0  ok
+T1 known MMI passes                            tests      48  failures      0  ok
+T1 minus known stars<=>concave                 tests     204  failures      0  ok
+T1 minus known stars ok => random concave ok   tests     204  failures      0  ok
+CONTROL -MMI passes everywhere                 tests       1  failures      1  control fails as it must
+T1 known cyclic5 stars<=>concave               tests     120  failures      0  ok
+T1 known cyclic5 stars ok => random concave ok tests     120  failures      0  ok
+T1 known cyclic5 passes                        tests     120  failures      0  ok
+CONTROL -cyclic5 passes everywhere             tests       1  failures      1  control fails as it must
+T1 known GHH Q5 stars<=>concave                tests     120  failures      0  ok
+T1 known GHH Q5 stars ok => random concave ok  tests     120  failures      0  ok
+T1 known GHH Q5 passes                         tests     120  failures      0  ok
+CONTROL -GHH Q5 passes everywhere              tests       1  failures      1  control fails as it must
+T1 known GHH Q7 stars<=>concave                tests     120  failures      0  ok
+T1 known GHH Q7 stars ok => random concave ok  tests     120  failures      0  ok
+T1 known GHH Q7 passes                         tests     120  failures      0  ok
+CONTROL -GHH Q7 passes everywhere              tests       1  failures      1  control fails as it must
+CONTROL T1 without b=0                         tests       1  failures      1  control fails as it must
+RESULT ALL AS EXPECTED
+nice -n 10 python3 -I test_qg3.py  1.01s user 0.03s system 54% cpu 1.921 total

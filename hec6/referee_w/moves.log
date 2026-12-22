@@ -1,0 +1,7 @@
+START moves 15:04:59
+H0 (u on,v on,change/d): [(0, 0, -1), (0, 1, -1), (1, 0, 1), (1, 1, -1)]
+H1 formula -2+2min(a,b)-2ab ok: True  -2 exactly when r<=1: True  changes [-6, -4, -2]
+H2 formula ok: True  -1 exactly when r<=1 and not the named state: True  named state change [1]
+general star move: connected bipartite H (p,q<=4, pq<=12; every 7th at pq=12) listed 3975 states 88516 bad 0
+H = triangle with a u-u edge: (state, true change, formula) that differ: [((0, 0, 0), -2, -1), ((0, 0, 1), -4, -3), ((0, 1, 0), -2, -1), ((0, 1, 1), -2, -1), ((1, 0, 0), -2, -1), ((1, 0, 1), -2, -1), ((1, 1, 0), 0, -1), ((1, 1, 1), 0, -1)]
+END 15:04:59 peak MB 32

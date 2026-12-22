@@ -1,0 +1,12 @@
+RESULT climb t=6 theta333 nodes 8 edges 9 labels 32 starts 66005 tried 467835 distinct-hits 66005 fewest-unblocked 0 ex 1 1 2 8 52 56 32 50
+RESULT climb t=6 theta244 nodes 9 edges 10 labels 32 starts 40237 tried 320694 distinct-hits 40236 fewest-unblocked 0 ex 1 1 4 19 42 49 31 28 13
+RESULT climb t=6 theta224 nodes 7 edges 8 labels 32 starts 3 tried 1464653 distinct-hits 0 fewest-unblocked 4 ex
+RESULT climb t=6 theta222 nodes 5 edges 6 labels 32 starts 62 tried 4011606 distinct-hits 0 fewest-unblocked 12 ex
+DONE
+RESULT climb t=5 theta333 nodes 8 edges 9 labels 31 starts 10962 tried 1431442 distinct-hits 10959 fewest-unblocked 0 ex 1 1 2 8 28 8 2 4
+RESULT climb t=5 theta244 nodes 9 edges 10 labels 31 starts 4975 tried 766339 distinct-hits 4974 fewest-unblocked 0 ex 1 1 4 4 2 11 14 28 21
+RESULT climb t=5 theta224 nodes 7 edges 8 labels 31 starts 106 tried 2453776 distinct-hits 0 fewest-unblocked 4 ex
+RESULT climb t=5 theta222 nodes 5 edges 6 labels 31 starts 931 tried 5507461 distinct-hits 0 fewest-unblocked 12 ex
+DONE
+RESULT all t=5 theta333 nodes 8 edges 9 labels 16 orbits 37208717 fully-blocked 694600 fewest-unblocked 0 first 1 1 2 4 2 8 2 16 sec 376.7
+DONE

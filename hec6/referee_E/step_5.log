@@ -1,0 +1,1 @@
+nice -n 10 $PY step.py 1500 5  8.37s user 0.29s system 73% cpu 11.844 total

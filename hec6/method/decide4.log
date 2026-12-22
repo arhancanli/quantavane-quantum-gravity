@@ -1,0 +1,2 @@
+facets 40
+{'skipped: not positive': 46, 'skipped: SSA': 21, 'SSA skipped but in the cone (must be 0)': 0, 'tested': 20, 'in cone': 20, 'WRONG inout': 0, 'exact graph': 20, 'colgen2 realisable': 20, 'WRONG colgen2': 0, 'colgen2 exact graph': 20} 98

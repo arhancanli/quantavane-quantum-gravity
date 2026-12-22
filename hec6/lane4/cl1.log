@@ -1,0 +1,7 @@
+RESULT climb3 ['4', '4', '3', '1', '0', 'T', '6'] starts 109 direct hits 1 hits after climb 1 max 0.1429
+RESULT climb3 ['4', '4', '3', '1', '0', 'R', '6'] starts 113 direct hits 0 hits after climb 0 max 0
+RESULT climb3 ['4', '3', '3', '1', '0', 'T', '6'] starts 163 direct hits 0 hits after climb 0 max 0
+RESULT climb3 ['4', '3', '3', '1', '0', 'R', '6'] starts 162 direct hits 0 hits after climb 0 max 0
+RESULT climb3 ['5', '4', '3', '1', '0', 'T', '4'] starts 29 direct hits 0 hits after climb 0 max 0
+RESULT climb3 ['5', '3', '3', '1', '0', 'T', '4'] starts 56 direct hits 0 hits after climb 0 max 0
+RESULT climb3 ['5', '3', '3', '1', '0', 'R', '4'] starts 49 direct hits 0 hits after climb 0 max 0

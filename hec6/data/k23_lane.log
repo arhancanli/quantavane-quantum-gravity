@@ -1,0 +1,12 @@
+(3, 3) (2, 2, 2) (1, 1) (1, 1, 1) g 3.5 own False 0.1 types ok 23 S singles [6.0, 6.0, 1.0, 1.0, 1.0, 1.0] S_AB 5.0
+   -> {'status': 'realisable', 'used': 21, 'types': 23, 'rounds': 2, 'sec': 0.17023301124572754} 0.2
+   exact (1, 24)
+(3, 3) (2, 2, 2) (2, 2) (1, 2, 2) g 1.5 own False 0.1 types ok 85 S singles [6.0, 6.0, 2.0, 2.0, 1.0, 2.0] S_AB 9.0
+   -> {'status': 'realisable', 'used': 21, 'types': 85, 'rounds': 2, 'sec': 0.2243032455444336} 0.3
+   exact (1, 20)
+(2, 3) (2, 2, 2) (2, 2) (2, 2, 2) g 0.5 own False 0.1 types ok 201 S singles [5.0, 6.0, 2.0, 2.0, 2.0, 2.0] S_AB 10.0
+   -> {'status': 'realisable', 'used': 21, 'types': 201, 'rounds': 2, 'sec': 0.23762106895446777} 0.3
+   exact (1, 28)
+(3, 3) (1, 2, 2) (2, 2) (2, 2, 2) g 0.5 own False 0.1 types ok 27 S singles [6.0, 5.0, 2.0, 2.0, 2.0, 2.0] S_AB 10.0
+   -> {'status': 'realisable', 'used': 21, 'types': 27, 'rounds': 2, 'sec': 0.23245000839233398} 0.3
+   exact (1, 22)

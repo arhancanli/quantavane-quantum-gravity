@@ -1,0 +1,2 @@
+START random 11 Tue Dec 22 13:09:21 2026
+RESULT random {'g0': 6093, 'exact': 11880} inner labels used in K: {0: 4931, 1: 6053, 2: 866, 3: 30} 160s

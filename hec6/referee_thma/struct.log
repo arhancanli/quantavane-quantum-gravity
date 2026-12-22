@@ -1,0 +1,2 @@
+START struct 11 Tue Dec 22 13:12:01 2026
+RESULT struct {'exact': 881, 'g0': 272} inner labels used in K: {0: 44, 1: 260, 2: 349, 3: 163, 4: 32, 5: 17, 6: 16} 160s

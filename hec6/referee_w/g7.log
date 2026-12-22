@@ -1,0 +1,10 @@
+START g7 14:59:28
+   paper map: 16 rows, contraction True  boundary conditions True
+G7 equals the graph read off Figure 1 (octagon, diameter, two arms): True
+G7: 2g=I(A:B)= 2  number of AB min cuts 1
+  K inner = ['u1', 'u2', 'u3', 'u4', 'v13', 'v14', 'v23', 'v24', 'v12'] edges 10 vertices 9 excess (1, 2)
+G7: extraction steps 0 g left 1 (must be 1: theorem fails with two loops)
+   R = ['A', 'u1', 'u2', 'u3', 'u4']  (*) slack x2 over 300 random choices: min 8
+   D edges 10  best (*) bound: c(D)-sum max rev = 1 >= g = 1
+   (14) on S: 0  (14) on Bell AB: 2
+END 14:59:28 peak MB 74

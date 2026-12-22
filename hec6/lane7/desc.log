@@ -1,0 +1,8 @@
+START Tue Dec 22 15:48:29 +04 2026
+RESULT seed 11 m 4 top 9 blind starts 1528 failures found 0 secs 150
+drops (size,success): {}
+STOPPED by lane 7 Tue Dec 22 15:52:35 +04 2026: hit rate 0
+RESULT seed 13 m 5 top 8 blind starts 55 failures found 0 secs 160
+drops (size,success): {}
+END
+Tue Dec 22 15:55:15 +04 2026
