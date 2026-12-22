@@ -61,6 +61,9 @@ pip install -r requirements.txt
 tools/run_checks.sh                 # 15 exact checks, about a minute
 cd lean && lake exe cache get && lake build     # needs elan; downloads Mathlib
 ```
+[The workflow "Lean proof"](https://github.com/arhancanli/quantavane-quantum-gravity/actions/workflows/lean.yml) builds all Lean files from the sources on a GitHub machine, prints the axioms and replays the files
+through Lean's kernel.
+
 Other programs need `export QG_ROOT=$PWD` from the top folder, and some need the files listed in `external/README.md`. The rebuild on a second machine used the same
 Lean version, Mathlib commit and file list as `lean/lakefile.toml`. `lean/REPLAYED.sha256` has the hashes of the files it accepted.
 
