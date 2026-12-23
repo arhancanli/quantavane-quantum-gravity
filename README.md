@@ -18,7 +18,7 @@ Every theorem in this table holds for any number of parties and is proved in Lea
 | | Statement | New? |
 |---|---|---|
 | A | A facet that is positive on the Bell pair AB, other than subadditivity, has at least four positive regions separating A from B | not found in print |
-| W | If every component of the wedge of AB, without A and B, has at most one loop, the Bell pair can be removed | not found in print |
+| W | If every component of the wedge of AB, without A and B, has at most one loop, the Bell pair can be removed | not found in print; Bartłomiej Czech and Xin-Xiang Ju told us that they already knew the result for graphs with one loop (private communication, 23 December 2026) |
 | E | If the negative regions separating A from B are covered by two chains, the Bell part can be removed, so an exception has three pairwise incomparable ones | statement not found in print; a corollary of the Karzanov-Lomonosov locking theorem (1978) and a small-steps lemma |
 | L, C, D | One chain, two negative regions, two chains without non-separating negative regions | special cases of E |
 
