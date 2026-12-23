@@ -69,7 +69,7 @@ Lean version, Mathlib commit and file list as `lean/lakefile.toml`. `lean/REPLAY
 
 ## How new this is
 "Not found in print" means what it says. Searches on 22 December 2026 covered arXiv, INSPIRE, the public catalogue of the cone, Physics Commons and the multiflow literature, including the
-full text of the 31 papers that cite Headrick, Held and Herman (arXiv 2008.03197). One survey (Lomonosov, Discrete Applied Mathematics 11, 1985) could not be consulted. If you know an earlier source, please open
+full text of the 31 papers that cite Headrick, Held and Herman (arXiv 2008.03197). One survey (Lomonosov, Discrete Applied Mathematics 11, 1985) could not be consulted. After version 1.2 we found a related preprint by Dehao Lin ([hexagon 2612.00419](https://hexagonmath.org/abs/2612.00419), 4 December 2026) with lower bounds for the number of cycles in graphs with a given entropy vector; version 1.3 cites it. Its statements and Theorem W do not contain each other. If you know an earlier source, please open
 an issue and it will be credited.
 
 ## Author and use of AI

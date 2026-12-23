@@ -104,6 +104,12 @@ Guglielmo Grimaldi, Matthew Headrick, and Veronika~E. Hubeny.
 \newblock {\em SciPost Phys.}, 20:122, 2026.
 \newblock arXiv:2508.21823v4, whose equation numbers are used here.
 
+\bibitem{GH}
+Guglielmo Grimaldi and Matthew Headrick.
+\newblock Holographic entropy inequalities \& typical states.
+\newblock {\em arXiv:2610.33905v1}, 2026.
+\newblock Contribution to the proceedings of Strings 2026.
+
 \bibitem{CFWX}
 Bart{\l}omiej Czech, Yichen Feng, Xianlai Wu, and Minjun Xie.
 \newblock Holographic entropy inequalities pass the majorization test.
@@ -114,6 +120,25 @@ Bart{\l}omiej Czech, Yichen Feng, Xianlai Wu, and Minjun Xie.
 Guglielmo Grimaldi, Matthew Headrick, Veronika~E. Hubeny, and Pavel Shteyner.
 \newblock Combinatorial properties of holographic entropy inequalities.
 \newblock {\em arXiv:2601.09987v2}, 2026.
+
+\bibitem{NSV}
+Dominik Neuenfeld, Krishan Saraswat, and Mark {Van Raamsdonk}.
+\newblock Positive gravitational subsystem energies from {CFT} cone relative
+  entropies.
+\newblock {\em JHEP}, 06:050, 2018.
+\newblock arXiv:1802.01585.
+
+\bibitem{GWMW}
+Brianna Grado-White, Donald Marolf, and Sean~J. Weinberg.
+\newblock Radial cutoffs and holographic entanglement.
+\newblock {\em JHEP}, 01:009, 2021.
+\newblock arXiv:2008.07022.
+
+\bibitem{Giusti}
+Enrico Giusti.
+\newblock {\em Minimal surfaces and functions of bounded variation}, volume~80
+  of {\em Monographs in Mathematics}.
+\newblock Birkh{\"a}user, 1984.
 
 \bibitem{Lean}
 Leonardo de~Moura and Sebastian Ullrich.
@@ -150,6 +175,13 @@ Veronika~E. Hubeny and Massimiliano Rota.
 M.~V. Lomonosov.
 \newblock Combinatorial approaches to multiflow problems.
 \newblock {\em Discrete Appl. Math.}, 11(1):1--93, 1985.
+
+\bibitem{Lin}
+Dehao Lin.
+\newblock Minimum-cut bridges and unavoidable cycles in holographic graph
+  entropies.
+\newblock Preprint, hexagon:2612.00419v1, 2026.
+\newblock 4 December 2026.
 
 \bibitem{CT}
 Yu~Chen and Zihan Tan.
