@@ -1,6 +1,6 @@
 # Which entanglement patterns can come from a classical spacetime?
 
-**Arhan Canli** (Quantavane). Holographic entropy cone, 22 December 2026. Preprint: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Holographic entropy cone, version 1.4, 26 December 2026 (version 1.0: 22 December 2026). Preprint: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 **The question.** Is every six-party holographic entropy inequality, other than subadditivity, superbalanced (free of area-law
 divergences)? Ju and Czech (arXiv 2611.21726) showed that the answer is no for seven parties and left six open.
@@ -69,7 +69,7 @@ Lean version, Mathlib commit and file list as `lean/lakefile.toml`. `lean/REPLAY
 
 ## How new this is
 "Not found in print" means what it says. Searches on 22 December 2026 covered arXiv, INSPIRE, the public catalogue of the cone, Physics Commons and the multiflow literature, including the
-full text of the 31 papers that cite Headrick, Held and Herman (arXiv 2008.03197). One survey (Lomonosov, Discrete Applied Mathematics 11, 1985) could not be consulted. After version 1.2 we found a related preprint by Dehao Lin ([hexagon 2612.00419](https://hexagonmath.org/abs/2612.00419), 4 December 2026) with lower bounds for the number of cycles in graphs with a given entropy vector; version 1.3 cites it. Its statements and Theorem W do not contain each other. If you know an earlier source, please open
+full text of the 31 papers that cite Headrick, Held and Herman (arXiv 2008.03197). One survey (Lomonosov, Discrete Applied Mathematics 11, 1985) could not be consulted. After version 1.2 we found a related preprint by Dehao Lin ([hexagon 2612.00419](https://hexagonmath.org/abs/2612.00419), 4 December 2026) with lower bounds for the number of cycles in graphs with a given entropy vector; version 1.3 cites it. Its statements and Theorem W do not contain each other. Version 1.4 (26 December 2026) adds a reference to a preprint by Nathan Orlando Gowda ([Zenodo 25474333](https://doi.org/10.5281/zenodo.25474333), 21 December 2026) on splitting networks into Bell pairs and perfect tensors; no theorem, proof, Lean file or program is changed. If you know an earlier source, please open
 an issue and it will be credited.
 
 ## Author and use of AI
